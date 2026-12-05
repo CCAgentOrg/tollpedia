@@ -4,7 +4,7 @@ warehouse is built from. Every fact row in the warehouse carries a source_file
 name; this manifest is what makes that name checkable.
 
 Run after collectors/fetch_ihmcl.py and any manual official drop into
-data/raw/nhai/.
+data/raw/nhai/ or data/raw/vendors/.
 """
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ OUT = ROOT / "data" / "sources.csv"
 URLS = {
     "ihmcl": "https://ihmcl.co.in/reports/ (monthly VC-wise ETC, annual-pass and MLFF PDFs)",
     "nhai": "official drop (see docs/PROVENANCE.md)",
+    "vendors": "IHMCL empanelment documents (RFE, empanelled-SI list) — see docs/VENDORS.md",
 }
 
 OFFICIAL = {
@@ -40,7 +41,7 @@ def sha256(path: pathlib.Path) -> str:
 
 def main() -> int:
     rows = []
-    for folder in ("ihmcl", "nhai"):
+    for folder in ("ihmcl", "nhai", "vendors"):
         d = RAW / folder
         if not d.is_dir():
             continue

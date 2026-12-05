@@ -50,6 +50,8 @@ The Rajmargyatra detail payload has 89 keys and none of them is lane-level (veri
 IHMCL empanels SIs and tenders ETC scope per package, so attribution comes from the RFP
 annexure plus the award/LOA (issues #30, #31). Never call `plaza.lanes` "ETC lanes".
 
+**Vendors (2026-12-05).** `docs/VENDORS.md` + `data/clean/vendor_empanelment.csv` (25 IHMCL-empanelled SIs, 26.04.2024 list) + `data/clean/vendor_web_posture.csv` (A1 corporate-site posture, 12 of 25 domains actually identified). The contractual hygiene bar is quotable from the 2021 RFE (EC-7 certs, EC-9 CERT-In TMS certification, annual CERT-In+SQTC audit as suspension ground). Three rules: empanelled ≠ responsible for a plaza; corporate-site posture ≠ plaza software; a vendor claim ≠ a verified certificate. Re-run `collectors/vendor_probe.py` (GET/HEAD only) after adding a domain; it discards any candidate whose homepage does not mention toll/ETC/FASTag.
+
 Verify: `python3 collectors/verify.py` — 33 invariants incl. D10 payload budgets and D23 version freshness; it is the merge gate and must end 0 failed.
 
 Data quirks that cost time before (do not rediscover):

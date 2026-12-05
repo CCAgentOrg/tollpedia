@@ -1,0 +1,227 @@
+[
+ {
+  "vendor": "Arya Omnitalk Wireless Solutions Pvt Ltd",
+  "host": "aryaomnitalk.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Jan 22 22:10:09 2027 GMT",
+  "hsts": false,
+  "csp": true,
+  "xfo": true,
+  "server_banner": "LiteSpeed",
+  "powered_by": "PHP/8.2.36",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "VaaaN Infra Pvt Ltd",
+  "host": "vaaaninfra.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Jan 12 23:17:18 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "Apache",
+  "powered_by": "PHP/8.4.28",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Kent Intelligent Transportation System Pvt Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Prakash Asphaltings and Toll Highways (India) Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Qualix Information Systems LLP",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Metro Infrasys Pvt Ltd",
+  "host": "metroinfrasys.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Google Trust Services",
+  "not_after": "Feb 25 20:59:16 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "cloudflare",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Rajdeep Info Techno Pvt Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Comvision India Pvt Ltd",
+  "host": "comvision.in",
+  "identified": true,
+  "tls": true,
+  "issuer": "Google Trust Services",
+  "not_after": "Feb 14 03:30:31 2027 GMT",
+  "hsts": false,
+  "csp": true,
+  "xfo": false,
+  "server_banner": "hcdn",
+  "powered_by": "PHP/8.2.36",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Tecsidel India Private Limited",
+  "host": "tecsidel.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Mar  4 09:01:39 2027 GMT",
+  "hsts": true,
+  "csp": true,
+  "xfo": true,
+  "server_banner": "hcdn",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Ashoka Buildcon Limited",
+  "host": "ashokabuildcon.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Feb 13 08:08:57 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "Apache",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Bisotech India Private Limited",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Superwave Communication and Infrasolution Pvt Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "ParknSecure India Pvt Ltd",
+  "host": "parknsecure.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Feb 23 23:08:44 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "LiteSpeed",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Efkon India Pvt Ltd",
+  "host": "efkon.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Dec 31 10:46:44 2026 GMT",
+  "hsts": true,
+  "csp": true,
+  "xfo": false,
+  "server_banner": "Apache/2.4.62 (Rocky Linux) OpenSSL/3.5.8",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Trafiksol ITS Technologies Pvt Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "IBI Group India Pvt Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Tollman International Pvt Ltd",
+  "host": "",
+  "identified": false
+ },
+ {
+  "vendor": "Green Tech Intelligent Transportation System LLP",
+  "host": "greentechits.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Mar  2 04:41:09 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "Apache",
+  "powered_by": "PHP/8.0.30",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "Innovinc Aspire Infratech Solution Pvt Ltd",
+  "host": "innovinc.in",
+  "identified": true,
+  "tls": true,
+  "issuer": "Let's Encrypt",
+  "not_after": "Feb 22 11:12:41 2027 GMT",
+  "hsts": true,
+  "csp": true,
+  "xfo": true,
+  "server_banner": "cloudflare",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "VRS Intelligent Innovative System Pvt Ltd",
+  "host": "vrsiis.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Starfield Technologies",
+  "not_after": "May  1 11:51:32 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "Apache",
+  "powered_by": "PHP/8.2.36",
+  "security_txt": "",
+  "security_contact": ""
+ },
+ {
+  "vendor": "LogicMo System Pvt Ltd",
+  "host": "logicmo.com",
+  "identified": true,
+  "tls": true,
+  "issuer": "Sectigo Limited",
+  "not_after": "May 23 23:59:59 2027 GMT",
+  "hsts": false,
+  "csp": false,
+  "xfo": false,
+  "server_banner": "Apache",
+  "powered_by": "",
+  "security_txt": "",
+  "security_contact": ""
+ }
+]

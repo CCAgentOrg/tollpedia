@@ -78,6 +78,11 @@ This is the accountability layer the site is named for. All T1 documents, all pu
    audits on maintenance).
 5. **Fleet and revenue context.** VAHAN/FASTag issuer counts only if public; otherwise state it as
    not collected.
+6. **Plaza software register.** Who may supply the ETC/plaza application, under what hygiene bar,
+   and what is externally observable. Shipped as a register + rubric in `docs/VENDORS.md`
+   (25 empanelled SIs; RFE EC-7 certificates, EC-9 CERT-In certification of the TMS, annual
+   CERT-In + SQTC audit, suspension triggers). Gate for the next step: per-plaza SI attribution
+   from an award/LOA document, never from inference.
 
 Ship: `/tollpedia/money` grows from "who collects" to **"who owns, who was paid, who owes, who
 maintains"**, with a per-plaza panel section "Money behind this plaza". No dashboard number without
