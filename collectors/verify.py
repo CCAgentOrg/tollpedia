@@ -12,6 +12,17 @@ import duckdb
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DB = ROOT / "data" / "tollpedia.duckdb"
+PAYLOAD_BUDGETS = {
+    "plazas.json": 1500 * 1024,
+    "police.json": 300 * 1024,
+    "quality.json": 300 * 1024,
+    "economy.json": 300 * 1024,
+    "coverage.json": 300 * 1024,
+    "meta.json": 64 * 1024,
+    "nh.json": 64 * 1024,
+}
+NEARBY_BUDGET = 16 * 1024
+
 WEB = ROOT / "web"
 
 fails: list[str] = []
@@ -71,6 +82,14 @@ def main() -> int:
     for g, rows in sample.items():
         assert isinstance(rows, list), g
     check("nearby payload groups are lists", True)
+
+    # D10 payload budgets — a new route, not a bigger file
+    max_nearby = max(f.stat().st_size for f in nearby) if nearby else 0
+    for name, ceiling in PAYLOAD_BUDGETS.items():
+        path = WEB / name
+        size = path.stat().st_size if path.exists() else 0
+        check(f"{name} within budget", size <= ceiling, f"{size // 1024} KB of {ceiling // 1024} KB")
+    check("nearby payload within budget", max_nearby <= NEARBY_BUDGET, f"{max_nearby // 1024} KB")
     police_rows = sample.get("police", [])
     keys = {r["n"].lower() for r in police_rows}
     check("police list has no exact duplicates", len(keys) == len(police_rows), str(keys))

@@ -1,6 +1,6 @@
 # Tollpedia — agent notes
 
-Consumer toll-transparency index for Indian national highways. Public face: zo.space `/tollpedia`. Roadmap: `docs/ROADMAP.md` (milestones R1–R6 on GitHub, one issue per work item, each with its gate). Plan: `docs/PLAN.md`. Schema: `docs/schema.md`.
+Consumer toll-transparency index for Indian national highways. Public face: zo.space `/tollpedia`. Roadmap: `docs/ROADMAP.md` (milestones R1–R6 on GitHub, one issue per work item, each with its gate). Plan: `docs/PLAN.md`. Schema: `docs/schema.md`. Engineering guidance (binding, cite as `D<n>`): `docs/ENGINEERING.md`.
 Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifiability → R2 concession/debt → R3 state tolls → R4 traveller product). Do not start a roadmap item before its gate is defined; do not mark one done without a hashed source.
 
 ## Pipeline (run in this order)
@@ -40,7 +40,7 @@ Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`,
 `advisory`. Their DDL is final in `schema/tollpedia.sql`; source inventory in `docs/PLAN.md` §5a.
 Do not populate them from memory or press releases without a citation row.
 
-Verify: `python3 collectors/verify.py` — 15 invariants, 0 failed on 2026-12-04. It is the merge gate.
+Verify: `python3 collectors/verify.py` — 30 invariants incl. D10 payload budgets; it is the merge gate and must end 0 failed.
 
 Data quirks that cost time before (do not rediscover):
 - RajmargYatra `PIU`/`RO` are text blobs shaped like `[{'user_name': PIU-Dharwad, ...}]` — extract

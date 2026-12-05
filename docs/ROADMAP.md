@@ -10,6 +10,10 @@ pass/fail gate, because the point of this project is that a traveller can check 
 into `data/raw/`, (b) a sha256 row in `data/sources.csv` with a tier, (c) a diff against a second
 source in `data/verification.csv` where one exists. Unexplained gaps stay labelled `open`.
 
+**Technology**: `docs/ENGINEERING.md` is binding — decisions `D1`–`D22` cover storage, serving,
+identity, payload budgets, offline behaviour and the Neon boundary. An issue that needs to break one
+says so and stops.
+
 ---
 
 ## R0 — Baseline (done)
