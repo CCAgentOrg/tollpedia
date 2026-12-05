@@ -5,6 +5,7 @@ Toll transparency for Indian highway travellers: every NHAI plaza's notified rat
 - Live: https://cashlessconsumer.zo.space/tollpedia
 - Coverage ledger: https://cashlessconsumer.zo.space/tollpedia/coverage — what is in, what is not, and why
 - Code: https://github.com/CCAgentOrg/tollpedia
+- Roadmap: `docs/ROADMAP.md` — what gets built next, in what order, with the gate each step must pass
 - Plan: `docs/PLAN.md` · Schema: `docs/schema.md` · Pipeline: `AGENTS.md` · Rubric: `docs/RUBRIC.md` · Provenance: `docs/PROVENANCE.md`
 
 ## Sources
