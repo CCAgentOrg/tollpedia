@@ -27,6 +27,7 @@ says so and stops.
 | Police | 2,122 stations · NHAI contact + Overture geometry kept separate |
 | Quality rubric | A 836 · B 217 · C 102 · D 67 · E 357 · mean 71 |
 | Public | `/tollpedia`, `/tollpedia/money`, `/tollpedia/coverage` |
+| Data versioning | every build content-addressed (`data/versions/`, `web/version.json`, `/api/tollpedia/version`) — D23 |
 
 ---
 

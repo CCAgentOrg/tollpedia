@@ -10,6 +10,7 @@ Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifia
 3. `python3 collectors/build_all.py` — deterministic build of `data/tollpedia.duckdb` from `data/rajmarg_snapshot.duckdb` (NHAI master, 2026-09-06) + the clean CSVs: `plaza` (master rows + synthetic ids 900001+ for IHMCL-only names), `plaza_alias`, `monthly_etc/pass/mlff`, `rate`. Never parameter-bind `read_csv(?)`/`ATTACH ?` here — that DuckDB build rejects it; use literal paths.
 4. `python3 collectors/fetch_poi.py` + `build_poi.py` — Overture places (India bbox, curated categories) → nearest plaza ≤ 7 km. Quarterly.
 5. `python3 collectors/build_economy.py` then `export_web.py` — writes `web/` (`plazas.json`, `nearby/`, `series/`, `economy.json`). zo.space API routes (`/api/tollpedia/*`) and pages (`/tollpedia`, `/tollpedia/money`) read `web/` from disk.
+6. `python3 collectors/version_data.py` — **last step** (D23). Content-addresses the warehouse tables, `data/clean/`, `data/sources.csv` and `web/`, writes `data/versions/<v>.json` (commit it) + `data/versions/INDEX.md`, and points `web/version.json` at them. Re-run after any rebuild; `verify.py` fails while the stamp is stale.
 
 **Quirks that cost a day if forgotten:** fact CSV columns load as VARCHAR (always cast before summing); `snap.plazas.PIU`/`RO` are stringified struct lists — extract with regex, not `json_extract`; `monthly_mlff` legitimately has only ~29 rows (GNSS pilot plazas only).
 
@@ -40,7 +41,7 @@ Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`,
 `advisory`. Their DDL is final in `schema/tollpedia.sql`; source inventory in `docs/PLAN.md` §5a.
 Do not populate them from memory or press releases without a citation row.
 
-Verify: `python3 collectors/verify.py` — 30 invariants incl. D10 payload budgets; it is the merge gate and must end 0 failed.
+Verify: `python3 collectors/verify.py` — 32 invariants incl. D10 payload budgets and D23 version freshness; it is the merge gate and must end 0 failed.
 
 Data quirks that cost time before (do not rediscover):
 - RajmargYatra `PIU`/`RO` are text blobs shaped like `[{'user_name': PIU-Dharwad, ...}]` — extract

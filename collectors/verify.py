@@ -118,6 +118,33 @@ def main() -> int:
         SELECT 1 FROM monthly_etc_matched m WHERE m.plaza_name = e.plaza_name)""")[0] \
         if q("SELECT count(*) FROM information_schema.tables WHERE table_name='monthly_etc_matched'")[0] else 0
     check("every ETC row has a registry verdict", unwrapped == 0, f"{unwrapped} unclassified rows")
+    # D23 — the shipped data must carry a version that matches the shipped bytes.
+    vf = WEB / "version.json"
+    if not vf.exists():
+        check("dataset version recorded", False, "web/version.json missing — run collectors/version_data.py")
+    else:
+        shipped = json.loads(vf.read_text())
+        sys.path.insert(0, str(ROOT / "collectors"))
+        from version_data import collect as collect_version  # noqa: E402
+
+        actual, detail = collect_version(con)
+        check(
+            "dataset version matches artifacts",
+            shipped.get("version") == actual,
+            f"version.json={shipped.get('version')} artifacts={actual} — rerun collectors/version_data.py",
+        )
+        check(
+            "dataset manifest committed",
+            (ROOT / "data" / "versions" / f"{actual}.json").exists(),
+            f"data/versions/{actual}.json missing",
+        )
+        idx = ROOT / "data" / "versions" / "INDEX.md"
+        check(
+            "version index lists the current version",
+            idx.exists() and actual in idx.read_text(),
+            "data/versions/INDEX.md missing or stale — rerun collectors/version_data.py",
+        )
+
     con.close()
     print(f"\n{len(fails)} failed")
     return 1 if fails else 0

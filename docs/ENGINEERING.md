@@ -9,7 +9,7 @@ decision and why in the issue, and stop — do not silently diverge and leave th
 
 ---
 
-## The five non-negotiables
+## The six non-negotiables
 
 1. **One warehouse, one truth.** `data/tollpedia.duckdb` is the only place a fact lives. Every view,
    aggregate, page and API response is derived from it. No second copy of a rate, a plaza or a count
@@ -23,6 +23,8 @@ decision and why in the issue, and stop — do not silently diverge and leave th
    a payload except a build timestamp, no network calls inside `build_*.py`/`export_web.py`.
 5. **Static-first serving.** The site reads precomputed JSON from disk. Databases, ORMs, queues and
    background workers are not in the request path — with the single, bounded exception in D14.
+6. **Every build is a version.** The whole dataset is content-addressed into one version that is
+   surfaced on the site and re-checked by `verify.py` (D23). No figure ships without one.
 
 ---
 
@@ -64,7 +66,8 @@ The wide/JSON shape the map wants is produced by `export_web.py`, never stored.
 **D6 — Snapshots, not updates-in-place, for anything time-varying.**
 Rates, coverage and concession register are append-only: a new snapshot adds rows with
 `effective_from` / `as_of`. `rate` today is one snapshot (T2); R1 makes it a series. A correction is a
-new row plus a `verification.csv` note, not an `UPDATE`.
+new row plus a `verification.csv` note, not an `UPDATE`. The build that carries those rows is itself
+versioned and immutable (D23), so a snapshot can always be retrieved as it was published.
 
 **D7 — Registry codes are the join key across authorities.**
 When a state adapter arrives (R3), it must resolve to an existing `netc_code` where one exists, and
@@ -143,6 +146,27 @@ input, class-sum vs total, id uniqueness, the D10 payload budgets, coverage-page
 merge runs it; exit code 0 is required. A check whose meaning changes gets rewritten and noted, never
 deleted quietly.
 
+### Versioning
+
+**D23 — All data is versioned, content-addressed, and immutable once published.**
+Every build produces one dataset version: a sha256 over `name<TAB>sha256` lines for every warehouse
+table (hashed logically, sorted rows — not DuckDB bytes), every committed `data/clean/*.csv`, every
+source manifest row (`data/sources.csv`, `data/verification.csv`), and every `web/*.json` payload
+(canonicalised JSON, volatile keys `built`/`history`/`previous` stripped). `collectors/version_data.py`
+writes the manifest to `data/versions/<version>.json`, appends `data/versions/INDEX.md`, and points
+`web/version.json` at it. Consequences:
+- Two builds from the same inputs must produce the same version. A version change with no source
+  change means a non-determinism bug, not a new dataset — find it before shipping.
+- Manifests are committed, artifacts are not: the 22 MB DuckDB and 9 MB of `web/` stay gitignored, but
+  anyone can prove a file they hold is the one we published. This is the audit trail (D22), not the data.
+- The version is surfaced, never hidden: `/tollpedia` footer, `/tollpedia/coverage`, and
+  `/api/tollpedia/version`. A figure without a version behind it is not shippable.
+- `verify.py` recomputes the version on every run and fails when `web/version.json` disagrees with the
+  artifacts, or when the manifest is missing from the repo. A pipeline change that forgets to re-run
+  `version_data.py` cannot merge.
+- Never edit a published manifest. A correction is a new build with a new version; the old file stays
+  so downstream consumers can diff against what they actually downloaded.
+
 ### Dependencies, builds, CI
 
 **D19 — Pin everything that comes from outside.**
@@ -163,7 +187,8 @@ D18 instead.
 
 **D22 — Data licensing and attribution are code, not prose.**
 ODbL (Overture/OSM) requires attribution: the coverage page and README carry it, and any export
-(`zopub`, quarterly open-data release) ships a `NOTICE` alongside the CSVs. Government documents are
+(`zopub`, quarterly open-data release) ships a `NOTICE` **and** the build's `data/versions/<version>.json`
+manifest alongside the CSVs, so a download can be tied to a version (D23). Government documents are
 re-published under their own terms — cite the issuing office and the document date, and never claim
 an NHAI endorsement.
 
@@ -191,7 +216,7 @@ an NHAI endorsement.
 | R2 concession/TOT/debt/maintenance | D3 (schema first), D6, D16–D17; D9 (money page stays a thin reader) |
 | R3 state/expressway/bridge | D4, D7 (one identity, authority-qualified), D11 (nulls for partial states), D15/D19 |
 | R4 traveller product | D12–D14 (map layers, offline export, Neon write boundary), D20 (routing self-hosted), D21 |
-| R5 accountability loop | D6, D10, D16, D22 (open-data release + NOTICE) |
+| R5 accountability loop | D6, D10, D16, D22 (open-data release + NOTICE), D23 (release ships its version manifest) |
 | R6 GNSS/barrier-free | D8 (segments before per-km), D4 (ids survive) |
 
 ## Changing this document
