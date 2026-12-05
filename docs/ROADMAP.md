@@ -142,8 +142,10 @@ there is no second source of truth.
 2. **SLA watch** — published complaint-resolution timelines vs observed redress, where data exists.
 3. **Comparison view** — same corridor, cost per km by class across states, to expose where a
    traveller pays more for the same road standard.
-4. **Open data release** — quarterly CSV/Parquet of plazas, rates, traffic and coverage, with the
-   hash manifest. Published through `zopub` + GitHub. This is the artefact journalists cite.
+4. **Open data release** — quarterly CSV/Parquet of plazas, rates, traffic and coverage, shipped with
+   `NOTICE` and that build's `data/versions/<version>.json` manifest (D22, D23). Published through
+   `zopub` + GitHub tagged `data-v<version>`. This is the artefact journalists cite, and the tag is
+   what lets them prove which build they used.
 
 ---
 

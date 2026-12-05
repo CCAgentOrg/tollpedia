@@ -41,7 +41,7 @@ Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`,
 `advisory`. Their DDL is final in `schema/tollpedia.sql`; source inventory in `docs/PLAN.md` §5a.
 Do not populate them from memory or press releases without a citation row.
 
-Verify: `python3 collectors/verify.py` — 32 invariants incl. D10 payload budgets and D23 version freshness; it is the merge gate and must end 0 failed.
+Verify: `python3 collectors/verify.py` — 33 invariants incl. D10 payload budgets and D23 version freshness; it is the merge gate and must end 0 failed.
 
 Data quirks that cost time before (do not rediscover):
 - RajmargYatra `PIU`/`RO` are text blobs shaped like `[{'user_name': PIU-Dharwad, ...}]` — extract
