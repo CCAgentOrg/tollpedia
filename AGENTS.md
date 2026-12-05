@@ -38,8 +38,17 @@ Overture "PS Ladhowal" 20 m from the barrier. Never merge the two silently; the 
 NHAI station and the mapped nearest separately.
 
 Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`, `amenity`,
-`advisory`. Their DDL is final in `schema/tollpedia.sql`; source inventory in `docs/PLAN.md` §5a.
-Do not populate them from memory or press releases without a citation row.
+`advisory`, `plaza_lane`, `plaza_system`. Their DDL is final in `schema/tollpedia.sql`; source
+inventory in `docs/PLAN.md` §5a. Do not populate them from memory or press releases without a
+citation row.
+
+**Lanes and plaza software are totals, not detail.** `plaza.lanes` is NHAI's `Toll_Lane` text
+field ("14", "6 L") — a single total per plaza, present on 931 of 1,579 records, with no
+direction split, no lane type (ETC / hybrid / manual / OD / spare), no gantry, no equipment.
+The Rajmargyatra detail payload has 89 keys and none of them is lane-level (verified
+2026-12-05). There is no published plaza→system-integrator or plaza→acquirer-bank mapping:
+IHMCL empanels SIs and tenders ETC scope per package, so attribution comes from the RFP
+annexure plus the award/LOA (issues #30, #31). Never call `plaza.lanes` "ETC lanes".
 
 Verify: `python3 collectors/verify.py` — 33 invariants incl. D10 payload budgets and D23 version freshness; it is the merge gate and must end 0 failed.
 

@@ -157,3 +157,66 @@ CREATE TABLE IF NOT EXISTS state_rate (
     notification_date   DATE,
     source_url          VARCHAR
 );
+
+-- plaza_lane — one row per physical tolling lane. Planned (issue #30); empty until an
+-- RFP annexure, MLFF circular annexure or NHAI lane report supplies it. `direction` is
+-- the approach the lane serves; `lane_type` must be observed, never inferred from the
+-- FASTag mandate.
+CREATE TABLE IF NOT EXISTS plaza_lane (
+    plaza_id            BIGINT,
+    direction           VARCHAR,   -- outbound | inbound | both | unknown
+    lane_no             VARCHAR,   -- as printed in the source (may be non-numeric)
+    lane_type           VARCHAR,   -- etc | hybrid | manual | od | spare | unknown
+    width_m             DOUBLE,
+    gantry              VARCHAR,   -- mlff_gantry | pay_access_gantry | none | unknown
+    equipment_make      VARCHAR,
+    source_doc          VARCHAR,
+    source_tier         VARCHAR,   -- T1..T4 (docs/PROVENANCE.md)
+    confidence          VARCHAR    -- confirmed | inferred
+);
+
+-- plaza_system — who runs tolling at the plaza and who settles the tag. Planned (issue #31).
+-- IHMCL publishes empanelled SIs, not a plaza mapping: a row needs an award/LOA document.
+CREATE TABLE IF NOT EXISTS plaza_system (
+    plaza_id            BIGINT,
+    role                VARCHAR,   -- system_integrator | acquirer_bank | plaza_software
+    vendor              VARCHAR,
+    contract_ref        VARCHAR,
+    valid_from          DATE,
+    valid_to            DATE,
+    source_doc          VARCHAR,
+    source_tier         VARCHAR,
+    confidence          VARCHAR    -- confirmed | inferred
+);
+
+-- ---------------------------------------------------------------------------
+-- plaza_lane (planned, issue #30) — lane-level configuration.
+-- Populated only from a named document (IHMCL RFP annexure, MLFF design
+-- approval, NHAI circular, or a photographed plaza signage survey with a hash).
+-- A plaza with no row means "lane detail not published", never "one lane".
+CREATE TABLE IF NOT EXISTS plaza_lane (
+    plaza_id            BIGINT,
+    direction           VARCHAR,   -- inbound | outbound | both | unknown
+    lane_no             INTEGER,   -- as signed at the plaza; NULL when only a count is known
+    lane_type           VARCHAR,   -- etc | hybrid | manual | od | spare | gantry | unknown
+    gantry              VARCHAR,   -- pay_access | mlf | none | unknown (MLFF plazas)
+    equipment_oem       VARCHAR,   -- only when the SAT/PO document names it
+    as_of               DATE,
+    source_url          VARCHAR,   -- mandatory
+    source_tier         VARCHAR,   -- T1…T4
+    layer               VARCHAR    -- observed | designed (MLFF circular is designed)
+);
+
+-- plaza_system (planned, issue #31) — who runs the ETC stack at this plaza.
+-- Attribution is *inferred* unless an award/LOA names the plaza and the vendor.
+CREATE TABLE IF NOT EXISTS plaza_system (
+    plaza_id            BIGINT,
+    role                VARCHAR,   -- system_integrator | acquirer_bank | plaza_software | oem
+    vendor              VARCHAR,
+    contract_ref        VARCHAR,   -- IHMCL/RFP/... or tender id
+    valid_from          DATE,
+    valid_to            DATE,
+    evidence            VARCHAR,   -- awarded | tendered | inferred
+    source_url          VARCHAR,
+    source_tier         VARCHAR
+);
