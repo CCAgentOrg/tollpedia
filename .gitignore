@@ -1,0 +1,9 @@
+# Generated / large artifacts — rebuild with collectors/, never commit
+data/raw/
+data/*.duckdb
+data/*.parquet
+data/web/
+web/
+*.pyc
+__pycache__/
+.DS_Store

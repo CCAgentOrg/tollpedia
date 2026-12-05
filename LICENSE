@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 CashlessConsumer / CCAgentOrg
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Data notice. The code in this repository is MIT. The data is not ours to
+relicense:
+
+- NHAI / IHMCL fee-plaza register and monthly ETC reports are Government of
+  India public documents, reproduced from their source URLs (see
+  data/sources.csv for sha256 and origin of every file).
+- Place data derives from Overture Maps (open data, ODbL) which itself
+  aggregates OpenStreetMap (ODbL) and other sources. Any redistribution of
+  web/nearby or the POI tables must keep attribution to OpenStreetMap
+  contributors and Overture Maps Foundation and remain ODbL.
+- Everything in this repo is informational. It is not an official NHAI
+  product and rates must be verified at the plaza.

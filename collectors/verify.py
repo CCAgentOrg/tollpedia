@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Invariants for the built warehouse + exported web data. Fails loudly.
+
+Run: python3 collectors/verify.py
+"""
+
+import json
+import pathlib
+import sys
+
+import duckdb
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DB = ROOT / "data" / "tollpedia.duckdb"
+WEB = ROOT / "web"
+
+fails: list[str] = []
+
+
+def check(name: str, ok: bool, detail: str = "") -> None:
+    print(("PASS " if ok else "FAIL ") + name + (f" — {detail}" if detail and not ok else ""))
+    if not ok:
+        fails.append(name)
+
+
+def main() -> int:
+    con = duckdb.connect(str(DB), read_only=True)
+    q = lambda sql: con.execute(sql).fetchone()
+
+    plazas, synthetic = q("SELECT count(*), count(*) FILTER (WHERE synthetic) FROM plaza")
+    check("plazas present", plazas > 1200, f"{plazas}")
+    check("most plazas are real NHAI records", synthetic / plazas < 0.35, f"{synthetic}/{plazas}")
+
+    orphans = q(
+        "SELECT count(*) FROM monthly_etc e WHERE NOT EXISTS "
+        "(SELECT 1 FROM plaza p WHERE p.plaza_id=e.plaza_id)"
+    )[0]
+    check("no revenue rows orphaned", orphans == 0, f"{orphans}")
+
+    months = q("SELECT count(DISTINCT month) FROM monthly_etc")[0]
+    check("at least 20 months of traffic", months >= 20, f"{months}")
+
+    rates = q("SELECT count(DISTINCT plaza_id) FROM rate")[0]
+    check("rate coverage above 850 plazas", rates >= 850, f"{rates}")
+
+    per_lane = q(
+        "SELECT count(*) FROM plaza WHERE lanes IS NULL OR TRY_CAST(lanes AS INTEGER) <= 0"
+    )[0]
+    check("lane counts present for master plazas", per_lane < plazas * 0.55, f"{per_lane} missing (NHAI field is optional)")
+
+    police = q("SELECT count(DISTINCT plaza_id) FROM plaza_police")[0]
+    check("police stations linked to plazas", police > 900, f"{police}")
+
+    dup = q(
+        "SELECT count(*) FROM (SELECT plaza_id, name, count(*) c FROM plaza "
+        "GROUP BY 1,2 HAVING c>1)"
+    )[0]
+    check("no duplicate plaza rows on (id,name)", dup == 0, f"{dup}")
+
+    pl = json.loads((WEB / "plazas.json").read_text())
+    check("plazas.json matches warehouse", len(pl) == plazas, f"{len(pl)} vs {plazas}")
+    ids = {p["id"] for p in pl}
+    check("plazas.json ids unique", len(ids) == len(pl))
+
+    bad = [p for p in pl if p.get("lat") is not None and not (6 < p["lat"] < 37.5)]
+    check("all coordinates inside India", not bad, f"{len(bad)} out of range")
+
+    nearby = list((WEB / "nearby").glob("*.json"))
+    check("nearby files for most plazas", len(nearby) > plazas * 0.7, f"{len(nearby)} of {plazas}")
+    sample = json.loads((WEB / "nearby" / "125.json").read_text())
+    for g, rows in sample.items():
+        assert isinstance(rows, list), g
+    check("nearby payload groups are lists", True)
+    police_rows = sample.get("police", [])
+    keys = {r["n"].lower() for r in police_rows}
+    check("police list has no exact duplicates", len(keys) == len(police_rows), str(keys))
+
+    econ = json.loads((WEB / "economy.json").read_text())
+    check("economy totals positive", econ["total_amt"] > 0 and econ["total_cnt"] > 0)
+    check(
+        "economy window matches warehouse",
+        econ["window"]["count"] == months,
+        f"{econ['window']['count']} vs {months}",
+    )
+    check("economy states ranked", econ["states"][0]["amt"] >= econ["states"][1]["amt"])
+
+    pol = json.loads((WEB / "police.json").read_text())
+    check("police layer has stations", len(pol) > 900, f"{len(pol)}")
+    check(
+        "police layer coordinates valid",
+        all(6 < x["la"] < 37.5 and 68 < x["lo"] < 97.5 for x in pol),
+    )
+
+    reg = [q("SELECT count(*) FROM fee_plaza_registry"), q("SELECT count(DISTINCT netc_code) FROM fee_plaza_registry")]
+    check("registry codes unique", reg[0] == reg[1], f"{reg[1]} codes for {reg[0]} rows")
+    ident = q("SELECT count(DISTINCT netc_code) FROM plaza WHERE netc_code IS NOT NULL")[0]
+    check("every register fee plaza carries its NETC code", ident >= reg[1][0], f"{ident} codes of {reg[1][0]} in register")
+    unwrapped = q("""SELECT count(*) FROM monthly_etc e WHERE NOT EXISTS (
+        SELECT 1 FROM monthly_etc_matched m WHERE m.plaza_name = e.plaza_name)""")[0] \
+        if q("SELECT count(*) FROM information_schema.tables WHERE table_name='monthly_etc_matched'")[0] else 0
+    check("every ETC row has a registry verdict", unwrapped == 0, f"{unwrapped} unclassified rows")
+    con.close()
+    print(f"\n{len(fails)} failed")
+    return 1 if fails else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

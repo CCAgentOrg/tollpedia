@@ -1,0 +1,28 @@
+parsed 23637 rows, 22 months, 27 files
+{'file': '2025-01__Jan-2025.pdf', 'ok': True, 'month': '2025-01', 'rows': 981, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-02__Feb-2025.pdf', 'ok': True, 'month': '2025-02', 'rows': 979, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-03__Mar-2025.pdf', 'ok': True, 'month': '2025-03', 'rows': 1012, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-04__Apr-2025.pdf', 'ok': True, 'month': '2025-04', 'rows': 1014, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-05__May-2025.pdf', 'ok': True, 'month': '2025-05', 'rows': 1037, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-06__Jun-2025.pdf', 'ok': True, 'month': '2025-06', 'rows': 1008, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-07__Jul-2025.pdf', 'ok': True, 'month': '2025-07', 'rows': 1024, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-08__Aug-2025-ETC-Data.pdf', 'ok': True, 'month': '2025-08', 'rows': 1067, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-09__Sept-2025-ETC-Data.pdf', 'ok': True, 'month': '2025-09', 'rows': 1054, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-10__Oct-2025-ETC-Data.pdf', 'ok': True, 'month': '2025-10', 'rows': 1053, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-11__Nov-2025.pdf', 'ok': True, 'month': '2025-11', 'rows': 1065, 'rejected': 0, 'sample_bad': []}
+{'file': '2025-12__Dec-2025.pdf', 'ok': True, 'month': '2025-12', 'rows': 1074, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-01__Jan-2026.pdf', 'ok': True, 'month': '2026-01', 'rows': 1082, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-02__Feb-2026.pdf', 'ok': True, 'month': '2026-02', 'rows': 1091, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-03__Mar-2026.pdf', 'ok': True, 'month': '2026-03', 'rows': 1086, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-04__Apr-2026.pdf', 'ok': True, 'month': '2026-04', 'rows': 1110, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-05__May-2026.pdf', 'ok': True, 'month': '2026-05', 'rows': 1131, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-06__June-2026.pdf', 'ok': True, 'month': '2026-06', 'rows': 1116, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-06__VC_Wise_Monthly_Data_June_2026.pdf', 'ok': False, 'reason': 'mlff layout'}
+{'file': '2026-07__Jul-2026-1.pdf', 'ok': True, 'month': '2026-07', 'rows': 1111, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-07__VC_Wise_Monthly_Data_July_2026-1.pdf', 'ok': False, 'reason': 'mlff layout'}
+{'file': '2026-08__Aug-2026.pdf', 'ok': True, 'month': '2026-08', 'rows': 1122, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-08__VC_Wise_Monthly_Data_Aug_2026.pdf', 'ok': False, 'reason': 'mlff layout'}
+{'file': '2026-09__VC-wise-ETC-Data-Sept-2026.pdf', 'ok': True, 'month': '2026-09', 'rows': 1146, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-09__VC_Wise_Monthly_Data_Sep_2026.pdf', 'ok': False, 'reason': 'mlff layout'}
+{'file': '2026-10__VC-wise-ETC-Data-Oct-2026.pdf', 'ok': True, 'month': '2026-10', 'rows': 1274, 'rejected': 0, 'sample_bad': []}
+{'file': '2026-10__VC_Wise_Monthly_Data_Oct_2026-1.pdf', 'ok': False, 'reason': 'mlff layout'}
