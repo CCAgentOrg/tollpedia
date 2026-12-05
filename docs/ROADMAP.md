@@ -152,6 +152,24 @@ per-km rate is displayed.
 
 ---
 
+## Tracking on GitHub
+
+Milestones mirror the phases below; every issue carries its own pass/fail gate, and an issue closes
+only when that gate is met with a hashed source. Repo: `github.com/CCAgentOrg/tollpedia`.
+
+| Phase | Milestone | Due | Issues |
+| --- | --- | --- | --- |
+| R1 | [#2](https://github.com/CCAgentOrg/tollpedia/milestone/2) | 2027-01-15 | #1 #2 #3 #4 #5 #6 |
+| R2 | [#3](https://github.com/CCAgentOrg/tollpedia/milestone/3) | 2027-02-12 | #7 #8 #9 #10 #11 |
+| R3 | [#4](https://github.com/CCAgentOrg/tollpedia/milestone/4) | 2027-03-26 | #12 #13 #14 #15 #16 #17 #18 |
+| R4 | [#5](https://github.com/CCAgentOrg/tollpedia/milestone/5) | 2027-02-26 | #19 #20 #21 #22 #23 #24 |
+| R5 | [#6](https://github.com/CCAgentOrg/tollpedia/milestone/6) | ongoing | #25 #26 #27 #28 |
+| R6 | [#7](https://github.com/CCAgentOrg/tollpedia/milestone/7) | watch | #29 |
+
+Labels: `data` (warehouse/collector), `site` (zo.space page or API), `provenance` (hash, tier,
+verification ledger), `blocked-source` (needs a document we cannot yet obtain — do not substitute a
+guess: park the issue and say so).
+
 ## Sequencing and effort
 
 | Phase | Weeks | Depends on | Hard gate |

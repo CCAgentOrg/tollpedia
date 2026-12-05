@@ -1,6 +1,6 @@
 # Tollpedia — agent notes
 
-Consumer toll-transparency index for Indian national highways. Public face: zo.space `/tollpedia`. Roadmap: `docs/ROADMAP.md`. Plan: `docs/PLAN.md`. Schema: `docs/schema.md`.
+Consumer toll-transparency index for Indian national highways. Public face: zo.space `/tollpedia`. Roadmap: `docs/ROADMAP.md` (milestones R1–R6 on GitHub, one issue per work item, each with its gate). Plan: `docs/PLAN.md`. Schema: `docs/schema.md`.
 Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifiability → R2 concession/debt → R3 state tolls → R4 traveller product). Do not start a roadmap item before its gate is defined; do not mark one done without a hashed source.
 
 ## Pipeline (run in this order)
