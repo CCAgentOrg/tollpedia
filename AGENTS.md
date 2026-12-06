@@ -46,16 +46,20 @@ NHAI station and the mapped nearest separately.
 window; `valid_to IS NULL` = current; views `plaza_acquirer_current` / `_changes` / `_history`),
 built by `collectors/build_acquirer.py` from `data/clean/acquirer_members.csv` and
 `data/clean/plaza_acquirer.csv` (rows keyed by `netc_code` or `plaza_id`; unresolved rows are
-printed, never dropped). Live and **empty by design**: NPCI maps plaza code × Acquirer ID and
-IHMCL on-boards each NETC lane by an acquirer with re-acquisition defined (NETC PG §9), but no
-agency publishes a plaza-wise mapping. `/tollpedia/coverage` shows 0 of 1,579 sourced and
-`/api/tollpedia/acquirer` serves current bindings + change history. Fill paths:
-`docs/RTI-ACQUIRER.md` (fileable), award/LOA, acquirer FASTag agreements, concessionaire
-disclosures. `verify.py` enforces ≤1 current row per plaza, ordered windows, real plaza refs, a
+printed, never dropped). **First data, 2026-12-06:** Airtel Payments Bank's NETC acquiring portal
+(`netcacq.airtelpayments.bank.in`, annual-pass flow, `fetch-plaza-list`) returns the plazas it
+acquires — 114 listed, 97 map into our register (`method=acquirer_portal`, `tier=T2`), 17 do not
+(mostly state-road: RSRDC, 570xxx series). Import with `collectors/import_acquirer_portals.py`
+from a saved `data/raw/vendors/acquirer_portal_<bank>_<date>.json` + `.meta.json` sidecar (never
+store session cookies). That portal is behind Cloudflare — replay captures from ocitwo, not the
+sandbox. `/tollpedia/coverage` shows 97 of 1,579 (6.1%) and `/api/tollpedia/acquirer` serves
+current bindings + change history. Remaining fill paths: `docs/RTI-ACQUIRER.md` (fileable),
+award/LOA, acquirer FASTag agreements, other acquirers' portals (each is its own system; the
+`netcacq.*` hostname pattern does not generalise). `verify.py` enforces ≤1 current row per plaza, ordered windows, real plaza refs, a
 source id and a valid tier on every row — a row without a document cannot enter.
 
 Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`, `amenity`,
-`advisory`, `plaza_lane`, `plaza_system`, acquirer mapping *data*. Their DDL is final in `schema/tollpedia.sql`; source
+`advisory`, `plaza_lane`, `plaza_system`. Their DDL is final in `schema/tollpedia.sql`; source
 inventory in `docs/PLAN.md` §5a. Do not populate them from memory or press releases without a
 citation row.
 

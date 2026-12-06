@@ -29,7 +29,7 @@ CLEAN = ROOT / "data" / "clean"
 
 METHODS = {
     "netc_onboarding", "reacquire", "loa", "acquirer_agreement",
-    "concessionaire_disclosure", "rti", "signage", "unspecified",
+    "concessionaire_disclosure", "rti", "signage", "acquirer_portal", "unspecified",
 }
 TIERS = {"T1", "T2", "T3", "T4"}
 

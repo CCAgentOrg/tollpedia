@@ -129,3 +129,18 @@ changing bank — an explicit process. That makes acquirer a moving field, track
 list in this file says nothing about acquirers, and an acquirer's presence says nothing about the
 SI. Fill is gated on documents: `docs/RTI-ACQUIRER.md` and the acquirer layer section of
 `docs/COVERAGE.md`.
+
+### Acquirer portals expose their own plaza lists
+
+Acquiring banks run customer portals that list the plazas they serve. Airtel Payments Bank's
+(`netcacq.airtelpayments.bank.in`, "online pass") returns its list at
+`POST /netc-portal/online/v1/fetch-plaza-list`: 114 plazas on 2026-12-06, 97 inside the NHAI
+register and 17 outside it (state-road plazas such as RSRDC's, the 570xxx series, plus test
+entries `PLZ001` and `009003`). The body is an encrypted `key`/`data` pair minted in the page's
+JS, so the endpoint cannot be called cold; replay needs a live browser session. Cloudflare blocks
+this box and headless Chrome; a replay from ocitwo (Indian egress) with the browser's cookies
+worked. `collectors/import_acquirer_portals.py` turns a saved capture plus `.meta.json` sidecar
+into `plaza_acquirer` rows (method `acquirer_portal`, tier T2) and lists unmatched codes in
+`data/clean/acquirer_portal_unmatched.csv`. A portal list covers only that acquirer's plazas and
+is a lead, not a census. Every other `netcacq.<bank>.bank.in` name tested (13 banks) does not
+resolve — the host pattern is Airtel's product naming, not an industry convention.

@@ -77,7 +77,7 @@ Third-party cross-check only (not a source of truth): `github.com/ForceGT/india-
 - `/tollpedia/money` totals are NH/MoRTH collections only; do not present them as "India's toll revenue".
 - Any state figure that appears in copy must cite the state authority's own notice, not our aggregate.
 
-## Acquirer bank mapping — 0 of 1,579 (structural, not filled)
+## Acquirer bank mapping — 97 of 1,579 (6.1%, first source landed 2026-12-06)
 
 Who settles FASTag money at a plaza is a bank, not the system integrator. The fact is recorded at
 NPCI (plaza code × Acquirer ID) and in IHMCL's on-boarding paperwork; NETC PG §9 defines
@@ -88,6 +88,17 @@ The warehouse carries it anyway, ready for the first sourced row: `acquirer` (di
 `collectors/build_acquirer.py` from two hand-editable files, `data/clean/acquirer_members.csv` and
 `data/clean/plaza_acquirer.csv` (rows keyed by `netc_code` or `plaza_id`). `/tollpedia/coverage`
 shows the sourced fraction; `/api/tollpedia/acquirer` serves the current bindings and the
-re-acquisition history. Fill paths, in order of reach: RTI to IHMCL/NHAI (`docs/RTI-ACQUIRER.md`),
-award/LOA documents naming plaza and bank, acquirer FASTag agreements, concessionaire disclosures.
+re-acquisition history. First seed came from the acquirers' own portals: Airtel Payments Bank's
+NETC acquiring site lists 114 plazas, 97 of which key into our register (see `docs/VENDORS.md`).
+Next fill paths, in order of reach: RTI to IHMCL/NHAI (`docs/RTI-ACQUIRER.md`), award/LOA
+documents naming plaza and bank, acquirer FASTag agreements, concessionaire disclosures.
 Every row needs a `source_id` and an evidence tier; verify.py refuses unsourced rows.
+
+First real source: Airtel Payments Bank's NETC acquiring portal. The annual-pass flow on
+`netcacq.airtelpayments.bank.in` calls `POST /netc-portal/online/v1/fetch-plaza-list` and returns
+every plaza that acquirer on-boards — 114 entries on 2026-12-06, of which 97 resolve to a register
+code (imported by `collectors/import_acquirer_portals.py`; capture + sidecar under
+`data/raw/vendors/`). The 17 unresolved ones are mostly state-road plazas absent from the NHAI
+register (RSRDC, 570xxx series) — the same state-toll gap this page documents elsewhere, now seen
+from inside an acquirer list. The portal sits behind Cloudflare; replay the captured request from
+an Indian IP (ocitwo), never from the sandbox, and never commit session cookies.
