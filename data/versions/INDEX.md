@@ -6,6 +6,8 @@ every committed CSV and every served JSON payload, so two builds of the same inp
 
 | version | artifacts | tables | web files | previous |
 | --- | --- | --- | --- | --- |
+| `048092efb1da4a2e` | 2672 | 14 | 2646 | 589e574cd0acfcf9 |
+| `589e574cd0acfcf9` | 2672 | 14 | 2646 | b63acb6fae427610 |
 | `b63acb6fae427610` | 2672 | 14 | 2646 | abe6994343d55943 |
 | `abe6994343d55943` | 2672 | 14 | 2646 | 14f371f38ad55f91 |
 | `14f371f38ad55f91` | 2672 | 14 | 2646 | a343d3181fb2e951 |

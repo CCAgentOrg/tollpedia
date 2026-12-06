@@ -127,7 +127,11 @@ IHMCL on-boards each NETC lane "by an acquirer"; NETC PG §9.3 makes re-acquisit
 changing bank — an explicit process. That makes acquirer a moving field, tracked in
 `plaza_acquirer` (one row per validity window) rather than a single attribute. The SI empanelment
 list in this file says nothing about acquirers, and an acquirer's presence says nothing about the
-SI. Fill is gated on documents: `docs/RTI-ACQUIRER.md` and the acquirer layer section of
+SI. Acquirers run their own NETC self-service portals, and the plaza list behind one is
+evidence of who that acquirer on-boards: `netcacq.airtelpayments.bank.in` `/netc-portal/online/v1/fetch-plaza-list`
+returns 114 plazas (97 keyed, 17 state-road/outside register) and seeded the layer on 2026-12-06.
+The response is AES-wrapped per session, so replay needs a browser capture; the sandbox is
+Cloudflare-blocked, ocitwo is not. Fill the rest via documents: `docs/RTI-ACQUIRER.md` and the acquirer layer section of
 `docs/COVERAGE.md`.
 
 ### Acquirer portals expose their own plaza lists

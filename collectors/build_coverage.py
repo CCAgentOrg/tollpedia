@@ -152,7 +152,9 @@ def main() -> int:
             "plazas_with_any_row": acq_sourced,
             "banks_tracked": acq_banks,
             "re_acquisitions_recorded": acq_changes,
-            "pending": "No published plaza-wise acquirer list. Fill from IHMCL/NPCI on-boarding records (RTI), award/LOA documents, or acquirer FASTag agreements; every row needs a hashed source.",
+            "pending": (f"{acq_total - acq_current} plazas still have no published binding. Seeded from"
+                        " acquirer portal captures; fill the rest from IHMCL/NPCI on-boarding records (RTI),"
+                        " award/LOA documents, or acquirer FASTag agreements. Every row needs a hashed source."),
             "why": [
                 "Each NETC plaza is acquired by an NPCI-certified acquirer bank; plaza code + Acquirer ID are mapped at NPCI (NETC PG §9, Livemint/NPCI clarification).",
                 "Re-acquiring is a defined process (NETC PG §9.3) — a plaza's acquirer does change, and the change is recorded by NPCI and the acquirer banks, not published.",

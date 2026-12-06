@@ -9,7 +9,7 @@ Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifia
 2. `python3 collectors/parse_ihmcl_etc.py` · `parse_ihmcl_pass.py` · `parse_ihmcl_mlff.py` — x/y-position column parsing from `pdftotext -layout` (column x-positions are stable per report family; naive whitespace splitting silently merges `plaza + PIU`). Each report prints rows, months, and a class-sum vs total sanity check.
 3. `python3 collectors/build_all.py` — deterministic build of `data/tollpedia.duckdb` from `data/rajmarg_snapshot.duckdb` (NHAI master, 2026-09-06) + the clean CSVs: `plaza` (master rows + synthetic ids 900001+ for IHMCL-only names), `plaza_alias`, `monthly_etc/pass/mlff`, `rate`. Never parameter-bind `read_csv(?)`/`ATTACH ?` here — that DuckDB build rejects it; use literal paths.
 4. **Provenance chain — run before exporting:** `build_registry.py` → `link_registry.py` →
-   `build_acquirer.py` → `build_quality.py` → `build_economy.py` → `build_verification.py`.
+   `import_acquirer_portals.py` → `build_acquirer.py` → `build_quality.py` → `build_economy.py` → `build_verification.py`.
    `build_all` alone drops `plaza.netc_code`/`identity_method` (added by `build_registry`), so
    exporting straight after step 3 fails on `netc_code`. `build_acquirer` needs `link_registry`
    first because bindings resolve on NETC plaza codes.
