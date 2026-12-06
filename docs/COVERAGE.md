@@ -105,7 +105,9 @@ Payments Bank (two IDs) — plus two processor tenants (Hitachi Payments, ViaPlu
 host does not name (`myfastagnation.co`, `onlinepass.maximusinfoware.in`), which stay labelled
 `Unidentified acquirer (host)` until a document names the bank. The picker's
 captcha is a static image (`/netc-proxy/assets/image/<n>.jpg`) with a case-sensitive answer:
-the captcha gates only the per-plaza redirect, not the list itself.
+the captcha gates only the per-plaza redirect, not the list itself. Re-capture monthly: a
+plaza whose `acquirerId` changes yields a closing window plus a new current row (NETC PG §9.3
+re-acquisition), which is the point of storing windows rather than a single field.
 
 First real source: Airtel Payments Bank's NETC acquiring portal. The annual-pass flow on
 `netcacq.airtelpayments.bank.in` calls `POST /netc-portal/online/v1/fetch-plaza-list` and returns

@@ -54,8 +54,8 @@ from a saved `data/raw/vendors/acquirer_portal_<bank>_<date>.json` + `.meta.json
 store session cookies). **Second source (same day):** the NETC merchant search behind
 `rajmargyatra.nhai.gov.in/nhai/api/monthlypassredirect` — 2,590 merchants whose option values are
 `plazaCode~acquirerId`; `collectors/import_acquirer_merchant_search.py` parses the saved HTML into
-bindings (1,081 matched, 1,509 unmatched non-toll/state entries, 15 acquirer IDs, 5 processor
-tenants unnamed). The per-plaza redirect needs a case-sensitive captcha (static image); the list
+bindings (1,081 matched, 1,509 unmatched non-toll/state entries; 15 acquirer IDs → 9 banks,
+2 processor tenants, 2 hosts no document names). The per-plaza redirect needs a case-sensitive captcha (static image); the list
 itself does not. That portal is behind Cloudflare — replay captures from ocitwo, not the
 sandbox. `/tollpedia/coverage` shows 1,081 of 1,579 (68.5%) and `/api/tollpedia/acquirer` serves
 current bindings + change history. Remaining fill paths: `docs/RTI-ACQUIRER.md` (fileable),
