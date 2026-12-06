@@ -220,3 +220,49 @@ CREATE TABLE IF NOT EXISTS plaza_system (
     source_url          VARCHAR,
     source_tier         VARCHAR
 );
+
+-- ---------------------------------------------------------------------------
+-- acquirer layer (built 2026-12-06). Who settles NETC at the plaza, and when
+-- that changed. NPCI holds the binding as plaza code + Acquirer ID; IHMCL
+-- on-boards each NETC lane "by an acquirer" and defines re-acquisition
+-- (NETC PG sec. 9). Neither publishes a plaza-wise list, so rows arrive one
+-- hashed source at a time: an IHMCL/NHAI RTI reply, an award/LOA, an acquirer
+-- FASTag agreement naming the plaza, or a concessionaire disclosure.
+-- An empty table means "binding not published", never "no acquirer".
+CREATE TABLE IF NOT EXISTS acquirer (
+    acquirer_id    INTEGER,      -- stable local id
+    name           VARCHAR,      -- bank legal name as printed in the source
+    short_name     VARCHAR,
+    kind           VARCHAR,      -- public | private | sfb | payments_bank
+    issuer_live    BOOLEAN,      -- NPCI NETC live-members snapshot; NULL = unknown
+    acquirer_live  BOOLEAN,
+    source_id      VARCHAR,      -- data/sources.csv key for the membership snapshot
+    as_of          VARCHAR
+);
+
+-- one row per (plaza, acquirer, valid_from). A change closes the old row
+-- (valid_to = month the new acquirer went live) and opens a new one.
+-- valid_from/valid_to are copied as printed (YYYY-MM or YYYY-MM-DD).
+CREATE TABLE IF NOT EXISTS plaza_acquirer (
+    plaza_id       BIGINT NOT NULL,
+    acquirer_id    INTEGER NOT NULL,
+    valid_from     VARCHAR NOT NULL,
+    valid_to       VARCHAR,            -- NULL = current
+    method         VARCHAR NOT NULL,   -- netc_onboarding | reacquire | loa | acquirer_agreement | concessionaire_disclosure | rti | signage
+    evidence_tier  VARCHAR NOT NULL,   -- T1..T4 (docs/PROVENANCE.md)
+    source_id      VARCHAR NOT NULL,   -- row in data/sources.csv
+    note           VARCHAR,
+    PRIMARY KEY (plaza_id, valid_from)
+);
+
+CREATE VIEW IF NOT EXISTS plaza_acquirer_current AS
+SELECT plaza_id, acquirer_id, valid_from, method, evidence_tier, source_id
+FROM plaza_acquirer WHERE valid_to IS NULL;
+
+CREATE VIEW IF NOT EXISTS plaza_acquirer_changes AS
+SELECT plaza_id, acquirer_id, valid_from, valid_to, method, evidence_tier, source_id
+FROM plaza_acquirer WHERE valid_to IS NOT NULL
+ORDER BY plaza_id, valid_from;
+
+CREATE VIEW IF NOT EXISTS plaza_acquirer_history AS
+SELECT * FROM plaza_acquirer ORDER BY plaza_id, valid_from;

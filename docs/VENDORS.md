@@ -118,3 +118,14 @@ program — most Indian SMEs don't publish one; (b) anything at all about lane o
 - A vendor named here is *eligible to bid*, not *responsible for* any plaza's behaviour.
 - Any hygiene claim carries its evidence class: contractual (clause), certificate (register),
   observed (this probe), or unknown. Unknown stays unknown.
+
+## Acquirer banks — the layer between the SI and the money
+
+The system integrator runs the lane; the **acquirer bank** settles the NETC transaction and is who
+NPCI actually maps to the plaza (plaza code × Acquirer ID, per NPCI's 2021 FASTag clarification).
+IHMCL on-boards each NETC lane "by an acquirer"; NETC PG §9.3 makes re-acquisition — a plaza
+changing bank — an explicit process. That makes acquirer a moving field, tracked in
+`plaza_acquirer` (one row per validity window) rather than a single attribute. The SI empanelment
+list in this file says nothing about acquirers, and an acquirer's presence says nothing about the
+SI. Fill is gated on documents: `docs/RTI-ACQUIRER.md` and the acquirer layer section of
+`docs/COVERAGE.md`.

@@ -18,6 +18,7 @@ PAYLOAD_BUDGETS = {
     "quality.json": 300 * 1024,
     "economy.json": 300 * 1024,
     "coverage.json": 300 * 1024,
+    "acquirer.json": 512 * 1024,
     "meta.json": 64 * 1024,
     "nh.json": 64 * 1024,
 }
@@ -118,6 +119,29 @@ def main() -> int:
         SELECT 1 FROM monthly_etc_matched m WHERE m.plaza_name = e.plaza_name)""")[0] \
         if q("SELECT count(*) FROM information_schema.tables WHERE table_name='monthly_etc_matched'")[0] else 0
     check("every ETC row has a registry verdict", unwrapped == 0, f"{unwrapped} unclassified rows")
+
+    # acquirer layer — history must stay consistent, every row sourced
+    cur_dupes = q("SELECT count(*) FROM (SELECT plaza_id FROM plaza_acquirer "
+                  "WHERE valid_to IS NULL GROUP BY 1 HAVING count(*) > 1)")[0]
+    check("at most one current acquirer per plaza", cur_dupes == 0, f"{cur_dupes} plazas with two currents")
+    bad_order = q("SELECT count(*) FROM plaza_acquirer WHERE valid_to IS NOT NULL AND valid_to < valid_from")[0]
+    check("acquirer validity windows ordered", bad_order == 0, f"{bad_order}")
+    acq_orphan = q("SELECT count(*) FROM plaza_acquirer WHERE plaza_id NOT IN (SELECT plaza_id FROM plaza)")[0]
+    check("acquirer rows reference plazas", acq_orphan == 0, f"{acq_orphan}")
+    acq_unsourced = q("SELECT count(*) FROM plaza_acquirer WHERE source_id IS NULL OR source_id = ''")[0]
+    check("every acquirer row carries a source id", acq_unsourced == 0, f"{acq_unsourced}")
+    acq_tiers = q("SELECT count(*) FROM plaza_acquirer WHERE evidence_tier NOT IN ('T1','T2','T3','T4')")[0]
+    check("acquirer evidence tiers valid", acq_tiers == 0, f"{acq_tiers}")
+    af = WEB / "acquirer.json"
+    check("acquirer export exists", af.exists(), "web/acquirer.json missing — run collectors/export_web.py")
+    if af.exists():
+        aj = json.loads(af.read_text())
+        n_cur = q("SELECT count(DISTINCT plaza_id) FROM plaza_acquirer_current")[0]
+        n_chg = q("SELECT count(DISTINCT plaza_id) FROM plaza_acquirer WHERE valid_to IS NOT NULL")[0]
+        check("acquirer export matches warehouse",
+              len(aj.get("plazas", {})) == n_cur and len(aj.get("changes", {})) == n_chg
+              and aj.get("coverage", {}).get("within_master") == plazas,
+              f"plazas={len(aj.get('plazas', {}))}/{n_cur} changes={len(aj.get('changes', {}))}/{n_chg}")
     # D23 — the shipped data must carry a version that matches the shipped bytes.
     vf = WEB / "version.json"
     if not vf.exists():

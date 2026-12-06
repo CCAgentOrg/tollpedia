@@ -8,9 +8,14 @@ Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifia
 1. `python3 collectors/fetch_ihmcl.py` — IHMCL monthly ETC / annual-pass / MLFF PDFs. **Must go through ocitwo** (`Skills/ocitwo-access/scripts/ocitwo.sh`): ihmcl.co.in returns Cloudflare 403 from the sandbox. Script does this itself; it wipes the remote tmp dir first.
 2. `python3 collectors/parse_ihmcl_etc.py` · `parse_ihmcl_pass.py` · `parse_ihmcl_mlff.py` — x/y-position column parsing from `pdftotext -layout` (column x-positions are stable per report family; naive whitespace splitting silently merges `plaza + PIU`). Each report prints rows, months, and a class-sum vs total sanity check.
 3. `python3 collectors/build_all.py` — deterministic build of `data/tollpedia.duckdb` from `data/rajmarg_snapshot.duckdb` (NHAI master, 2026-09-06) + the clean CSVs: `plaza` (master rows + synthetic ids 900001+ for IHMCL-only names), `plaza_alias`, `monthly_etc/pass/mlff`, `rate`. Never parameter-bind `read_csv(?)`/`ATTACH ?` here — that DuckDB build rejects it; use literal paths.
-4. `python3 collectors/fetch_poi.py` + `build_poi.py` — Overture places (India bbox, curated categories) → nearest plaza ≤ 7 km. Quarterly.
-5. `python3 collectors/build_economy.py` then `export_web.py` — writes `web/` (`plazas.json`, `nearby/`, `series/`, `economy.json`). zo.space API routes (`/api/tollpedia/*`) and pages (`/tollpedia`, `/tollpedia/money`) read `web/` from disk.
-6. `python3 collectors/version_data.py` — **last step** (D23). Content-addresses the warehouse tables, `data/clean/`, `data/sources.csv` and `web/`, writes `data/versions/<v>.json` (commit it) + `data/versions/INDEX.md`, and points `web/version.json` at them. Re-run after any rebuild; `verify.py` fails while the stamp is stale.
+4. **Provenance chain — run before exporting:** `build_registry.py` → `link_registry.py` →
+   `build_acquirer.py` → `build_quality.py` → `build_economy.py` → `build_verification.py`.
+   `build_all` alone drops `plaza.netc_code`/`identity_method` (added by `build_registry`), so
+   exporting straight after step 3 fails on `netc_code`. `build_acquirer` needs `link_registry`
+   first because bindings resolve on NETC plaza codes.
+5. `python3 collectors/fetch_poi.py` + `build_poi.py` — Overture places (India bbox, curated categories) → nearest plaza ≤ 7 km. Quarterly.
+6. `python3 collectors/build_economy.py` (idempotent here) then `export_web.py` — writes `web/` (`plazas.json`, `nearby/`, `series/`, `economy.json`). zo.space API routes (`/api/tollpedia/*`) and pages (`/tollpedia`, `/tollpedia/money`) read `web/` from disk.
+7. `python3 collectors/version_data.py` — **last step** (D23). Content-addresses the warehouse tables, `data/clean/`, `data/sources.csv` and `web/`, writes `data/versions/<v>.json` (commit it) + `data/versions/INDEX.md`, and points `web/version.json` at them. Re-run after any rebuild; `verify.py` fails while the stamp is stale.
 
 **Quirks that cost a day if forgotten:** fact CSV columns load as VARCHAR (always cast before summing); `snap.plazas.PIU`/`RO` are stringified struct lists — extract with regex, not `json_extract`; `monthly_mlff` legitimately has only ~29 rows (GNSS pilot plazas only).
 
@@ -37,8 +42,20 @@ Where both exist they agree — e.g. Ladowal: NHAI "Ladowal Police Station, Dist
 Overture "PS Ladhowal" 20 m from the barrier. Never merge the two silently; the panel shows the
 NHAI station and the mapped nearest separately.
 
+**Acquirer layer (2026-12-06).** `acquirer` (dimension) + `plaza_acquirer` (one row per validity
+window; `valid_to IS NULL` = current; views `plaza_acquirer_current` / `_changes` / `_history`),
+built by `collectors/build_acquirer.py` from `data/clean/acquirer_members.csv` and
+`data/clean/plaza_acquirer.csv` (rows keyed by `netc_code` or `plaza_id`; unresolved rows are
+printed, never dropped). Live and **empty by design**: NPCI maps plaza code × Acquirer ID and
+IHMCL on-boards each NETC lane by an acquirer with re-acquisition defined (NETC PG §9), but no
+agency publishes a plaza-wise mapping. `/tollpedia/coverage` shows 0 of 1,579 sourced and
+`/api/tollpedia/acquirer` serves current bindings + change history. Fill paths:
+`docs/RTI-ACQUIRER.md` (fileable), award/LOA, acquirer FASTag agreements, concessionaire
+disclosures. `verify.py` enforces ≤1 current row per plaza, ordered windows, real plaza refs, a
+source id and a valid tier on every row — a row without a document cannot enter.
+
 Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`, `amenity`,
-`advisory`, `plaza_lane`, `plaza_system`. Their DDL is final in `schema/tollpedia.sql`; source
+`advisory`, `plaza_lane`, `plaza_system`, acquirer mapping *data*. Their DDL is final in `schema/tollpedia.sql`; source
 inventory in `docs/PLAN.md` §5a. Do not populate them from memory or press releases without a
 citation row.
 
@@ -50,7 +67,7 @@ The Rajmargyatra detail payload has 89 keys and none of them is lane-level (veri
 IHMCL empanels SIs and tenders ETC scope per package, so attribution comes from the RFP
 annexure plus the award/LOA (issues #30, #31). Never call `plaza.lanes` "ETC lanes".
 
-**Vendors (2026-12-05).** `docs/VENDORS.md` + `data/clean/vendor_empanelment.csv` (25 IHMCL-empanelled SIs, 26.04.2024 list) + `data/clean/vendor_web_posture.csv` (A1 corporate-site posture, 12 of 25 domains actually identified). The contractual hygiene bar is quotable from the 2021 RFE (EC-7 certs, EC-9 CERT-In TMS certification, annual CERT-In+SQTC audit as suspension ground). Three rules: empanelled ≠ responsible for a plaza; corporate-site posture ≠ plaza software; a vendor claim ≠ a verified certificate. Re-run `collectors/vendor_probe.py` (GET/HEAD only) after adding a domain; it discards any candidate whose homepage does not mention toll/ETC/FASTag.
+**Vendors (2026-12-05).** `docs/VENDORS.md` + `data/clean/vendor_empanelment.csv` (25 IHMCL-empanelled SIs, 26.04.2024 list) + `data/clean/vendor_web_posture.csv` (A1 corporate-site posture, 12 of 25 domains actually identified). The contractual hygiene bar is quotable from the 2021 RFE (EC-7 certs, EC-9 CERT-In TMS certification, annual CERT-In+SQTC audit as suspension ground). Three rules: empanelled ≠ responsible for a plaza; corporate-site posture ≠ plaza software; a vendor claim ≠ a verified certificate. Acquirer banks are a separate, moving layer — see the acquirer paragraph above. Re-run `collectors/vendor_probe.py` (GET/HEAD only) after adding a domain; it discards any candidate whose homepage does not mention toll/ETC/FASTag.
 
 Verify: `python3 collectors/verify.py` — 33 invariants incl. D10 payload budgets and D23 version freshness; it is the merge gate and must end 0 failed.
 

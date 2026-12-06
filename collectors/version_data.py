@@ -31,6 +31,8 @@ VOLATILE_KEYS = {"built", "generated_at", "loaded", "history", "previous"}
 TABLES = [
     "plaza",
     "plaza_alias",
+    "acquirer",
+    "plaza_acquirer",
     "rate",
     "monthly_etc",
     "monthly_pass",

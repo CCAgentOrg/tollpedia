@@ -236,6 +236,47 @@ def main() -> int:
     (WEB / "police.json").write_text(json.dumps(
         [{"i": r[0][:8], "n": r[1], "p": r[2], "la": r[3], "lo": r[4], "d": r[5], "z": r[6]}
          for r in police_pts], separators=(",", ":")))
+    banks = [
+        {"id": r[0], "n": r[1], "s": r[2], "k": r[3], "acq": r[4]}
+        for r in con.execute(
+            "SELECT acquirer_id, name, short_name, kind, acquirer_live FROM acquirer ORDER BY name"
+        ).fetchall()
+    ]
+    bank_name = {b["id"]: b["n"] for b in banks}
+    acq_cur = con.execute(
+        "SELECT plaza_id, acquirer_id, valid_from, method, evidence_tier FROM plaza_acquirer_current"
+    ).fetchall()
+    acq_hist = con.execute(
+        "SELECT plaza_id, acquirer_id, valid_from, valid_to, method, evidence_tier "
+        "FROM plaza_acquirer ORDER BY plaza_id, valid_from"
+    ).fetchall()
+    total_plazas = con.execute("SELECT count(*) FROM plaza").fetchone()[0]
+    sourced = len({r[0] for r in acq_cur})
+    acquirer_payload = {
+        "generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+        "basis": (
+            "NPCI holds the plaza-code to Acquirer-ID binding and IHMCL on-boards each NETC "
+            "lane by an acquirer (NETC PG sec. 9). No plaza-wise acquirer register is published; "
+            "plazas without an entry are 'not published', never 'no acquirer'."
+        ),
+        "banks": banks,
+        "coverage": {
+            "within_master": total_plazas,
+            "sourced": sourced,
+            "pct": round(100.0 * sourced / total_plazas, 2) if total_plazas else 0.0,
+        },
+        "plazas": {
+            str(r[0]): {"b": bank_name.get(r[1]), "f": r[2], "m": r[3], "t": r[4]} for r in acq_cur
+        },
+        "changes": {},
+    }
+    for pid, aid, vf, vt, meth, etier in acq_hist:
+        if vt is None:
+            continue
+        acquirer_payload["changes"].setdefault(str(pid), []).append(
+            {"b": bank_name.get(aid), "f": vf, "to": vt, "m": meth, "t": etier}
+        )
+    (WEB / "acquirer.json").write_text(json.dumps(acquirer_payload, separators=(",", ":")))
     (WEB / "nh.json").write_text(json.dumps([{"nh": k, "n": len(v)} for k, v in sorted(by_nh.items())], separators=(",", ":")))
 
     series_months = [str(m)[:7] for (m,) in con.execute("SELECT DISTINCT month FROM monthly_etc ORDER BY 1").fetchall()]
@@ -319,6 +360,9 @@ def main() -> int:
         "with_rates": sum(1 for r in out if r["r"]),
         "with_poi": len(list((WEB / "nearby").glob("*.json"))),
         "with_police": len(list(police_by_plaza)),
+        "with_acquirer": len({r[0] for r in acq_cur}),
+        "with_acquirer": len({r[0] for r in acq_cur}),
+        "with_acquirer": len(acq_cur),
         "register_plazas": con.execute("SELECT count(*) FROM fee_plaza_registry").fetchone()[0],
         "with_netc": sum(1 for r in out if r.get("nc")),
         "in_register": sum(1 for r in out if r.get("idm", "").startswith("registry")),
@@ -330,11 +374,13 @@ def main() -> int:
             {"id": "rajmargyatra", "name": "NHAI RajmargYatra plaza master (rates, admin, geometry)", "url": "https://rajmargyatra.nhai.gov.in/", "licence": "public government service", "snapshot": "2026-09-06"},
             {"id": "nhai_register", "name": "NHAI/IHMCL National Highway Fee Plazas register (July 2026) — NETC plaza codes", "url": "https://ihmcl.co.in/fee-plazas/", "licence": "public government document"},
             {"id": "overture", "name": "Overture Maps places (ODbL)", "url": "https://overturemaps.org/", "licence": "ODbL 1.0", "release": "2026-11-18.0"},
+            {"id": "netc_pg", "name": "NPCI NETC FASTag Procedural Guidelines §9 — plaza on-boarding, off-boarding and re-acquisition by acquirer bank", "url": "https://ihmcl.co.in/wp-content/uploads/2020/12/NETC_PG_V1_7_August2020.pdf", "licence": "public procedural document"},
         ],
         "caveats": [
             "Nearby services are OSM/Overture POIs within 7 km straight-line of the plaza, not a curated directory. Absence is common; nothing here is an endorsement.",
             "Hotel price bands are inferences from brand positioning, not live prices.",
             "Corridor order and rates are per-plaza notified rates; a trip's actual toll is the sum of the plazas crossed, which depends on the route taken.",
+            "Plaza acquirer is recorded at NPCI (plaza code + Acquirer ID) and each plaza is on-boarded by an acquirer bank (NETC PG §9). No plaza-wise list is published: a plaza absent from acquirer.json means the binding is not published, never that it has no acquirer.",
         ],
     }
     (WEB / "meta.json").write_text(json.dumps(meta, indent=1))

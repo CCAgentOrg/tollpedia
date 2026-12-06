@@ -76,3 +76,18 @@ Third-party cross-check only (not a source of truth): `github.com/ForceGT/india-
 - Footer on `/tollpedia` states: NH fee plazas only — state, municipal and bridge tolls not yet included.
 - `/tollpedia/money` totals are NH/MoRTH collections only; do not present them as "India's toll revenue".
 - Any state figure that appears in copy must cite the state authority's own notice, not our aggregate.
+
+## Acquirer bank mapping — 0 of 1,579 (structural, not filled)
+
+Who settles FASTag money at a plaza is a bank, not the system integrator. The fact is recorded at
+NPCI (plaza code × Acquirer ID) and in IHMCL's on-boarding paperwork; NETC PG §9 defines
+re-acquisition, so the answer changes over time per plaza. **No agency publishes the mapping.**
+
+The warehouse carries it anyway, ready for the first sourced row: `acquirer` (dimension) and
+`plaza_acquirer` (one row per validity window, `valid_to IS NULL` = current), built by
+`collectors/build_acquirer.py` from two hand-editable files, `data/clean/acquirer_members.csv` and
+`data/clean/plaza_acquirer.csv` (rows keyed by `netc_code` or `plaza_id`). `/tollpedia/coverage`
+shows the sourced fraction; `/api/tollpedia/acquirer` serves the current bindings and the
+re-acquisition history. Fill paths, in order of reach: RTI to IHMCL/NHAI (`docs/RTI-ACQUIRER.md`),
+award/LOA documents naming plaza and bank, acquirer FASTag agreements, concessionaire disclosures.
+Every row needs a `source_id` and an evidence tier; verify.py refuses unsourced rows.

@@ -78,7 +78,6 @@ def main() -> int:
 
     rates_notified = con.execute("SELECT count(*) FROM rate").fetchone()[0]
     txn = con.execute("SELECT sum(total_cnt), sum(total_amt) FROM monthly_etc").fetchone()
-
     gap_rows = con.execute(
         """
         SELECT name, state, netc_code FROM fee_plaza_registry r
@@ -115,6 +114,12 @@ def main() -> int:
             }
         )
 
+    acq_total = con.execute("SELECT count(*) FROM plaza").fetchone()[0]
+    acq_sourced = con.execute("SELECT count(DISTINCT plaza_id) FROM plaza_acquirer").fetchone()[0]
+    acq_current = con.execute("SELECT count(*) FROM plaza_acquirer_current").fetchone()[0]
+    acq_changes = con.execute("SELECT count(*) FROM plaza_acquirer_changes").fetchone()[0]
+    acq_banks = con.execute("SELECT count(*) FROM acquirer").fetchone()[0]
+
     con.close()
 
     payload = {
@@ -141,6 +146,19 @@ def main() -> int:
             "collected_inr": round(float(txn[1] or 0)),
         },
         "rates": {"rows": rates_notified},
+        "acquirer": {
+            "plazas_total": total,
+            "plazas_with_current": acq_current,
+            "plazas_with_any_row": acq_sourced,
+            "banks_tracked": acq_banks,
+            "re_acquisitions_recorded": acq_changes,
+            "pending": "No published plaza-wise acquirer list. Fill from IHMCL/NPCI on-boarding records (RTI), award/LOA documents, or acquirer FASTag agreements; every row needs a hashed source.",
+            "why": [
+                "Each NETC plaza is acquired by an NPCI-certified acquirer bank; plaza code + Acquirer ID are mapped at NPCI (NETC PG §9, Livemint/NPCI clarification).",
+                "Re-acquiring is a defined process (NETC PG §9.3) — a plaza's acquirer does change, and the change is recorded by NPCI and the acquirer banks, not published.",
+                "IHMCL empanels system integrators and tenders ETC scope per package; it does not publish that register as open data.",
+            ],
+        },
         "state_gap": flagship,
         "authorities": [
             {"authority": a, "state": s, "covers": c, "url": u, "probe": p}
