@@ -77,7 +77,7 @@ Third-party cross-check only (not a source of truth): `github.com/ForceGT/india-
 - `/tollpedia/money` totals are NH/MoRTH collections only; do not present them as "India's toll revenue".
 - Any state figure that appears in copy must cite the state authority's own notice, not our aggregate.
 
-## Acquirer bank mapping — 97 of 1,579 (6.1%, first source landed 2026-12-06)
+## Acquirer bank mapping — 1,081 of 1,579 (68.5%), 2026-12-06
 
 Who settles FASTag money at a plaza is a bank, not the system integrator. The fact is recorded at
 NPCI (plaza code × Acquirer ID) and in IHMCL's on-boarding paperwork; NETC PG §9 defines
@@ -93,6 +93,19 @@ NETC acquiring site lists 114 plazas, 97 of which key into our register (see `do
 Next fill paths, in order of reach: RTI to IHMCL/NHAI (`docs/RTI-ACQUIRER.md`), award/LOA
 documents naming plaza and bank, acquirer FASTag agreements, concessionaire disclosures.
 Every row needs a `source_id` and an evidence tier; verify.py refuses unsourced rows.
+
+Second, and much bigger, source: the NETC merchant search behind
+`rajmargyatra.nhai.gov.in/nhai/api/monthlypassredirect`. The page is a picker of 2,590 NETC
+merchants whose option values are `plazaCode~acquirerId` — the NPCI mapping itself, rendered
+client-side. 1,081 of those codes resolve into our register (`collectors/import_acquirer_merchant_search.py`,
+capture `data/raw/vendors/acquirer_merchant_search_rajmarg_2026-12-06.html`); 1,509 are
+non-toll merchants (malls, parking) or state-road plazas outside the register. Fifteen acquirer IDs appear and collapse to nine banks — HDFC, Axis, ICICI (two IDs: national
+and a Maharashtra instance), IDFC FIRST, Kotak, IDBI, Jio Payments Bank, Indian Bank, Airtel
+Payments Bank (two IDs) — plus two processor tenants (Hitachi Payments, ViaPlus) and two the
+host does not name (`myfastagnation.co`, `onlinepass.maximusinfoware.in`), which stay labelled
+`Unidentified acquirer (host)` until a document names the bank. The picker's
+captcha is a static image (`/netc-proxy/assets/image/<n>.jpg`) with a case-sensitive answer:
+the captcha gates only the per-plaza redirect, not the list itself.
 
 First real source: Airtel Payments Bank's NETC acquiring portal. The annual-pass flow on
 `netcacq.airtelpayments.bank.in` calls `POST /netc-portal/online/v1/fetch-plaza-list` and returns

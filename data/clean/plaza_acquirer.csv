@@ -111,3 +111,1084 @@ netc_code,plaza_id,acquirer_name,valid_from,valid_to,method,evidence_tier,source
 320108,,Airtel Payments Bank,2026-12,,acquirer_portal,T2,c94b9fb9ed693fae,portal fetch-plaza-list as 'Puraini Toll Plaza'
 326009,,Airtel Payments Bank,2026-12,,acquirer_portal,T2,c94b9fb9ed693fae,portal fetch-plaza-list as 'Jaggatpur Patti Toll Plaza'
 536883,,Airtel Payments Bank,2026-12,,acquirer_portal,T2,c94b9fb9ed693fae,portal fetch-plaza-list as 'Thayanathuragam Toll Plaza'
+536238,900217,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536238 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536521,1223,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536521 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+244000,368,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 244000 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536402,1220,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536402 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+330113,950031,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330113 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+320053,356,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320053 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+320109,900004,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320109 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536097,900006,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536097 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+350045,929,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350045 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352028,950038,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352028 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536614,1243,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536614 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+187002,173,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 187002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320065,431,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320065 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+320094,496,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320094 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+189001,164,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 189001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536632,1264,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536632 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330100,305,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330100 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536484,1177,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536484 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+311001,900009,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 311001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320090,900010,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320090 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536078,958,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536078 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536457,1166,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536457 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536411,1158,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536411 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536095,1023,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536095 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+215001,298,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 215001 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+352026,900011,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352026 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+320093,477,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320093 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536847,1307,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536847 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+163002,148,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 163002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536081,957,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536081 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+312055,805,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312055 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320028,900012,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320028 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536493,1114,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536493 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340046,900014,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340046 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352067,884,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352067 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536653,1281,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536653 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+330096,10,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330096 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536391,1115,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536391 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340030,510,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340030 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536088,966,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536088 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320076,465,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320076 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+360030,54,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360030 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+320132,950027,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320132 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536498,1116,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536498 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536377,1024,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536377 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+380032,896,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380032 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+320067,286,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320067 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+314028,950021,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314028 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536472,900018,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536472 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320110,1170,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320110 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+349014,483,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349014 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312027,950017,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312027 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320060,229,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320060 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+352031,387,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352031 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+314015,404,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314015 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+340028,580,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340028 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330114,900020,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330114 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+570046,1209,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570046 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536201,900021,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536201 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312002,402,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330116,267,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330116 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356017,154,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356017 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+330117,900023,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330117 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536515,1224,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536515 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+545097,659,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545097 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+570041,783,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570041 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536049,926,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536049 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345068,880,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345068 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312054,798,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312054 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536707,1147,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536707 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+312058,802,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312058 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+350043,1013,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350043 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536745,1266,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536745 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536762,1298,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536762 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+127004,807,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 127004 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+378011,657,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378011 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330121,716,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330121 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536458,1026,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536458 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536208,1027,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536208 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536076,1028,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536076 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320137,772,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320137 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+380019,198,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380019 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+370015,537,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370015 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536492,900025,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536492 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+314038,726,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314038 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+350047,963,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350047 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+520035,900027,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520035 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312066,794,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312066 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+375019,397,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375019 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536575,1249,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536575 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+352045,569,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352045 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352063,834,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352063 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+116001,24,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 116001 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+356016,701,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356016 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+318004,157,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318004 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536332,1117,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536332 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536710,947,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536710 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+370001,423,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330069,377,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330069 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+326005,425,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 326005 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320070,464,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320070 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+370036,919,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370036 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+345036,271,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345036 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+125003,900032,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 125003 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536427,1092,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536427 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536651,1279,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536651 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+201002,279,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 201002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330126,604,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330126 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+380017,236,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380017 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536539,1091,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536539 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536560,1274,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536560 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+352037,420,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352037 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+520038,979,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520038 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536573,1235,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536573 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+313004,709,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 313004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330095,9,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330095 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340019,113,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340019 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352055,622,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352055 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536551,1292,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536551 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536490,1118,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536490 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536776,1296,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536776 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+536513,1185,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536513 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330128,900035,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330128 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+314027,530,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314027 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+345094,890,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345094 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536828,1267,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536828 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+356006,505,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356006 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320134,695,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320134 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+209001,234,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 209001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536194,1082,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536194 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+118002,950007,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 118002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320091,461,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320091 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+326007,900037,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 326007 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336025,685,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336025 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330017,950028,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330017 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340061,900038,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340061 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+375032,789,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375032 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+380022,577,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380022 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312022,405,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312022 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340021,308,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340021 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+314025,950020,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314025 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+314041,885,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314041 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+326006,587,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 326006 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+336014,215,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336014 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312063,902,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312063 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340024,548,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340024 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+570044,913,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570044 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536216,900042,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536216 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+320089,520,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320089 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+217001,316,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 217001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536544,1189,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536544 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312017,442,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312017 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+350029,344,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350029 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336013,71,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336013 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536200,1031,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536200 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536080,900045,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536080 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+320103,900046,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320103 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+349012,513,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349012 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+336023,724,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336023 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+352032,900047,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352032 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546042,932,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546042 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+375026,900048,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375026 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536665,1289,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536665 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536469,1090,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536469 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536647,1271,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536647 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320057,631,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320057 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330130,900049,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330130 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+220003,323,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 220003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330129,718,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330129 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+313005,714,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 313005 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+380023,555,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380023 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+360046,467,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360046 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+375023,759,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375023 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536058,1211,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536058 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360045,22,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360045 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330086,427,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330086 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340048,918,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340048 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536398,1033,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536398 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+356023,7,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356023 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+193001,27,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 193001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+380028,728,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380028 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+157001,950010,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 157001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+312062,777,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312062 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360044,435,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360044 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+546013,988,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546013 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536626,1258,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536626 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312056,1128,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312056 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340044,817,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340044 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+234002,336,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 234002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+314033,674,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314033 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+314014,617,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314014 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356019,25,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356019 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+341101,359,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 341101 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320071,950025,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320071 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340043,821,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340043 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+210001,284,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 210001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536454,1238,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536454 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+155001,117,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 155001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+380027,900055,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380027 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312051,778,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312051 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+140001,111,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 140001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+352013,690,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352013 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345010,472,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345010 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+380026,727,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380026 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536060,948,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536060 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+312003,403,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+185001,132,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 185001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+314029,575,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314029 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536098,1034,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536098 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536307,1078,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536307 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360033,900058,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360033 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+320059,463,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320059 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312021,950016,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312021 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320098,585,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320098 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+312026,551,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312026 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536174,928,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536174 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330127,715,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330127 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+241700,347,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 241700 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+314024,98,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314024 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+345067,292,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345067 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330072,373,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330072 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352049,761,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352049 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+352033,386,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352033 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+350004,367,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350004 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+350102,663,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350102 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+127002,221,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 127002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+360043,23,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360043 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536124,1145,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536124 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+115002,226,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 115002 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+352064,758,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352064 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+159001,274,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 159001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536217,1035,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536217 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+349007,566,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349007 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536084,900064,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536084 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+125002,26,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 125002 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536383,1036,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536383 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+311004,900052,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 311004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+360041,436,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360041 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536451,1089,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536451 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536094,1037,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536094 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536724,1099,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536724 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312061,775,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312061 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345056,582,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345056 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+378007,900068,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378007 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+104002,243,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 104002 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536314,900069,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536314 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536075,1213,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536075 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320069,900070,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320069 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536424,1161,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536424 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+546002,900071,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546002 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340056,922,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340056 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352062,835,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352062 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536328,945,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536328 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+370021,231,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370021 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+314042,888,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314042 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+336010,312,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336010 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+375033,790,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375033 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340020,900073,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340020 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536719,1300,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536719 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320056,900074,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320056 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536048,1018,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536048 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320101,630,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320101 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345007,474,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345007 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+570055,1203,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570055 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352040,900077,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352040 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+205002,193,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 205002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+540009,1229,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 540009 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+379007,950042,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 379007 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+546018,984,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546018 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+326002,414,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 326002 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536068,1139,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536068 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+546011,944,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546011 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+116003,225,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 116003 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345078,645,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345078 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536601,1273,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536601 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536071,1141,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536071 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536475,1173,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536475 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330003,383,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330003 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+546005,900082,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546005 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330097,11,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330097 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+241701,348,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 241701 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+336026,1113,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336026 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+314021,441,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314021 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+314020,440,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314020 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350104,671,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350104 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340026,468,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340026 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536119,995,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536119 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+340045,743,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340045 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+380001,900083,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380001 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+103002,118,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 103002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+350034,492,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350034 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320104,900066,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320104 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536310,1038,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536310 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+317002,950023,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 317002 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+330078,378,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330078 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536426,1039,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536426 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536070,1140,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536070 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+320055,629,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320055 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352059,739,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352059 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320096,574,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320096 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340027,900087,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340027 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352065,836,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352065 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320100,1129,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320100 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+570045,914,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570045 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352038,950039,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352038 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+546003,900067,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546003 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+392019,662,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392019 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+239301,900090,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239301 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+176002,900091,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 176002 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536799,1306,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536799 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536612,1233,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536612 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360066,900092,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360066 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+520033,950046,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520033 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536497,1181,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536497 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+360040,83,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360040 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536311,900093,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536311 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+520036,811,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520036 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320058,632,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320058 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330080,12,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330080 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+314037,683,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314037 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+345046,291,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345046 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+239101,318,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239101 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+352054,637,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352054 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536072,1041,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536072 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+336015,311,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336015 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+312050,750,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312050 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536694,1009,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536694 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330054,1198,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330054 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+378012,686,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378012 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350008,143,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350008 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340057,961,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340057 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536587,1239,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536587 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+356112,993,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356112 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536747,1302,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536747 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330124,603,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330124 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536103,1042,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536103 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536237,1043,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536237 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536471,1112,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536471 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+546001,900100,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546001 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+244001,1204,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 244001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536511,1183,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536511 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+154002,950009,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 154002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312047,950018,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312047 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+392013,188,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392013 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+312070,907,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312070 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536485,1178,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536485 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+311002,900105,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 311002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+370016,531,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370016 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+314026,518,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314026 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+546024,900106,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546024 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330103,100,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330103 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+352048,490,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352048 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+520037,1210,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520037 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536207,920,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536207 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345092,923,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345092 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352068,898,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352068 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+336022,559,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336022 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+352042,1011,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352042 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+280001,371,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 280001 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+375022,950041,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375022 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350030,525,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350030 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+370023,290,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370023 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+375016,136,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375016 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320066,357,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320066 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320111,643,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320111 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536628,1301,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536628 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330092,599,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330092 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350103,665,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350103 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+375011,900112,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375011 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+180002,66,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 180002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536703,1287,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536703 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536434,1044,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536434 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+320092,462,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320092 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340031,950036,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340031 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352047,443,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352047 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356107,699,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356107 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+199002,900114,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 199002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536213,950050,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536213 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330076,428,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330076 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+320087,594,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320087 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+158001,158,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 158001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345080,680,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345080 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+356027,499,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356027 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+375017,395,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375017 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536406,1215,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536406 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330085,426,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330085 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536425,1162,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536425 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+340042,1135,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340042 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+340035,679,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340035 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+356021,4,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356021 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+520034,833,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520034 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+356020,246,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356020 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536613,1244,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536613 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+345033,851,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345033 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+257002,900115,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 257002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+312067,904,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312067 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330018,1197,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330018 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330108,546,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330108 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536079,996,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536079 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+111001,2,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 111001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+356029,703,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356029 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320136,711,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320136 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+341401,900119,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 341401 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+356007,900120,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356007 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+119001,153,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 119001 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536198,925,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536198 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536407,1216,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536407 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+370035,641,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370035 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340029,504,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340029 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340047,755,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340047 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+132001,990,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 132001 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+132002,927,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 132002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536802,1309,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536802 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+311005,900122,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 311005 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+220002,322,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 220002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536409,1218,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536409 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536602,1246,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536602 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+196001,172,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 196001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320113,900123,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320113 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+230001,332,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 230001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536244,1150,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536244 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+536066,931,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536066 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+326009,900126,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 326009 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+349013,481,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349013 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345045,294,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345045 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+546007,950063,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546007 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356108,788,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356108 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536487,1180,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536487 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+205001,232,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 205001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+312032,900129,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312032 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+131001,21,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 131001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536410,1157,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536410 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536465,950058,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536465 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536627,1236,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536627 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+355076,900131,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 355076 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+330088,389,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330088 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536702,950062,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536702 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536120,938,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536120 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+103001,900133,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 103001 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+312064,779,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312064 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+546015,950065,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546015 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352058,669,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352058 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536536,1188,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536536 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536121,955,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536121 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352044,542,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352044 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+545108,976,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545108 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+312048,707,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312048 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+375031,773,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375031 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536372,1087,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536372 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+345041,850,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345041 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536476,1174,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536476 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320064,430,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320064 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320099,612,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320099 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352053,623,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352053 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536093,900136,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536093 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345004,900137,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345034,848,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345034 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345070,583,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345070 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536184,997,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536184 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+520032,832,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520032 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+194001,20,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 194001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345044,293,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345044 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+356025,591,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356025 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345072,539,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345072 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536775,1297,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536775 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+120002,786,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 120002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536086,1001,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536086 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536673,1270,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536673 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536404,1156,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536404 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330030,521,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330030 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+350005,365,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350005 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+318006,950024,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318006 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330087,494,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330087 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+320130,656,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320130 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536393,1153,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536393 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+314036,725,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314036 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+314017,747,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314017 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+352027,208,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352027 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+370026,571,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370026 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+312069,906,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312069 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360062,752,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360062 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+350100,411,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350100 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+356104,782,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356104 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+375030,691,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375030 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+356111,959,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356111 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356028,593,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356028 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356026,900142,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356026 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+375018,396,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375018 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+360037,84,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360037 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536206,1046,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536206 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536467,1168,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536467 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+314040,887,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314040 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+570047,889,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570047 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340062,912,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340062 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536246,1047,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536246 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312049,749,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312049 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340039,668,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340039 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536823,1030,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536823 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+352025,213,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352025 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+320112,900145,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320112 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536684,1304,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536684 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+336019,258,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336019 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+330123,733,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330123 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536706,1073,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536706 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320063,133,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320063 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+360058,667,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360058 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340023,49,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340023 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340025,296,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340025 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536483,1111,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536483 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330093,601,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330093 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536202,1149,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536202 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536682,1290,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536682 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+380029,950043,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380029 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+197001,950012,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 197001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536403,1155,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536403 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312068,905,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312068 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+375020,900147,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375020 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+345043,307,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345043 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+215002,299,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 215002 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330089,950030,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330089 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330016,1195,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330016 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536412,1159,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536412 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340034,568,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340034 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+380020,237,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380020 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312059,803,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312059 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536542,1093,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536542 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312031,613,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312031 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+345073,572,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345073 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536649,1277,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536649 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+330008,756,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330008 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330021,781,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330021 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336005,166,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336005 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312060,776,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312060 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312053,799,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312053 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345069,466,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345069 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+375028,900150,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375028 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+345082,705,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345082 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+546017,985,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546017 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312018,900151,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312018 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+340066,1136,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340066 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312057,800,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312057 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536791,1299,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536791 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+312073,950019,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312073 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340058,897,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340058 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536481,1176,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536481 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330104,340,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330104 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+312025,526,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312025 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+336020,563,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336020 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+360060,692,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360060 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+356018,5,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356018 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+199001,828,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 199001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+392017,610,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392017 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+350031,552,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350031 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+350032,553,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350032 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+330071,900153,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330071 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350026,366,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350026 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+314022,900155,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314022 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330073,950029,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330073 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+550024,670,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 550024 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536671,1251,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536671 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+392016,620,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392016 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536109,1049,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536109 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536413,1108,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536413 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320081,676,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320081 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536615,1242,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536615 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+336008,527,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336008 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+330115,950032,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330115 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536561,1293,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536561 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536743,1171,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536743 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+380033,921,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380033 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+115001,1120,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 115001 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+124001,72,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 124001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536675,1269,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536675 listed under acquirerId 720532 (netc-acq.airtelbank.com) in NETC merchant search
+349010,543,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349010 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536400,1154,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536400 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320075,345,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320075 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320077,578,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320077 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536073,950,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536073 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536514,900140,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536514 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536236,930,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536236 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+540008,900160,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 540008 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536059,1212,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536059 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+169001,17,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 169001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536417,1050,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536417 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+326008,524,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 326008 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+154003,125,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 154003 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+318007,109,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318007 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330061,862,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330061 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330031,522,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330031 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320062,129,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320062 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+140002,162,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 140002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+318012,638,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318012 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330007,152,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330007 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546014,950064,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546014 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312023,400,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312023 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536625,1260,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536625 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330002,382,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330002 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330098,445,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330098 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+212001,167,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 212001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+340063,1019,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340063 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+360051,256,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360051 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330090,355,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330090 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+314016,900170,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314016 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+360050,259,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360050 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330082,432,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330082 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+545107,764,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545107 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536183,1148,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536183 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+545110,975,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545110 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+320133,900171,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320133 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+379005,453,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 379005 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536548,1237,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536548 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536683,1303,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536683 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+163001,900173,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 163001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+239100,950013,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239100 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+318010,375,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318010 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345065,590,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345065 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536431,1107,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536431 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546026,973,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546026 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+378006,532,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378006 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+352030,196,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352030 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+242000,351,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 242000 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+201001,278,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 201001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536500,869,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536500 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+284001,370,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 284001 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+545111,974,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545111 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+352020,533,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352020 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+345077,900177,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345077 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536057,810,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536057 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312019,900178,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312019 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345066,469,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345066 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+336012,69,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336012 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+104001,244,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 104001 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536101,970,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536101 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330102,106,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330102 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536374,1052,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536374 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340006,950035,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340006 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546008,941,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546008 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+314032,950022,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314032 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+127001,64,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 127001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536308,1151,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536308 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536620,1248,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536620 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+381000,753,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 381000 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536325,900179,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536325 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536520,1225,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536520 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+314039,740,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314039 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536477,1256,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536477 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+217002,315,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 217002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+350041,1137,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350041 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+330110,493,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330110 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+235001,650,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 235001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536418,950052,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536418 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+186001,56,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 186001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+378010,538,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378010 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+241900,540,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 241900 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+336006,419,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336006 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345076,1208,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345076 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+356100,410,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356100 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536547,1231,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536547 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+148001,950008,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 148001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+350027,142,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350027 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+380015,238,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380015 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536089,1054,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536089 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+352060,738,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352060 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+352024,192,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352024 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+349009,900182,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349009 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345035,849,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345035 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+137001,326,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 137001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312020,626,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312020 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320054,900185,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320054 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+242001,900186,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 242001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352051,606,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352051 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536749,1079,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536749 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536397,1055,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536397 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536106,951,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536106 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+546019,950066,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546019 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345055,218,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345055 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+320107,900187,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320107 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+370025,573,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370025 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352034,392,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352034 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536105,991,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536105 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536466,1221,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536466 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330107,331,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330107 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345006,475,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345006 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+378004,519,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378004 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345053,306,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345053 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312024,900188,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312024 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+352046,602,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352046 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+520039,950047,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520039 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536061,969,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536061 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+320085,457,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320085 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536664,1257,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536664 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+312052,804,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312052 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345064,488,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345064 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336018,333,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336018 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+546021,980,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546021 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340065,910,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340065 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536517,1254,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536517 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+313003,713,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 313003 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+345052,446,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345052 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+349011,900190,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349011 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350046,901,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350046 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+545106,823,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545106 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536552,1105,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536552 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+243001,380,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 243001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536422,1219,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536422 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+119002,283,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 119002 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330101,51,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330101 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+910002,1240,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 910002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536650,1278,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536650 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+320082,595,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320082 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+345047,696,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345047 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+352066,894,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352066 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+350101,664,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350101 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+392011,950044,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392011 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536450,1056,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536450 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+350033,476,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350033 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+183001,900194,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 183001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536382,1057,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536382 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336021,564,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336021 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536470,1169,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536470 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536385,1058,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536385 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+392018,903,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392018 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+320084,487,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320084 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+356106,698,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356106 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+360032,59,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360032 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+546028,1104,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546028 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+370024,511,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370024 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+540032,816,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 540032 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+239600,325,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239600 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+360039,80,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360039 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352001,900197,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330120,598,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330120 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330057,864,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330057 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+312001,401,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340001,1191,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340037,651,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340037 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+318009,376,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318009 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536850,1308,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536850 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+352022,206,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352022 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+392015,624,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392015 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+187001,175,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 187001 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+199003,509,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 199003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536537,1232,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536537 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536652,1280,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536652 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+546004,900201,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546004 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+378005,314,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378005 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+546000,900202,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546000 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+235002,342,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 235002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330081,719,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330081 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+118001,42,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 118001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330111,682,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330111 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+546031,1190,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546031 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+345083,706,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345083 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330056,859,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330056 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330053,856,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330053 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330074,597,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330074 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+330084,900204,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330084 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536432,1164,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536432 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330075,429,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330075 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536386,1103,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536386 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536099,998,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536099 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+320106,900205,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320106 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330020,449,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330020 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546010,943,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546010 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536083,1000,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536083 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320073,346,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320073 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330055,858,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330055 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345058,489,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345058 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+336009,900206,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336009 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536619,1284,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536619 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+340041,1134,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340041 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+312065,801,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312065 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+349008,567,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349008 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345075,636,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345075 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340005,479,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340005 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536430,1163,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536430 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+375024,647,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375024 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345003,416,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+379006,338,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 379006 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536392,950051,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536392 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+314023,439,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314023 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536480,1175,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536480 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360048,409,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360048 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345093,917,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345093 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+123001,86,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 123001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546039,999,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546039 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330032,523,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330032 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+167002,77,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 167002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+370020,228,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370020 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536709,1252,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536709 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+239700,950014,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239700 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546012,989,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546012 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+352041,839,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352041 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536488,1222,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536488 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352052,607,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352052 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345063,455,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345063 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+345051,900207,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345051 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+370034,640,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370034 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+367007,826,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 367007 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336024,900209,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336024 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+345095,1205,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345095 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+330091,353,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330091 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+349015,660,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 349015 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360049,58,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360049 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+536138,1074,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536138 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536599,1262,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536599 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+340004,478,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+380016,94,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380016 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+320105,900212,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320105 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546025,939,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546025 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+370014,185,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370014 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+379004,452,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 379004 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+392020,763,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392020 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+345074,633,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345074 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546020,982,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546020 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+378009,497,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378009 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536245,937,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536245 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+345059,470,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345059 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536705,1286,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536705 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536051,933,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536051 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536063,1010,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536063 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+330119,689,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330119 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+360029,900213,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360029 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536489,1060,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536489 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536499,1255,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536499 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536829,1311,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536829 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536473,900215,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536473 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340060,949,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340060 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312028,581,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312028 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345037,272,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345037 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+340009,501,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340009 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+320072,495,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320072 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536090,1143,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536090 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+340050,886,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340050 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+570043,909,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570043 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536423,1160,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536423 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+375015,900218,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375015 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+350028,144,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350028 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+336016,281,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336016 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+380025,460,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380025 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+177001,950011,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 177001 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536674,1206,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536674 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360059,891,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360059 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+367004,900222,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 367004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352039,900223,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352039 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+520031,827,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 520031 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312072,792,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312072 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+350044,971,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350044 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+176003,62,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 176003 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+350006,182,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350006 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+392014,950045,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392014 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+392021,748,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392021 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+320108,621,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320108 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+345005,422,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345005 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536681,1272,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536681 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+536408,1217,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536408 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+392023,825,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392023 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536752,1291,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536752 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330106,720,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330106 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+378008,313,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 378008 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+320052,374,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320052 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+220001,321,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 220001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330118,950033,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330118 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+164002,147,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 164002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+356109,883,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356109 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+204001,899,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 204001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+239900,168,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239900 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+330025,900225,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330025 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+320074,52,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320074 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536634,1245,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536634 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+330099,900226,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330099 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536600,1261,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536600 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+345054,53,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345054 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320095,588,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320095 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536842,1253,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536842 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+536641,1250,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536641 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+370017,534,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370017 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536723,1283,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536723 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+375027,791,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375027 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352036,385,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352036 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330059,860,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330059 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+392008,187,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392008 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320102,737,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320102 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+546023,924,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546023 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352035,393,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352035 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536069,1012,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536069 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+239400,339,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239400 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536203,934,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536203 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+345011,473,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345011 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+536336,1061,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536336 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+350007,141,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350007 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+187003,174,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 187003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536122,954,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536122 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536666,1268,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536666 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+380018,327,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380018 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+243000,379,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 243000 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352023,328,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352023 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+320086,812,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320086 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+199005,829,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 199005 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+380014,354,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380014 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+312029,615,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312029 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+360038,85,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360038 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330019,448,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330019 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340051,900237,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340051 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+182001,130,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 182001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+370013,508,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370013 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345062,484,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345062 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+100001,48,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 100001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+151001,300,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 151001 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+536550,1230,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536550 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536312,900238,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536312 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+546022,981,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546022 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536123,1144,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536123 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536313,900240,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536313 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+317003,614,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 317003 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+311003,1125,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 311003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320135,900242,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320135 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+546041,965,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546041 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+345090,741,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345090 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+320080,586,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320080 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+257001,950015,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 257001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+370018,558,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370018 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536482,1097,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536482 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+380012,199,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380012 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320079,900245,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320079 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536043,1017,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536043 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+345061,503,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345061 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536708,1275,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536708 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340032,535,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340032 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340038,900,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340038 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536091,950049,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536091 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536654,950061,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536654 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+320114,950026,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320114 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+190001,424,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 190001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+138001,114,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 138001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330125,950034,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330125 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+375012,875,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375012 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360069,1138,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360069 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345057,900247,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345057 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+320083,608,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320083 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+380031,916,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380031 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+345081,734,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345081 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+120001,156,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 120001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+540007,900248,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 540007 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+570042,908,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 570042 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+314034,900249,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314034 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+340053,892,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340053 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+360054,900250,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360054 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536096,137,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536096 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320078,565,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320078 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+356110,960,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356110 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+210002,285,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 210002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+540006,900251,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 540006 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+139001,115,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 139001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+356008,507,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356008 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536199,900252,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536199 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+320116,708,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320116 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536512,1184,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536512 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330058,865,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330058 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+164001,146,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 164001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330079,900253,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330079 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350035,609,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350035 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+350040,806,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350040 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536449,561,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536449 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+546016,986,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546016 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312035,687,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312035 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+330109,547,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330109 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+216001,900255,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 216001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330004,900256,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330004 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536519,1095,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536519 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+208001,194,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 208001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536795,408,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536795 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+139002,248,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 139002 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+380024,459,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380024 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345071,541,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345071 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+345050,399,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345050 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+245001,358,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 245001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+199004,831,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 199004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+392012,406,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392012 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+360031,900257,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360031 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+375013,135,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375013 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536067,950048,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536067 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536659,1263,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536659 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+375025,648,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 375025 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+370019,536,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370019 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536761,1288,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536761 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536510,1182,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536510 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536309,1064,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536309 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536611,1241,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536611 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+360028,57,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360028 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+370022,233,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 370022 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+350042,992,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350042 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340064,900262,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340064 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+257003,364,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 257003 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345091,882,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345091 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+340010,500,Axis Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340010 listed under acquirerId 700013 (acquirerportal.axis.bank.in) in NETC merchant search
+340002,413,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340002 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+330070,769,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330070 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+312071,878,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312071 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+392010,407,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 392010 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330112,900264,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330112 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+545104,900265,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 545104 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+340052,895,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340052 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+320131,678,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320131 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536337,936,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536337 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+184001,35,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 184001 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536179,1081,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536179 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+312030,616,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 312030 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+352061,765,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352061 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+360067,797,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360067 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+356103,704,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356103 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330122,900258,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330122 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+360068,815,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360068 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+367006,702,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 367006 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536102,972,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536102 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536087,978,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536087 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+356030,751,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356030 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330060,861,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330060 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+546006,900271,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546006 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+360047,900272,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360047 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+127003,65,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 127003 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+330105,721,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330105 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+380030,646,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 380030 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536722,1146,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536722 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536486,950059,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536486 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536459,1083,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536459 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536460,950053,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536460 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536461,950054,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536461 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536462,950055,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536462 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536463,950056,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536463 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536464,950057,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536464 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+536648,1276,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536648 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+180001,6,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 180001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536085,1142,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536085 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+536395,1020,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536395 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+546009,942,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 546009 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+330062,863,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330062 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345060,697,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345060 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+318011,639,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 318011 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+320097,596,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320097 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340054,950037,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340054 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536629,1247,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536629 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536100,967,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536100 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+340040,820,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340040 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+330077,204,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 330077 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+239300,335,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 239300 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+360064,814,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360064 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536780,1021,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536780 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+314018,619,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314018 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+220004,900274,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 220004 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+352057,654,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352057 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+360036,950040,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360036 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+340049,771,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340049 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+360065,795,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360065 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+340036,818,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340036 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+176001,87,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 176001 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+360034,55,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360034 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+167001,79,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 167001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+336007,257,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336007 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+336011,73,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336011 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536744,1165,Indian Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536744 listed under acquirerId 720037 (iblonlinepass.maximusinfoware.com) in NETC merchant search
+336017,900277,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 336017 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+536441,1086,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536441 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+352056,762,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352056 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536104,994,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536104 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+170001,74,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 170001 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+536329,1065,Hitachi Payments (acquirer processor),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536329 listed under acquirerId 720201 (etcdata.hitachi-payments.com) in NETC merchant search
+536419,1110,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536419 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536801,1265,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536801 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+360061,693,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 360061 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+536748,1259,Jio Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536748 listed under acquirerId 720036 (jioonlinepass.maximusinfoware.com) in NETC merchant search
+320068,165,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 320068 listed under acquirerId 720301 (acqweb.icici.bank.in) in NETC merchant search
+345079,658,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 345079 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+340055,953,Airtel Payments Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340055 listed under acquirerId 720039 (netcacq.airtelpayments.bank.in) in NETC merchant search
+340003,900282,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 340003 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+356024,592,ICICI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 356024 listed under acquirerId 720303 (fastagmhlogin.icici.bank.in) in NETC merchant search
+350036,545,IDBI Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 350036 listed under acquirerId 720026 (idbi.sprintpays.com) in NETC merchant search
+352043,544,IDFC FIRST Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 352043 listed under acquirerId 720377 (etoll.idfcbank.com) in NETC merchant search
+536753,1295,Unidentified acquirer (onlinepass.maximusinfoware.in),2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536753 listed under acquirerId 720233 (onlinepass.maximusinfoware.in) in NETC merchant search
+536205,1066,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 536205 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search
+314019,437,Kotak Mahindra Bank,2026-12,,netc_merchant_search,T2,879ed78e0d0ca079,plaza 314019 listed under acquirerId 720022 (kotaknetcacq-onlinepass.comvision.io) in NETC merchant search

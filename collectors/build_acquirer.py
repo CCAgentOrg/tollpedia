@@ -29,7 +29,7 @@ CLEAN = ROOT / "data" / "clean"
 
 METHODS = {
     "netc_onboarding", "reacquire", "loa", "acquirer_agreement",
-    "concessionaire_disclosure", "rti", "signage", "acquirer_portal", "unspecified",
+    "concessionaire_disclosure", "rti", "signage", "acquirer_portal", "netc_merchant_search", "unspecified",
 }
 TIERS = {"T1", "T2", "T3", "T4"}
 
@@ -70,7 +70,13 @@ def main() -> int:
     """)
 
     bindings = CLEAN / "plaza_acquirer.csv"
-    inserted = unresolved = skipped = 0
+    # One row per (plaza, window). When two sources claim the same window, keep the
+    # more specific one: a per-acquirer portal list beats the shared merchant search.
+    PRIORITY = {"acquirer_portal": 0, "netc_onboarding": 0, "reacquire": 0,
+                "loa": 1, "acquirer_agreement": 1, "rti": 1, "signage": 2,
+                "netc_merchant_search": 3, "unspecified": 4}
+    pending: dict[tuple, tuple] = {}
+    inserted = unresolved = skipped = conflicts = 0
     if bindings.exists():
         rows = con.execute(f"""
             SELECT netc_code, plaza_id, acquirer_name, valid_from, valid_to,
@@ -113,12 +119,18 @@ def main() -> int:
             tier = (etier or "T4").strip().upper()
             if tier not in TIERS:
                 raise SystemExit(f"unknown evidence tier {tier!r}")
-            con.execute(
-                "INSERT INTO plaza_acquirer VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                [plaza_id, known[key], vf, ((vt or "").strip() or None), meth, tier,
-                 (sref or "").strip(), (note or "").strip() or None],
-            )
-            inserted += 1
+            row = [plaza_id, known[key], vf, ((vt or "").strip() or None), meth, tier,
+                   (sref or "").strip(), (note or "").strip() or None]
+            seat = (plaza_id, vf)
+            pr = PRIORITY.get(meth, 4)
+            if seat in pending and pending[seat][0] <= pr:
+                conflicts += 1
+                continue
+            pending[seat] = (pr, row)
+
+    for _seat, (_pr, row) in pending.items():
+        con.execute("INSERT INTO plaza_acquirer VALUES (?, ?, ?, ?, ?, ?, ?, ?)", row)
+        inserted += 1
 
     # bindings must point at real plazas; a later registry backfill can add plazas,
     # so re-check rather than trust the insert
