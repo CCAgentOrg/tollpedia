@@ -148,3 +148,14 @@ into `plaza_acquirer` rows (method `acquirer_portal`, tier T2) and lists unmatch
 `data/clean/acquirer_portal_unmatched.csv`. A portal list covers only that acquirer's plazas and
 is a lead, not a census. Every other `netcacq.<bank>.bank.in` name tested (13 banks) does not
 resolve — the host pattern is Airtel's product naming, not an industry convention.
+
+## 6. Where an attack would plausibly start (2026-12-07)
+
+A1 sweep of all 25 empanelled SIs' corporate estates — DNS, TLS handshake, homepage headers,
+certificate transparency — is scored in `data/clean/vendor_cyber.csv` and interpreted in
+`CyberOpsec/reviews/2026-12-07-plaza-si-estate-review.md`. Ranked candidates for "who was running
+the toll-plaza server whose configs were listed": Trafiksol ITS, Tollman International, Techsture
+Technologies, Qualix Information Systems (least-maintained own estate), then Ashoka Buildcon and
+VaaaN Infra on mail/appliance hygiene. Ranking is a prior, not a finding: it is built from
+marketing-site headers, WordPress/PHP versions and sub-host certificates, and it says nothing about
+what runs at a barrier. Confirm nothing until the award/LOA gives a plaza→SI mapping (#30, #31).
