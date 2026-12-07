@@ -127,6 +127,12 @@ def main() -> int:
             continue
         lst.append(ent)
 
+    lane_tmcc: dict[int, tuple] = {}
+    for pid_, ln_, sno_ in con.execute(
+        "SELECT plaza_id, lanes, tmcc_sno FROM plaza_lane_count WHERE plaza_id IS NOT NULL"
+    ).fetchall():
+        lane_tmcc[pid_] = (ln_, sno_)
+
     plazas = con.execute(
         """
         SELECT plaza_id, name, slug, nh_no, state, lat, lon, piu, ro, lanes, project_type,
@@ -189,7 +195,10 @@ def main() -> int:
             "lon": round(float(p["lon"]), 5) if p["lon"] else None,
             "piu": _staff(p["piu"]),
             "ro": _staff(p["ro"]),
-            "lanes": p["lanes"],
+            "lanes": (lane_tmcc.get(pid)[0] if lane_tmcc.get(pid) else p["lanes"]),
+            "ls": ("tmcc" if lane_tmcc.get(pid) else ("nhai" if p["lanes"] else None)),
+            "lane_nhai": p["lanes"],
+            "lane_tmcc": lane_tmcc.get(pid, (None, None))[0],
             "ptype": (p["project_type"] or "").strip() or None,
             "conc": p["concessionaire"],
             "ph": p["nhai_phone"],

@@ -1,0 +1,26 @@
+vendor,empanelled_on,consortium_partner,host,estate_identified,server,powered_by,php_branch,php_eol,tls_protocol,tls_issuer,hsts,csp,xfo,cookie_flags,ct_certs,ct_hosts,operational_hosts_live,login_forms,exposure_score,reasons
+Ashoka Buildcon Ltd,2022-01-05,,ashokabuildcon.com,True,Apache,,,n/a,TLSv1.3,Let's Encrypt,False,False,False,,189,18,mail.ashokabuildcon.com;webmail.ashokabuildcon.com,1,7,"no HSTS/CSP/X-Frame-Options | operational host live: mail.ashokabuildcon.com,webmail.ashokabuildcon.com | staff-facing login form on a public host"
+Green Tech Intelligent Transportation System LLP,2022-01-05,Comnet Vision India,greentechits.com,True,Apache,PHP/8.0.30,8.0,EOL since 2023-11-26,TLSv1.2,Let's Encrypt,False,False,False,X,84,9,,0,6,PHP 8.0 EOL since 2023-11-26 | no HSTS/CSP/X-Frame-Options
+Qualix Information Systems LLP,2021-12-29,,qualix.co.in,True,Apache,PHP/7.4.33,7.4,EOL since 2022-11-28,TLSv1.2,DigiCert Inc,False,False,False,,21,4,,0,6,PHP 7.4 EOL since 2022-11-28 | no HSTS/CSP/X-Frame-Options
+VaaaN Infra Pvt Ltd,2021-12-20,,vaaaninfra.com,True,Apache,PHP/8.4.28,8.4,supported to 2028-12-31,TLSv1.3,Let's Encrypt,False,False,False,,213,73,mail.vaaaninfra.com,0,6,no HSTS/CSP/X-Frame-Options | operational host live: mail.vaaaninfra.com
+Efkon India Pvt Ltd,2022-02-17,,efkonindia.com,True,Apache/2.4.62 (Rocky Linux) OpenSSL/3.5.8,,,n/a,TLSv1.3,Sectigo Limited,True,False,True,,281,19,mail.efkonindia.com,0,4,operational host live: mail.efkonindia.com
+Trafiksol ITS Technologies Pvt Ltd,2022-03-28,,trafiksol.com,True,Apache,PHP/8.2.36,8.2,supported to 2026-12-31,,,False,False,False,,54,4,,0,4,no HSTS/CSP/X-Frame-Options | TLS no handshake
+LogicMo System Pvt Ltd,2022-02-18,Suroj Buildcon Pvt Ltd,logicmo.com,True,Apache,,,n/a,TLSv1.2,Sectigo Limited,False,False,False,,0,0,,0,3,no HSTS/CSP/X-Frame-Options
+ParknSecure India Pvt Ltd,2022-02-11,,parknsecure.com,True,LiteSpeed,,,n/a,TLSv1.3,Let's Encrypt,False,False,False,,164,25,,0,3,no HSTS/CSP/X-Frame-Options
+Rajdeep Info Techno Pvt Ltd,2022-01-03,,rajdeepgroup.com,True,cloudflare,,,n/a,TLSv1.3,Google Trust Services,False,False,False,SHX,243,4,,0,3,no HSTS/CSP/X-Frame-Options
+Techsture Technologies India Pvt Ltd,2023-12-22,Royal Infraengineering Pvt Ltd,techsture.com,True,Microsoft-IIS/10.0,ASP.NET,,n/a,TLSv1.2,"GoDaddy.com, Inc.",False,False,False,,18,2,,0,3,no HSTS/CSP/X-Frame-Options
+Tollman International Pvt Ltd,2023-06-21,Worldfa Exports Pvt Ltd,tollman.co.in,True,,ASP.NET,,n/a,TLSv1.2,Let's Encrypt,False,False,False,,214,4,,0,3,no HSTS/CSP/X-Frame-Options
+VRS Intelligent Innovative System Pvt Ltd,2023-05-17,Speedway Industries Pvt Ltd,vrsiis.com,True,Apache,PHP/8.2.36,8.2,supported to 2026-12-31,TLSv1.2,Starfield Technologies,False,False,False,X,93,6,,0,3,no HSTS/CSP/X-Frame-Options
+Arya Omnitalk Wireless Solutions Pvt Ltd,2021-12-20,,aryaomnitalk.com,True,LiteSpeed,PHP/8.2.36,8.2,supported to 2026-12-31,TLSv1.3,Let's Encrypt,False,True,True,,0,0,,0,1,
+Comvision India Pvt Ltd,2022-01-03,,comvision.in,True,hcdn,PHP/8.2.36,8.2,supported to 2026-12-31,TLSv1.3,Google Trust Services,False,True,False,,20,2,,0,1,
+Devaditya Technocrates LLP,2022-04-18,,devaditya.in,True,cloudflare,,,n/a,TLSv1.3,Google Trust Services,True,False,False,,38,4,,0,1,
+Innovinc Aspire Infratech Solution Pvt Ltd,2023-05-17,RK Chavan Infrastructure Pvt Ltd,innovinc.in,True,cloudflare,,,n/a,TLSv1.3,Let's Encrypt,True,True,True,SHX,0,0,,0,1,
+Tecsidel India Pvt Ltd,2022-01-05,Intelliroute India Services LLP,tecsidel.com,True,hcdn,,,n/a,TLSv1.3,Let's Encrypt,True,True,True,,0,0,,0,1,
+Bisotech India Pvt Ltd,2022-01-13,,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+IBI Group India Pvt Ltd,2022-06-06,,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+Kent Intelligent Transportation System Pvt Ltd,2021-12-20,,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+Metro Infrasys Pvt Ltd,2022-01-03,,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+Prakash Asphaltings and Toll Highways (India) Ltd,2021-12-29,,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+Rudra Techno Care LLP,2022-07-07,Ashirwad Smart Infralink Pvt Ltd,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+Superwave Communication and Infrasolution Pvt Ltd,2022-01-21,,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)
+Technova Software & Hardware Solution Pvt Ltd,2022-03-17,Jai Buildcon Pvt Ltd,,False,,,,n/a,,,,,,,0,0,,0,0,no identifiable web estate (nothing to assess)

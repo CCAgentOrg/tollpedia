@@ -158,6 +158,27 @@ CREATE TABLE IF NOT EXISTS state_rate (
     source_url          VARCHAR
 );
 
+-- plaza_lane_count — the count of tolling lanes at a plaza, as a government
+-- document states it. Built by collectors/import_tmcc_lanes.py from
+-- data/clean/plaza_lanes_tmcc.csv (IHMCL RFP for the TMCC, 2025, Annexure-B:
+-- RO / PIU / plaza / No. of Lanes; 1,198 rows). A count is NOT lane detail:
+-- direction, lane type, gantry and equipment stay in plaza_lane, unpopulated.
+-- plaza.lanes (NHAI plaza master `Toll_Lane`) is the fallback and is kept beside it.
+CREATE TABLE IF NOT EXISTS plaza_lane_count (
+    plaza_id            BIGINT,     -- NULL = the annexure row did not match a plaza
+    lanes               INTEGER,
+    direction           VARCHAR,    -- always 'unknown' here: the annexure has no split
+    tmcc_sno            INTEGER,
+    tmcc_name           VARCHAR,
+    tmcc_ro             VARCHAR,
+    tmcc_piu            VARCHAR,
+    method              VARCHAR,    -- name_exact | name_dup_piu | fuzzy_unique | unmatched
+    score               DOUBLE,
+    source_doc          VARCHAR,
+    source_tier         VARCHAR,    -- T1
+    confidence          VARCHAR     -- confirmed | unmatched
+);
+
 -- plaza_lane — one row per physical tolling lane. Planned (issue #30); empty until an
 -- RFP annexure, MLFF circular annexure or NHAI lane report supplies it. `direction` is
 -- the approach the lane serves; `lane_type` must be observed, never inferred from the

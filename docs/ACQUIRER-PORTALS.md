@@ -52,7 +52,7 @@ per-host observation CSV: `data/raw/vendors/portal-a2-2026-12-06/`,
 | 720377 | etoll.idfcbank.com | ok | ok | Sectigo (CN `etoll.idfcfirst.bank.in`) | 403 Akamai | 403 | absent | "Access Denied" |
 | 720301 | acqweb.icici.bank.in | ok | TLS 1.2 | Sectigo (CN acqweb) | 403 | 404 | absent | Akamai "Access Denied" |
 | 720039 | netcacq.airtelpayments.bank.in | ok (Cloudflare) | ok | DigiCert | 200 | 403 | absent | Cloudflare "Page Not Found" on `/` |
-| 720022 | kotaknetcacq-onlinepass.comvision.io | ok | ok | ZeroSSL `*.comvision.io` | 200 | 404 | absent | "NETC FASTag Acquirer Portal | Comvision" |
+| 720022 | kotaknetcacq-onlinepass.comvision.io | ok | ok | ZeroSSL `*.comvision.io` | 200 | 404 | absent | "NETC FASTag Acquirer Portal |
 | 720303 | fastagmhlogin.icici.bank.in | ok | TLS 1.2 | Sectigo (CN fastagmhlogin) | 302→`/BDash` | 404 | absent | JS redirect, no `Location` header |
 | 720026 | idbi.sprintpays.com | ok | TLS 1.3 | Sectigo (CN idbi.sprintpays.com) | 200 | 404 | absent | "Merchant Test Page", form action `tollFileUpload` (GET → Tomcat 400) |
 | 720201 | etcdata.hitachi-payments.com | ok | TLS 1.3 | DigiCert `*.hitachi-payments.com` | 200 | 404 | absent | "Hitachi Payment Services", ASP.NET WebForms (`__doPostBack`) |

@@ -1,0 +1,1453 @@
+[
+ {
+  "vendor": "Arya Omnitalk Wireless Solutions Pvt Ltd",
+  "host": "aryaomnitalk.com",
+  "candidates": [
+   "aryaomnitalk.com",
+   "omnitalk.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "217.21.95.232"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "aryaomnitalk.com",
+    "not_after": "Jan 22 22:10:09 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "aryaomnitalk.com",
+     "www.aryaomnitalk.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": false,
+    "csp": true,
+    "xfo": true,
+    "xcto": false,
+    "server": "LiteSpeed",
+    "powered_by": "PHP/8.2.36",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow:"
+   ],
+   "title": "India&#039;s Leading Walkie Talkie &amp; Fleet Management Solutions | Arya Omnitalk"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 0,
+   "interesting": [],
+   "earliest": "",
+   "latest": "",
+   "host_count": 0
+  },
+  "sub": []
+ },
+ {
+  "vendor": "VaaaN Infra Pvt Ltd",
+  "host": "vaaaninfra.com",
+  "candidates": [
+   "vaaaninfra.com",
+   "vaaan.in"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "144.208.69.121"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "www.vaaaninfra.com",
+    "not_after": "Jan 12 23:17:18 2027 GMT",
+    "san_count": 7,
+    "sans": [
+     "cpanel.vaaaninfra.com",
+     "cpcalendars.vaaaninfra.com",
+     "cpcontacts.vaaaninfra.com",
+     "mail.vaaaninfra.com",
+     "vaaaninfra.com",
+     "webdisk.vaaaninfra.com",
+     "www.vaaaninfra.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "PHP/8.4.28",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [],
+   "title": "Vaaan Infra - Intelligent Transportation Solutions Provider"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 213,
+   "interesting": [
+    "erp.vaaaninfra.com",
+    "mail.vaaaninfra.com",
+    "webmail.vaaaninfra.com",
+    "www.erp.vaaaninfra.com"
+   ],
+   "earliest": "2017-04-17T11:00:02",
+   "latest": "2027-01-12T12:08:59",
+   "host_count": 73
+  },
+  "sub": [
+   {
+    "host": "erp.vaaaninfra.com",
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "gaierror"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   },
+   {
+    "host": "mail.vaaaninfra.com",
+    "dns": {
+     "a": [
+      "144.208.69.121"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": true,
+     "issuer": "Let's Encrypt",
+     "subject_cn": "www.vaaaninfra.com",
+     "not_after": "Jan 12 23:17:18 2027 GMT",
+     "san_count": 7,
+     "sans": [
+      "cpanel.vaaaninfra.com",
+      "cpcalendars.vaaaninfra.com",
+      "cpcontacts.vaaaninfra.com",
+      "mail.vaaaninfra.com",
+      "vaaaninfra.com",
+      "webdisk.vaaaninfra.com",
+      "www.vaaaninfra.com"
+     ],
+     "protocol": "TLSv1.3"
+    },
+    "scheme": "https",
+    "status": 200,
+    "title": "Vaaan Infra - Intelligent Transportation Solutions Provider",
+    "server": "Apache",
+    "login_form": false
+   },
+   {
+    "host": "webmail.vaaaninfra.com",
+    "dns": {
+     "a": [
+      "40.104.47.98",
+      "40.97.4.45",
+      "52.96.109.146",
+      "52.96.111.18",
+      "52.96.15.2",
+      "52.96.87.210",
+      "52.96.88.2",
+      "52.97.101.18"
+     ],
+     "aaaa": [
+      "2603:1036:207:45a::2",
+      "2603:1036:207:899::2",
+      "2603:1036:302:415e::2"
+     ],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "SSLCertVerificationError"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   },
+   {
+    "host": "www.erp.vaaaninfra.com",
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "gaierror"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   }
+  ]
+ },
+ {
+  "vendor": "Kent Intelligent Transportation System Pvt Ltd",
+  "host": "",
+  "candidates": [
+   "kentits.com",
+   "kentits.in",
+   "kentinfra.in"
+  ]
+ },
+ {
+  "vendor": "Prakash Asphaltings and Toll Highways (India) Ltd",
+  "host": "",
+  "candidates": [
+   "prakashasphaltings.com",
+   "prakashgroup.in",
+   "prakashasphaltings.co.in"
+  ]
+ },
+ {
+  "vendor": "Qualix Information Systems LLP",
+  "host": "qualix.co.in",
+  "candidates": [
+   "qualixinfo.com",
+   "qualix.co.in",
+   "qualixis.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "184.168.102.2"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "DigiCert Inc",
+    "subject_cn": "qualix.co.in",
+    "not_after": "Jan 15 23:59:59 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "qualix.co.in",
+     "www.qualix.co.in"
+    ],
+    "protocol": "TLSv1.2"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "PHP/7.4.33",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow: /wp-admin/",
+    "Disallow: /12-07-2022/"
+   ],
+   "title": "QuaLiX Information System"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 21,
+   "interesting": [],
+   "earliest": "2020-02-20T14:01:56",
+   "latest": "2027-01-15T23:59:59",
+   "host_count": 4
+  },
+  "sub": []
+ },
+ {
+  "vendor": "Metro Infrasys Pvt Ltd",
+  "host": "",
+  "candidates": [
+   "metroinfrasys.com",
+   "metroinfrasys.in"
+  ]
+ },
+ {
+  "vendor": "Rajdeep Info Techno Pvt Ltd",
+  "host": "rajdeepgroup.com",
+  "candidates": [
+   "rajdeepinfotech.com",
+   "rajdeepinfo.in",
+   "rajdeepgroup.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "160.153.0.9"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Google Trust Services",
+    "subject_cn": "rajdeepgroup.com",
+    "not_after": "Mar  5 01:46:01 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "rajdeepgroup.com",
+     "*.rajdeepgroup.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "cloudflare",
+    "powered_by": "",
+    "set_cookie": true,
+    "cookie_flags": "SHX",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow:"
+   ],
+   "title": "Rajdeep Group"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 243,
+   "interesting": [],
+   "earliest": "2018-11-20T05:15:12",
+   "latest": "2027-01-05T01:03:11",
+   "host_count": 4
+  },
+  "sub": []
+ },
+ {
+  "vendor": "Comvision India Pvt Ltd",
+  "host": "comvision.in",
+  "candidates": [
+   "comvision.in",
+   "comvisionindia.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "191.101.104.147",
+     "195.35.60.64"
+    ],
+    "aaaa": [
+     "2a02:4780:1d:d432:ebfc:34f9:c694:ff5d",
+     "2a02:4780:1e:6a17:579f:4b16:1bd4:3ad5"
+    ],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Google Trust Services",
+    "subject_cn": "comvision.in",
+    "not_after": "Feb 14 03:30:31 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "comvision.in",
+     "www.comvision.in"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": false,
+    "csp": true,
+    "xfo": false,
+    "xcto": false,
+    "server": "hcdn",
+    "powered_by": "PHP/8.2.36",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": "WordPress 6.7.12"
+   },
+   "robots": [
+    "Disallow: /wp-content/uploads/wc-logs/",
+    "Disallow: /wp-content/uploads/woocommerce_transient_files/",
+    "Disallow: /wp-content/uploads/woocommerce_uploads/",
+    "Disallow: /*?add-to-cart=",
+    "Disallow: /*?*add-to-cart=",
+    "Disallow: /wp-admin/"
+   ],
+   "title": "comvision.in"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 20,
+   "interesting": [],
+   "earliest": "2025-01-25T13:00:29",
+   "latest": "2026-12-16T04:27:40",
+   "host_count": 2
+  },
+  "sub": []
+ },
+ {
+  "vendor": "Tecsidel India Private Limited",
+  "host": "tecsidel.com",
+  "candidates": [
+   "tecsidel.com",
+   "tecsidel.es"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "191.96.144.114",
+     "212.1.212.199"
+    ],
+    "aaaa": [
+     "2a02:4780:1d:c884:a130:2a2b:1443:a900",
+     "2a02:4780:22:b03f:83c2:c9e6:fcc5:4b1c"
+    ],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "tecsidel.com",
+    "not_after": "Mar  4 09:01:39 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "tecsidel.com",
+     "www.tecsidel.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": true,
+    "csp": true,
+    "xfo": true,
+    "xcto": true,
+    "server": "hcdn",
+    "powered_by": "",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": "WordPress 7.1.5"
+   },
+   "robots": [
+    "Disallow: /wp-admin/"
+   ],
+   "title": "Tecsidel ITS &#8211; Official Website"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 0,
+   "interesting": [],
+   "earliest": "",
+   "latest": "",
+   "host_count": 0
+  },
+  "sub": []
+ },
+ {
+  "vendor": "Ashoka Buildcon Limited",
+  "host": "ashokabuildcon.com",
+  "candidates": [
+   "ashokabuildcon.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "108.161.141.207"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "*.ashokabuildcon.com",
+    "not_after": "Feb 13 08:08:57 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "*.ashokabuildcon.com",
+     "ashokabuildcon.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow: /backup/",
+    "Disallow: /beta/",
+    "Disallow: /testing/",
+    "Disallow: /testing/*",
+    "Disallow: building-projects_backup.php"
+   ],
+   "title": "Ashoka Buildcon Limited"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 189,
+   "interesting": [
+    "erp.ashokabuildcon.com",
+    "mail.ashokabuildcon.com",
+    "webmail.ashokabuildcon.com",
+    "www.mail.ashokabuildcon.com"
+   ],
+   "earliest": "2016-12-14T00:00:00",
+   "latest": "2027-04-25T23:59:59",
+   "host_count": 18
+  },
+  "sub": [
+   {
+    "host": "erp.ashokabuildcon.com",
+    "dns": {
+     "a": [
+      "13.126.234.114",
+      "15.252.225.99"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": true,
+     "issuer": "DigiCert Inc",
+     "subject_cn": "erp.ashokabuildcon.com",
+     "not_after": "Dec 25 23:59:59 2026 GMT",
+     "san_count": 1,
+     "sans": [
+      "erp.ashokabuildcon.com"
+     ],
+     "protocol": "TLSv1.3"
+    },
+    "errors": [
+     "HTTPError",
+     "URLError"
+    ]
+   },
+   {
+    "host": "mail.ashokabuildcon.com",
+    "dns": {
+     "a": [
+      "118.185.230.156",
+      "49.248.143.94"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": true,
+     "issuer": "DigiCert Inc",
+     "subject_cn": "mail.ashokabuildcon.com",
+     "not_after": "Apr 28 23:59:59 2027 GMT",
+     "san_count": 1,
+     "sans": [
+      "mail.ashokabuildcon.com"
+     ],
+     "protocol": "TLSv1.2"
+    },
+    "scheme": "https",
+    "status": 200,
+    "title": "Einteract 4.0",
+    "server": "Eint3",
+    "login_form": false
+   },
+   {
+    "host": "webmail.ashokabuildcon.com",
+    "dns": {
+     "a": [
+      "108.161.141.207"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": true,
+     "issuer": "Let's Encrypt",
+     "subject_cn": "*.ashokabuildcon.com",
+     "not_after": "Feb 13 08:08:57 2027 GMT",
+     "san_count": 2,
+     "sans": [
+      "*.ashokabuildcon.com",
+      "ashokabuildcon.com"
+     ],
+     "protocol": "TLSv1.3"
+    },
+    "scheme": "https",
+    "status": 200,
+    "title": "Webmail Login",
+    "server": "Apache",
+    "login_form": true
+   },
+   {
+    "host": "www.mail.ashokabuildcon.com",
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "gaierror"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   }
+  ]
+ },
+ {
+  "vendor": "Bisotech India Private Limited",
+  "host": "",
+  "candidates": [
+   "bisotechindia.com",
+   "bisotech.in",
+   "bisotech.com"
+  ]
+ },
+ {
+  "vendor": "Superwave Communication and Infrasolution Pvt Ltd",
+  "host": "",
+  "candidates": [
+   "superwave.co.in",
+   "superwaveindia.in",
+   "superwavesolutions.com"
+  ]
+ },
+ {
+  "vendor": "ParknSecure India Pvt Ltd",
+  "host": "parknsecure.com",
+  "candidates": [
+   "parknsecure.com",
+   "parknsecure.in"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "153.92.209.56"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "parknsecure.com",
+    "not_after": "Feb 23 23:08:44 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "parknsecure.com",
+     "www.parknsecure.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "LiteSpeed",
+    "powered_by": "",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": "WordPress 7.1.5"
+   },
+   "robots": [
+    "Disallow: /wp-admin/"
+   ],
+   "title": "Parking Management System in India | PARKnSECURE"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 164,
+   "interesting": [
+    "webmail.parknsecure.com"
+   ],
+   "earliest": "2019-04-23T07:16:35",
+   "latest": "2027-02-10T23:59:59",
+   "host_count": 25
+  },
+  "sub": [
+   {
+    "host": "webmail.parknsecure.com",
+    "dns": {
+     "a": [
+      "153.92.209.56"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "SSLCertVerificationError"
+    },
+    "errors": [
+     "URLError",
+     "HTTPError"
+    ]
+   }
+  ]
+ },
+ {
+  "vendor": "Efkon India Pvt Ltd",
+  "host": "efkonindia.com",
+  "candidates": [
+   "efkonindia.com",
+   "efkon.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "103.53.43.77"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Sectigo Limited",
+    "subject_cn": "efkonindia.com",
+    "not_after": "Dec 21 23:59:59 2026 GMT",
+    "san_count": 2,
+    "sans": [
+     "efkonindia.com",
+     "www.efkonindia.com"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": true,
+    "csp": false,
+    "xfo": true,
+    "xcto": true,
+    "server": "Apache/2.4.62 (Rocky Linux) OpenSSL/3.5.8",
+    "powered_by": "",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow:"
+   ],
+   "title": "Home | STRABAG India"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 281,
+   "interesting": [
+    "mail.efkonindia.com",
+    "webmail.efkonindia.com"
+   ],
+   "earliest": "2013-03-20T14:13:10",
+   "latest": "2026-12-21T23:59:59",
+   "host_count": 19
+  },
+  "sub": [
+   {
+    "host": "mail.efkonindia.com",
+    "dns": {
+     "a": [
+      "103.53.43.77"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "SSLCertVerificationError"
+    },
+    "errors": [
+     "URLError"
+    ],
+    "scheme": "http",
+    "status": 200,
+    "title": "Home | STRABAG India",
+    "server": "Apache/2.4.62 (Rocky Linux) OpenSSL/3.5.8",
+    "login_form": false
+   },
+   {
+    "host": "webmail.efkonindia.com",
+    "dns": {
+     "a": [
+      "115.248.229.102"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "TimeoutError"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   }
+  ]
+ },
+ {
+  "vendor": "Trafiksol ITS Technologies Pvt Ltd",
+  "host": "trafiksol.com",
+  "candidates": [
+   "trafiksol.com",
+   "trafiksol.in"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "184.168.119.128"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": false,
+    "error": "SSLCertVerificationError"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "PHP/8.2.36",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": "All in One SEO (AIOSEO) 4.8.7"
+   },
+   "robots": [],
+   "title": "Traffic Management Systems - Tunnel Management System - Smart Parking Solution"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 54,
+   "interesting": [],
+   "earliest": "2021-02-25T12:12:12",
+   "latest": "2026-12-04T16:41:17",
+   "host_count": 4
+  },
+  "sub": []
+ },
+ {
+  "vendor": "IBI Group India Pvt Ltd",
+  "host": "",
+  "candidates": [
+   "ibigroupindia.com",
+   "ibigroup.com"
+  ]
+ },
+ {
+  "vendor": "Tollman International Pvt Ltd",
+  "host": "tollman.co.in",
+  "candidates": [
+   "tollman.co.in",
+   "tollman.in",
+   "tollmaninternational.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "204.11.58.167"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "tollman.co.in",
+    "not_after": "Feb 25 19:32:36 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "*.tollman.co.in",
+     "tollman.co.in"
+    ],
+    "protocol": "TLSv1.2"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "",
+    "powered_by": "ASP.NET",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow:"
+   ],
+   "title": "Traffic Management System | Smart City Solution | Weight Enforcement System"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 214,
+   "interesting": [
+    "support.tollman.co.in"
+   ],
+   "earliest": "2018-06-16T08:00:40",
+   "latest": "2026-12-27T17:32:38",
+   "host_count": 4
+  },
+  "sub": [
+   {
+    "host": "support.tollman.co.in",
+    "dns": {
+     "a": [
+      "204.11.58.167"
+     ],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": true,
+     "issuer": "Let's Encrypt",
+     "subject_cn": "support.tollman.co.in",
+     "not_after": "Feb 16 09:32:41 2027 GMT",
+     "san_count": 1,
+     "sans": [
+      "support.tollman.co.in"
+     ],
+     "protocol": "TLSv1.2"
+    },
+    "errors": [
+     "HTTPError",
+     "HTTPError"
+    ]
+   }
+  ]
+ },
+ {
+  "vendor": "Green Tech Intelligent Transportation System LLP",
+  "host": "greentechits.com",
+  "candidates": [
+   "greentechits.com",
+   "greentechits.in"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "68.178.145.97"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "www.greentechits.com",
+    "not_after": "Mar  2 04:41:09 2027 GMT",
+    "san_count": 4,
+    "sans": [
+     "cpanel.greentechits.com",
+     "greentechits.com",
+     "webdisk.greentechits.com",
+     "www.greentechits.com"
+    ],
+    "protocol": "TLSv1.2"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "PHP/8.0.30",
+    "set_cookie": true,
+    "cookie_flags": "X",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow: /*.php",
+    "Disallow: /*.html"
+   ],
+   "title": "Toll Management Services &amp; MLFF Systems India | GreenTech ITS"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 84,
+   "interesting": [
+    "mail.greentechits.com",
+    "webmail.greentechits.com"
+   ],
+   "earliest": "2018-07-04T19:27:34",
+   "latest": "2026-10-31T02:49:42",
+   "host_count": 9
+  },
+  "sub": [
+   {
+    "host": "mail.greentechits.com",
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "gaierror"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   },
+   {
+    "host": "webmail.greentechits.com",
+    "dns": {
+     "a": [],
+     "aaaa": [],
+     "mx": [],
+     "ns": [],
+     "cname": []
+    },
+    "tls": {
+     "ok": false,
+     "error": "gaierror"
+    },
+    "errors": [
+     "URLError",
+     "URLError"
+    ]
+   }
+  ]
+ },
+ {
+  "vendor": "Innovinc Aspire Infratech Solution Pvt Ltd",
+  "host": "innovinc.in",
+  "candidates": [
+   "innovinc.in",
+   "innovincaspire.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "23.227.38.32"
+    ],
+    "aaaa": [
+     "2620:127:f00f:5::"
+    ],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Let's Encrypt",
+    "subject_cn": "innovinc.in",
+    "not_after": "Feb 22 11:12:41 2027 GMT",
+    "san_count": 1,
+    "sans": [
+     "innovinc.in"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": true,
+    "csp": true,
+    "xfo": true,
+    "xcto": true,
+    "server": "cloudflare",
+    "powered_by": "",
+    "set_cookie": true,
+    "cookie_flags": "SHX",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow: /admin",
+    "Disallow: /cart/",
+    "Disallow: /*/cart/",
+    "Disallow: /buy/",
+    "Disallow: /checkout",
+    "Disallow: /*/checkout",
+    "Disallow: /checkouts/",
+    "Disallow: /*/checkouts/",
+    "Disallow: /orders",
+    "Disallow: /*/orders",
+    "Disallow: /account",
+    "Disallow: /*/account"
+   ],
+   "title": "Innovinc corporate services &ndash; INNOVINC CORPORATE SERVICES Pvt Ltd"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 0,
+   "interesting": [],
+   "earliest": "",
+   "latest": "",
+   "host_count": 0
+  },
+  "sub": []
+ },
+ {
+  "vendor": "VRS Intelligent Innovative System Pvt Ltd",
+  "host": "vrsiis.com",
+  "candidates": [
+   "vrsiis.com",
+   "vrsintelligent.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "68.178.145.28"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Starfield Technologies",
+    "subject_cn": "vrsiis.com",
+    "not_after": "May  1 11:51:32 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "vrsiis.com",
+     "www.vrsiis.com"
+    ],
+    "protocol": "TLSv1.2"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "PHP/8.2.36",
+    "set_cookie": true,
+    "cookie_flags": "X",
+    "wordpress": true,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow:"
+   ],
+   "title": "VRS - Smart Transportation &amp; Traffic Management Solutions"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 93,
+   "interesting": [],
+   "earliest": "2023-03-24T00:00:00",
+   "latest": "2027-05-01T11:51:32",
+   "host_count": 6
+  },
+  "sub": []
+ },
+ {
+  "vendor": "LogicMo System Pvt Ltd",
+  "host": "logicmo.com",
+  "candidates": [
+   "logicmo.com",
+   "logicmosystem.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "68.178.145.76"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Sectigo Limited",
+    "subject_cn": "*.logicmo.com",
+    "not_after": "May 23 23:59:59 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "*.logicmo.com",
+     "logicmo.com"
+    ],
+    "protocol": "TLSv1.2"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Apache",
+    "powered_by": "",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [],
+   "title": "Home"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 0,
+   "interesting": [],
+   "earliest": "",
+   "latest": "",
+   "host_count": 0
+  },
+  "sub": []
+ },
+ {
+  "vendor": "Technova Software & Hardware Solution Pvt Ltd",
+  "host": "",
+  "candidates": [
+   "technovasoftware.in",
+   "technovaindia.com"
+  ]
+ },
+ {
+  "vendor": "Rudra Techno Care LLP",
+  "host": "",
+  "candidates": [
+   "rudratechnocare.com",
+   "rudratechno.com"
+  ]
+ },
+ {
+  "vendor": "Devaditya Technocrates LLP",
+  "host": "devaditya.in",
+  "candidates": [
+   "devaditya.in",
+   "devadityatechnocrates.com"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "104.21.87.75",
+     "172.67.142.90"
+    ],
+    "aaaa": [
+     "2606:4700:3032::ac43:8e5a",
+     "2606:4700:3035::6815:574b"
+    ],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "Google Trust Services",
+    "subject_cn": "devaditya.in",
+    "not_after": "Mar  1 23:53:52 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "devaditya.in",
+     "*.devaditya.in"
+    ],
+    "protocol": "TLSv1.3"
+   },
+   "web": {
+    "hsts": true,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "cloudflare",
+    "powered_by": "",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /"
+   ],
+   "title": "Portfolio \u2014 Software Engineer"
+  },
+  "ct": {
+   "ok": true,
+   "certs": 38,
+   "interesting": [],
+   "earliest": "2024-08-11T12:42:05",
+   "latest": "2027-01-01T16:55:48",
+   "host_count": 4
+  },
+  "sub": []
+ },
+ {
+  "vendor": "Techsture Technologies India Pvt Ltd",
+  "host": "techsture.com",
+  "candidates": [
+   "techsture.com",
+   "techsture.in"
+  ],
+  "apex": {
+   "status": 200,
+   "dns": {
+    "a": [
+     "50.63.8.129"
+    ],
+    "aaaa": [],
+    "mx": [],
+    "ns": [],
+    "cname": []
+   },
+   "tls": {
+    "ok": true,
+    "issuer": "GoDaddy.com, Inc.",
+    "subject_cn": "www.techsture.com",
+    "not_after": "Feb  6 12:45:11 2027 GMT",
+    "san_count": 2,
+    "sans": [
+     "www.techsture.com",
+     "techsture.com"
+    ],
+    "protocol": "TLSv1.2"
+   },
+   "web": {
+    "hsts": false,
+    "csp": false,
+    "xfo": false,
+    "xcto": false,
+    "server": "Microsoft-IIS/10.0",
+    "powered_by": "ASP.NET",
+    "set_cookie": false,
+    "cookie_flags": "",
+    "wordpress": false,
+    "phpmyadmin_ref": false,
+    "generator": ""
+   },
+   "robots": [],
+   "title": "Techsture Technologies India Pvt. Ltd."
+  },
+  "ct": {
+   "ok": true,
+   "certs": 18,
+   "interesting": [],
+   "earliest": "2017-06-27T04:03:00",
+   "latest": "2027-02-06T12:45:11",
+   "host_count": 2
+  },
+  "sub": []
+ }
+]

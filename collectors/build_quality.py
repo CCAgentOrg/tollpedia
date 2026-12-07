@@ -11,7 +11,7 @@ Weights (total 100)
   A identity & provenance 25  alias match 10 | nh+state 5 | piu+ro 5 | rate order/date 5
   B money                 25  car single 10 | car monthly 5 | all 4 classes 5 | rates <18 months 5
   C traffic               20  15 * months/22 | latest month reported 5
-  D place                 15  coords 5 | lanes 3 | >=3 POI groups 4 | police contact 3
+  D place                 15  coords 5 | lanes 3 (NHAI Toll_Lane or TMCC Annexure-B) | >=3 POI groups 4 | police contact 3
   E contract & admin      15  concessionaire 5 | project+concession type 4 | phone 3 | facilities 3
 
 Grades: A >=85, B >=70, C >=55, D >=40, E <40.
@@ -40,7 +40,8 @@ WITH base AS (
          (SELECT count(DISTINCT vc_class) FROM rate r WHERE r.plaza_id = p.plaza_id) AS classes,
          (SELECT count(*) FROM poi WHERE poi.plaza_id = p.plaza_id) AS poi_n,
          (SELECT count(DISTINCT grp) FROM poi WHERE poi.plaza_id = p.plaza_id) AS poi_groups,
-         (SELECT count(*) FROM plaza_police pp WHERE pp.plaza_id = p.plaza_id) AS police_n
+         (SELECT count(*) FROM plaza_police pp WHERE pp.plaza_id = p.plaza_id) AS police_n,
+         (SELECT lanes FROM plaza_lane_count lc WHERE lc.plaza_id = p.plaza_id LIMIT 1) AS lanes_tmcc
   FROM plaza p
 ), scored AS (
   SELECT *,
@@ -61,7 +62,7 @@ WITH base AS (
     round(15.0 * months / 22.0, 2) AS s_months,
     CASE WHEN last_month = (SELECT max(month) FROM monthly_etc) THEN 5 ELSE 0 END AS s_latest,
     CASE WHEN lat IS NOT NULL AND lon IS NOT NULL THEN 5 ELSE 0 END AS s_coords,
-    CASE WHEN lanes IS NOT NULL AND lanes > 0 THEN 3 ELSE 0 END AS s_lanes,
+    CASE WHEN COALESCE(lanes_tmcc, lanes) IS NOT NULL AND COALESCE(lanes_tmcc, lanes) > 0 THEN 3 ELSE 0 END AS s_lanes,
     CASE WHEN poi_groups >= 3 THEN 4 WHEN poi_groups > 0 THEN 2 ELSE 0 END AS s_poi,
     CASE WHEN police_station IS NOT NULL OR police_n > 0 THEN 3 ELSE 0 END AS s_police,
     CASE WHEN concessionaire IS NOT NULL THEN 5 ELSE 0 END AS s_conc,
@@ -89,7 +90,7 @@ SELECT plaza_id, name, alias_method, months, poi_groups, classes,
     CASE WHEN rates_effective_from IS NULL OR CAST(rates_effective_from AS TIMESTAMP) < DATE '2025-05-01' THEN 'rates possibly stale' END,
     CASE WHEN months = 0 THEN 'no reported traffic' END,
     CASE WHEN lat IS NULL OR lon IS NULL THEN 'no coordinates' END,
-    CASE WHEN lanes IS NULL OR lanes = 0 THEN 'lane count missing' END,
+    CASE WHEN COALESCE(lanes_tmcc, lanes) IS NULL OR COALESCE(lanes_tmcc, lanes) = 0 THEN 'lane count missing' END,
     CASE WHEN poi_groups < 3 THEN 'thin nearby services' END,
     CASE WHEN police_station IS NULL AND police_n = 0 THEN 'no police contact' END,
     CASE WHEN concessionaire IS NULL THEN 'concessionaire unknown' END,

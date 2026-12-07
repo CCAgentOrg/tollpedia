@@ -1,0 +1,1199 @@
+sno,ro,piu,plaza_name,lanes,page
+1,Bangalore,Mysuru,at Fee Plaza Somanahalli,16,118
+2,Bangalore,Dharwad,Hattargi,12,118
+3,Bangalore,Dharwad,Kognoli,12,118
+4,Bangalore,Chitradurga,Guilalu Toll Plaza,12,118
+5,Bangalore,Gulbarga,Mustapur,8,118
+6,Bangalore,Bangalore,Hoskote Toll Plaza,14,118
+7,Bangalore,Tumkur,Rajatadripura Toll Plaza,16,118
+8,Bangalore,Bangalore,Banglaore- Nelamangala Plaza,21,118
+9,Bangalore,Chitradurga,Hirehalli,18,118
+10,Bangalore,Hasan,Shantigrama Toll Plaza,10,118
+11,Bangalore,Dharwad,Nalavadi,10,118
+12,Bangalore,Mysuru,Attigulipura Toll plaza,6,118
+13,Bangalore,Bagalkot,Nagarhalla Toll Plaza,12,118
+14,Bangalore,Dharwad,Bankapur,14,118
+15,Bangalore,Hasan,Nelamangala Toll Plaza,14,118
+16,Bangalore,Bangalore,Mulbagal Toll Plaza,8,118
+17,Bangalore,Mysuru,Kannegala TOLL PLAZA,6,118
+18,Bangalore,Mysuru,Sheshagirihalli Toll Plaza,11,118
+19,Bangalore,Mysuru,Gananguru Toll Plaza,24,118
+20,Bangalore,Hospet,Hitnal,18,118
+21,Bangalore,Mysuru,K N Huindy,8,118
+22,Bangalore,Hospet,Jajirakallu Toll Plaza,18,118
+23,Bangalore,Bangalore,Sundrapalya,16,118
+24,Bangalore,Gulbarga,Mangalgi,8,118
+25,Bangalore,Bangalore,Hulikunte,18,118
+26,Bangalore,Hasan,Chowlagere Toll Plaza,8,118
+27,Bangalore,Mysuru,Sathyagala,10,118
+28,Bangalore,Hospet,Shahapur,12,118
+29,Bangalore,Chitradurga,Karjeevanhally Toll Plaza,12,118
+30,Bangalore,Bagalkot,Kasaba Toll Plaza,12,118
+31,Bangalore,Chitradurga,Chalageri Toll Plaza,12,118
+32,Bangalore,Gulbarga,Kamkole,14,118
+33,Bangalore,Chitradurga,Kananakatte,12,118
+34,Bangalore,Bagalkot,Mulawad Toll Plaza,8,118
+35,Bangalore,Hospet,Vanagiri,12,118
+36,Bangalore,Bangalore,Devanahalli Toll Plaza Page of,24,118
+37,Bangalore,Hasan,at Fee Plaza Kadabhalli (Kirasave) Toll Plaza,10,119
+38,Bangalore,Dharwad,Ganebail Toll Plaza,10,119
+39,Bangalore,Bangalore,Hedaginabele Toll Plaza KM 14,18,119
+40,Bangalore,Bangalore,Agrahara Toll Plaza KM 24,16,119
+41,Bangalore,Bagalkot,Rampur Toll Plaza,8,119
+42,Bangalore,Hasan,Bellur Toll Plaza,14,119
+43,Bangalore,Mangalore,TALAPADY TOLL PLAZA,12,119
+44,Bangalore,Gulbarga,Harwal TOLL PLAZA,4,119
+45,Bangalore,Honanvar,Holegadde,12,119
+46,Bangalore,Bangalore,ATTIBELLE,14,119
+47,Bangalore,Bangalore,ELECTRONIC CITY Phase 1,14,119
+48,Bangalore,Dharwad,Hirebgewadi toll plaza,10,119
+49,Bangalore,Tumkur,Chokkenahalli toll plaza,10,119
+50,Bangalore,Bangalore,Nangli Toll Plaza,10,119
+51,Bangalore,Mysuru,Yeddore Toll Plaza,6,119
+52,Bangalore,Honanvar,Shirur,12,119
+53,Bangalore,Chitradurga,Thimmalapura,12,119
+54,Bangalore,Bangalore,Bagepalli Toll Plaza,8,119
+55,Bangalore,Chitradurga,Balenahalli Toll Plaza,10,119
+56,Bangalore,Gulbarga,Khadernagar Toll Plaza,10,119
+57,Bangalore,Chitradurga,Hebbalu Toll Plaza,16,119
+58,Bangalore,Tumkur,Kulumapalya toll plaza,10,119
+59,Bangalore,Mangalore,HEJAMADI TOLL PLAZA,18,119
+60,Bangalore,Gulbarga,Kannole TOLL PLAZA,4,119
+61,Bangalore,Mangalore,Brahamarakotlu Toll Plaza,6,119
+62,Bangalore,Dharwad,Halligudi Fee Plaza,10,119
+63,Bangalore,Mysuru,Kaniminike Toll Plaza,11,119
+64,Bangalore,Bangalore,Nalluru Devanahalli,18,119
+65,Bangalore,Tumkur,Linglapura,16,119
+66,Bangalore,Bangalore,Krishnarajapura Plaza KM 52,16,119
+67,Bangalore,Mangalore,Sasthan Toll Plaza,12,119
+68,Bangalore,Honanvar,Belekeri,12,119
+69,Bhopal,Chindwara,Khawasa Toll Plaza,18,119
+70,Bhopal,Bhopal,Harshili Toll Plaza,16,119
+71,Bhopal,Chindwara,Chikhalikala,6,119
+72,Bhopal,Gwalior,Para Fee Plaza Page of,10,119
+73,Bhopal,Bhopal,at Fee Plaza Vishankheda,10,120
+74,Bhopal,Ujjain,Tulheda Toll Plaza (Ch. 27+335),8,120
+75,Bhopal,Ujjain,Rojwas,18,120
+76,Bhopal,Bhopal,Sonkacch,10,120
+77,Bhopal,Chhatarpur,Pachwara Toll Plaza,10,120
+78,Bhopal,Ratlam,NayapuraToll Plaza,16,120
+79,Bhopal,Harda,Barwaikheda Toll Plaza,8,120
+80,Bhopal,Gwalior,Ramnagar,8,120
+81,Bhopal,Gwalior,Purankhedi Toll Plaza,12,120
+82,Bhopal,Bhopal,Kachnaria,10,120
+83,Bhopal,Bhopal,Talen Mirzapur Toll Plaza,10,120
+84,Bhopal,Gwalior,Ratirampura,10,120
+85,Bhopal,Indore,Jamli Toll Pllaza,10,120
+86,Bhopal,Indore,Methwada,12,120
+87,Bhopal,Chindwara,Madai Fee Plaza,8,120
+88,Bhopal,Vidisha,Johariya Sheikh Toll Plaza,8,120
+89,Bhopal,Chhatarpur,Devgaon Toll Plaza,10,120
+90,Bhopal,Gwalior,Goragaon Toll Plaza,10,120
+91,Bhopal,Rewa,Bela Toll Plaza,8,120
+92,Bhopal,Ujjain,Nayakheda Toll Plaza ( Ch. 95+058),12,120
+93,Bhopal,Ujjain,Antraliya Toll Plaza (Ch.109+670),12,120
+94,Bhopal,Ujjain,Semli Kakad Toll Plaza (Ch.112+500),8,120
+95,Bhopal,Gwalior,Mundiyar Toll Plaza,8,120
+96,Bhopal,Rewa,Khadda Toll Plaza,6,120
+97,Bhopal,Rewa,Kherwasani TOLL PLAZA,10,120
+98,Bhopal,Ratlam,DalavadaToll Plaza,16,120
+99,Bhopal,Ratlam,DhamnodToll Plaza,18,120
+100,Bhopal,Gwalior,Baretha or Jajau,10,120
+101,Bhopal,Indore,SONWAY Toll Plaza,10,120
+102,Bhopal,Indore,Dattigaon,12,120
+103,Bhopal,Rewa,Sonvarsha Toll Plaza,6,120
+104,Bhopal,Jabalpur,Bahoripar TOLL PLAZA,12,120
+105,Bhopal,Rewa,Palhan Toll Plaza,6,120
+106,Bhopal,Ratlam,DVE Bhuteda Plaza,16,120
+107,Bhopal,Ujjain,Kharsodkhurd Toll Plaza,10,120
+108,Bhopal,Indore,Khalghat Toll Plaza Page of,10,120
+109,Bhopal,Sagar,at Fee Plaza Malthone,8,121
+110,Bhopal,Sagar,Titarpani,8,121
+111,Bhopal,Indore,IDTL Toll Plaza-B,8,121
+112,Bhopal,Jabalpur,Mohtara Toll Plaza,10,121
+113,Bhopal,Sagar,Bakori,8,121
+114,Bhopal,Chindwara,Kelwad,6,121
+115,Bhopal,Chindwara,Jungawani,6,121
+116,Bhopal,Bhopal,Patariya Goyal Toll Plaza,10,121
+117,Bhopal,Jabalpur,Shahpura,10,121
+118,Bhopal,Ujjain,Palkhanda,10,121
+119,Bhopal,Harda,Kundi Toll Plaza,10,121
+120,Bhopal,Indore,IDTL Toll Plaza-A,16,121
+121,Bhopal,Bhopal,Pagara Toll Plaza,12,121
+122,Bhopal,Bhopal,Jogipur Toll Plaza,12,121
+123,Bhopal,Jabalpur,Pandutala Toll Plaza,6,121
+124,Bhopal,Ratlam,NeemthurToll Plaza,16,121
+125,Bhopal,Chindwara,Jaitpur Toll Plaza (RO- Bhopal),6,121
+126,Bhopal,Rewa,Odaki Pipkhar,10,121
+127,Bhopal,Rewa,Shadol/Dhuwar,6,121
+128,Bhopal,Jabalpur,Saliwada Toll Plaza,6,121
+129,Bhopal,Rewa,Mahauri Toll Plaza,8,121
+130,Bhopal,Bhopal,Bagwada Fee Plaza,16,121
+131,Bhopal,Bhopal,Khiriya Fee Plaza,12,121
+132,Bhopal,Vidisha,Newli Fee Plaza,8,121
+133,Bhopal,Ratlam,GarothToll Plaza,14,121
+134,Bhopal,Ratlam,TimarwaniToll Plaza,8,121
+135,Bhopal,Harda,Baharagaon Toll Plaza,10,121
+136,Bhopal,Ujjain,Semalkhedi Fee Plaza,6,121
+137,Bhopal,Rewa,Patharahata Toll Plaza,6,121
+138,Bhopal,Ujjain,Khedakhajuria Toll Plaza( Ch. 40+500),12,121
+139,Bhopal,Sagar,Chitora,8,121
+140,Bhopal,Gwalior,Mud Kheda,12,121
+141,Bhopal,Rewa,Pathoroundi Toll Plaza,6,121
+142,Bhopal,Chhatarpur,Ujara,8,121
+143,Bhopal,Bhopal,Sehatganj,6,121
+144,Bhopal,Gwalior,Raksha Toll Plaza,8,121
+145,Bhopal,Gwalior,Dagrai Toll Plaza,10,121
+146,Bhopal,Harda,Gadha Plaza,10,121
+147,Bhopal,Indore,Mengaon Toll Plaza,12,121
+148,Bhopal,Indore,IVRCL ramp plaza Page of,12,121
+149,Bhopal,Ujjain,at Fee Plaza Barkheda Barod Toll Plaza (Ch. 74+684),12,122
+150,Bhopal,Gwalior,Mehra Toll Plaza,8,122
+151,Bhopal,Gwalior,Panihar,12,122
+152,Bhopal,Ujjain,Chapra,18,122
+153,Bhopal,Chhatarpur,Mungwari Toll Plaza,6,122
+154,Bhopal,Rewa,Majhgawan,6,122
+155,Bhopal,Chindwara,Fulara,6,122
+156,Bhopal,Gwalior,Choundha,10,122
+157,Bhopal,Indore,Mandwara,10,122
+158,Bhopal,Chhatarpur,Lohari Toll Plaza,10,122
+159,Bhopal,Jabalpur,Sarasdol Toll Plaza,18,122
+160,Bhopal,Ujjain,Nipaniya Fee Plaza,6,122
+161,Bhopal,Khandwa,Chhegaon Makhan Toll Plaza,8,122
+162,Bhopal,Sagar,Kishanpura toll plaza,8,122
+163,Bhopal,Ujjain,Mana Toll Plaza,8,122
+164,Bhopal,Ujjain,Mundla Sondhiya Toll Plaza (Ch. 68+220),12,122
+165,Bhopal,Sagar,Karrapur Fee Plaza,8,122
+166,Bhubaneswar,Chandikhole,Bhagada Narayanpur Toll Plaza,12,122
+167,Bhubaneswar,Bhubaneswar,Pipili Toll Plaza,10,122
+168,Bhubaneswar,Chandikhole,SERGARH TOLL PLAZA,8,122
+169,Bhubaneswar,Bhubaneswar,Bandalo/Manguli Toll Plaza,18,122
+170,Bhubaneswar,Keonjhar,Jamudihi Toll Plaza,10,122
+171,Bhubaneswar,Sambalpur,Nunmath Toll Plaza,6,122
+172,Bhubaneswar,Sambalpur,Pudapada Nildungri Toll Plaza,12,122
+173,Bhubaneswar,Keonjhar,Bideibadkudar,14,122
+174,Bhubaneswar,Keonjhar,Khireitangiri Toll Plaza,12,122
+175,Bhubaneswar,Sambalpur,Kadaligarh Toll Plaza,6,122
+176,Bhubaneswar,Keonjhar,Kantaghar,10,122
+177,Bhubaneswar,Keonjhar,Banajodi,10,122
+178,Bhubaneswar,Keonjhar,Janasanpur Toll Plaza,12,122
+179,Bhubaneswar,Keonjhar,Darjing Toll Plaza,10,122
+180,Bhubaneswar,Sambalpur,Hatibari Toll Plaza,10,122
+181,Bhubaneswar,Sambalpur,Sambalpur Baragarh Tollways,8,122
+182,Bhubaneswar,Chandikhole,Srirampur toll plaza,20,122
+183,Bhubaneswar,Dhenkanal,Khairamunda Toll Plaza,8,122
+184,Bhubaneswar,Sambalpur,Dakuamunda Toll Plaza Page of,10,122
+185,Bhubaneswar,Chandikhole,at Fee Plaza Padmanavapur Toll Plaza,10,123
+186,Bhubaneswar,Keonjhar,Kandra Toll Plaza,10,123
+187,Bhubaneswar,Chandikhole,Jharpokharia Toll Plaza,10,123
+188,Bhubaneswar,Keonjhar,Balani plaza,10,123
+189,Bhubaneswar,Dhenkanal,Itapa Toll Plaza,10,123
+190,Bhubaneswar,Behrampur,Karapadu Toll Plaza,10,123
+191,Bhubaneswar,Behrampur,Gurapali Toll Plaza,12,123
+192,Bhubaneswar,Sambalpur,Govindpur Toll Plaza,4,123
+193,Bhubaneswar,Keonjhar,Hasanpur,10,123
+194,Bhubaneswar,Behrampur,Gudipada or Gangapada Toll Plaza,12,123
+195,Bhubaneswar,Dhenkanal,Khamara Toll Plaza,6,123
+196,Bhubaneswar,Chandikhole,Sukhuapada Toll Plaza,10,123
+197,Bhubaneswar,Sambalpur,Bolangir,6,123
+198,Bhubaneswar,Sambalpur,Rangamatia,6,123
+199,Bhubaneswar,Dhenkanal,Rampei Toll Plaza,8,123
+200,Chandigarh,Bhiwani,Amrawali Khera Toll Plaza,10,123
+201,Chandigarh,Chandigarh,BHAGOMAJRA TOLL PLAZA,16,123
+202,Chandigarh,Bhiwani,Gulzarpura Tharua,20,123
+203,Chandigarh,Bhiwani,Bahri Toll Plaza,12,123
+204,Chandigarh,Bhiwani,Kheri Sharaf Ali Toll Plaza,12,123
+205,Chandigarh,Chandigarh,Chandimandir Toll Plaza,16,123
+206,Chandigarh,Ludhiana,Darapur Toll Plaza,10,123
+207,Chandigarh,Bhiwani,Bisalwas Toll Plaza,6,123
+208,Chandigarh,Chandigarh,Paind Toll Plaza,10,123
+209,Chandigarh,Bhiwani,Alewa,20,123
+210,Chandigarh,Ambala,Gharonda Toll Plaza,33,123
+211,Chandigarh,Amritsar,JATL Dhilwan Toll Plaza,12,123
+212,Chandigarh,Hisar,Narwana,12,123
+213,Chandigarh,Bhatinda,Zidda Toll Plaza,10,123
+214,Chandigarh,Ludhiana,Chahar,16,123
+215,Chandigarh,Amritsar,LADPALWAN TOLL PLAZA,10,123
+216,Chandigarh,Hisar,Badopatti,10,123
+217,Chandigarh,Bhatinda,Shekhpura Toll Plaza,6,123
+218,Chandigarh,Bhatinda,Kala Tibba Toll Plaza,8,123
+219,Chandigarh,Ludhiana,Ferozeshah Toll Plaza,8,123
+220,Chandigarh,Bhiwani,Dadri Toll Plaza Page of,10,123
+221,Chandigarh,Amritsar,at Fee Plaza Bhagupur Toll Plaza,6,124
+222,Chandigarh,Hisar,Abubshehar Toll Plaza,4,124
+223,Chandigarh,Amritsar,Waryam Nangal,10,124
+224,Chandigarh,Bhatinda,Lehra Begga Toll Plaza,10,124
+225,Chandigarh,Chandigarh,GMR dapar,12,124
+226,Chandigarh,Bhatinda,Balluana Toll Plaza,9,124
+227,Chandigarh,Bhiwani,Pabanawa Toll Plaza,20,124
+228,Chandigarh,Ludhiana,Karahewala Toll Plaza,6,124
+229,Chandigarh,Ludhiana,Arifke Fee Plaza,6,124
+230,Chandigarh,Ambala,Ghagghar Toll Plaza,17,124
+231,Chandigarh,Ambala,Saini Majra Toll Plaza,10,124
+232,Chandigarh,Bhatinda,Kot Karora Kalan Plaza,12,124
+233,Chandigarh,Chandigarh,beharmpur,10,124
+234,Chandigarh,Bhiwani,Kharkhara Toll Plaza,10,124
+235,Chandigarh,Sonepat,Hassangarh,16,124
+236,Chandigarh,Amritsar,JATL Nijjerpura Toll Plaza,8,124
+237,Chandigarh,Hisar,Khuian Malkna,14,124
+238,Chandigarh,Sonepat,Chhara Toll Plaza,14,124
+239,Chandigarh,Bhiwani,Bainsi Toll Plaza,12,124
+240,Chandigarh,Hisar,Alika Toll Plaza,4,124
+241,Chandigarh,Sonepat,Puthi,10,124
+242,Chandigarh,Bhiwani,Jamni,34,124
+243,Chandigarh,Chandigarh,Dhareri Jattan Toll Plaza,10,124
+244,Chandigarh,Chandigarh,Jaloli Fee Plaza,14,124
+245,Chandigarh,Bhiwani,Chandlana Toll Plaza,12,124
+246,Chandigarh,Bhiwani,Kherari Toll Plaza,12,124
+247,Chandigarh,Hisar,Shergarh Toll Plaza,4,124
+248,Chandigarh,Sonepat,Humanyupur,20,124
+249,Chandigarh,Chandigarh,Dharer Azizpur Toll Plaza,12,124
+250,Chandigarh,Hisar,Mayar Toll Plaza,12,124
+251,Chandigarh,Amritsar,Manan Toll Plaza,6,124
+252,Chandigarh,Sonepat,Issapur Kheri,10,124
+253,Chandigarh,Jalandhar,Chak Bamniya Toll Plaza,10,124
+254,Chandigarh,Chandigarh,MilkMajra Toll Plaza,14,124
+255,Chandigarh,Chandigarh,Kalajhar Toll Plaza,12,124
+256,Chandigarh,Hisar,Bhavdeen Plaza,14,124
+257,Chandigarh,Jalandhar,Harsa Mansar,7,124
+258,Chandigarh,Ludhiana,Chaukiman Toll plaza,10,124
+259,Chandigarh,Sonepat,Jharoti Toll Plaza,16,124
+260,Chandigarh,Bhiwani,Mohna Toll Plaza Page of,10,124
+261,Chandigarh,Bhatinda,at Fee Plaza Khuian Sarvar Plaza,8,125
+262,Chandigarh,Hisar,Jogewal Toll Plaza,8,125
+263,Chandigarh,Chandigarh,Banaundi Toll Plaza,10,125
+264,Chandigarh,Sonepat,Jat Gangaicha Toll Plaza,10,125
+265,Chandigarh,Sonepat,Dahar Toll Plaza,10,125
+266,Chandigarh,Sonepat,Dighal Toll Plaza,10,125
+267,Chandigarh,Amritsar,Usma,10,125
+268,Chandigarh,Hisar,Chaudhrivyas,10,125
+269,Chandigarh,Hisar,Khatkar Toll plaza,10,125
+270,Chandigarh,Sonepat,Makrauli Kalan Toll Plaza,10,125
+271,Chandigarh,Sonepat,Bhagan Toll Plaza,26,125
+272,Chandigarh,Bhiwani,Bass,6,125
+273,Chandigarh,Ludhiana,Mallian Plaza,8,125
+274,Chandigarh,Bhiwani,Kilazafargarh Toll Plaza,10,125
+275,Chandigarh,Bhatinda,Pathrala entry,4,125
+276,Chandigarh,Bhiwani,Bawani Khera,10,125
+277,Chandigarh,Ambala,L&T PANIPAT,21,125
+278,Chandigarh,Bhatinda,Badbar,10,125
+279,Chandigarh,Hisar,Landhari Toll Plaza,14,125
+280,Chandigarh,Jalandhar,Behram,10,125
+281,Chandigarh,Jalandhar,Bachhwan (Bachhuan),10,125
+282,Chandigarh,Hisar,Madina Toll Plaza,12,125
+283,Chandigarh,Sonepat,Kitlana,10,125
+284,Chandigarh,Bhiwani,Peont,8,125
+285,Chandigarh,Bhiwani,Morwala Toll Plaza,6,125
+286,Chandigarh,Bhiwani,Buchawas Toll Plaza,12,125
+287,Chandigarh,Bhiwani,Jat Guwana Toll Plaza,20,125
+288,Chandigarh,Bhiwani,Bhalkhi Toll Plaza,6,125
+289,Chandigarh,Bhiwani,Chabri Toll Plaza,10,125
+290,Chandigarh,Sonepat,Bamla Toll Plaza,12,125
+291,Chandigarh,Bhatinda,Abul Khurana,10,125
+292,Chandigarh,Hisar,Dabwali Toll Plaza,4,125
+293,Chandigarh,Sonepat,Jhinjholi Toll Plaza,16,125
+294,Chandigarh,Bhiwani,Kharak Pandwa,34,125
+295,Chandigarh,Sonepat,Bartana Toll Plaza,16,125
+296,Chandigarh,Sonepat,Chandi Toll Plaza,18,125
+297,Chandigarh,Bhatinda,Jassi Baghwali,16,125
+298,Chandigarh,Chandigarh,GHULAL Toll Plaza,16,125
+299,Chandigarh,Ludhiana,Ladowal Toll Plaza,32,125
+300,Chandigarh,Ambala,Thana Village Toll Plaza,12,125
+301,Chandigarh,Amritsar,Chiddan Toll Plaza Page of,10,125
+302,Chandigarh,Jalandhar,at Fee Plaza Chollang,10,126
+303,Chandigarh,Sonepat,Rohad Toll Plaza,14,126
+304,Chandigarh,Chandigarh,Chottian User fee Plaza,8,126
+305,Chandigarh,Hisar,Chautala Toll Plaza,4,126
+306,Chandigarh,Sonepat,Mohana Toll Plaza,16,126
+307,Chandigarh,Chandigarh,Bajheri Toll Plaza,16,126
+308,Chennai,Viluppuram,Kariyamanglam Toll Plaza,8,126
+309,Chennai,Krishnagiri,Karagadahalli Toll Plaza,20,126
+310,Chennai,Viluppuram,Vikkravandi Toll Plaza,16,126
+311,Chennai,Kancheepuram,Chennasamaduram Toll Plaza,10,126
+312,Chennai,Salem,Keezhkuppam Toll Plaza,6,126
+313,Chennai,Puducherry,Gangarampalayam Toll Plaza,16,126
+314,Chennai,Trichy,Elurpatti Toll Plaza,8,126
+315,Chennai,Viluppuram,Nagampatti Toll Plaza,8,126
+316,Chennai,Krishnagiri,Kadhavani Toll Plaza,10,126
+317,Chennai,Viluppuram,Naglikondan Toll Plaza,8,126
+318,Chennai,Coimbatore,IVRCL Chengapally Tollways Limited (Kaniyur),16,126
+319,Chennai,Viluppuram,Kallakudi Toll plaza,16,126
+320,Chennai,Coimbatore,Velampatti fee plaza,8,126
+321,Chennai,Salem,H. Pudhupatti,8,126
+322,Chennai,Puducherry,Kotthatai,18,126
+323,Chennai,Puducherry,Seliyamedu Toll Plaza,10,126
+324,Chennai,Chennai-2,Vanagaram Toll Plaza,10,126
+325,Chennai,Salem,Vaiguntham Toll Plaza,10,126
+326,Chennai,Viluppuram,Mettupatti Plaza,10,126
+327,Chennai,Viluppuram,Nathakkarai Plaza,10,126
+328,Chennai,Viluppuram,Thennamadevi Toll Plaza,6,126
+329,Chennai,Salem,Vijayamangalam Toll Plaza,10,126
+330,Chennai,Chennai-2,Pattarai Toll Plaza,6,126
+331,Chennai,Viluppuram,Kurungudi,10,126
+332,Chennai,Chennai-2,SURAPATTU TOLL PLAZA,12,126
+333,Chennai,Salem,Omalur Toll Plaza,12,126
+334,Chennai,Salem,Rasampalayam Plaza,12,126
+335,Chennai,Viluppuram,Veeracholapuram Plaza Page of,10,126
+336,Chennai,Krishnagiri,at Fee Plaza Krishnagiri Plaza,16,127
+337,Chennai,Salem,L&T Krishnagiri Thopur Toll Plaza(Palayam),14,127
+338,Chennai,Chennai,Mathur Toll Plaza,10,127
+339,Chennai,Chengalpattu,Athur Toll Plaza,10,127
+340,Chennai,Kancheepuram,SriPerumbadur,10,127
+341,Chennai,Viluppuram,Managethi Toll Plaza,10,127
+342,Chennai,Coimbatore,Madukkarai Toll Plaza,5,127
+343,Chennai,Coimbatore,Pongalur,8,127
+344,Chennai,Krishnagiri,Vaniyambadi Toll Plaza,14,127
+345,Chennai,Krishnagiri,Pallikonda Toll Plaza,20,127
+346,Chennai,Chennai,Nallur Toll Plaza,14,127
+347,Chennai,Puducherry,Pondicherry Tindivanam Toll P,8,127
+348,Chennai,Chennai-2,S.V Puram Toll Plaza,12,127
+349,Chennai,Chengalpattu,Paranur,12,127
+350,Chennai,Salem,Ponnalagaram Toll Plaza,6,127
+351,Chennai,Viluppuram,Enamkariyandal Toll Plaza,6,127
+352,Chennai,Viluppuram,Vallam Toll Plaza,6,127
+353,Chennai,Coimbatore,Vellar,6,127
+354,Chennai,Coimbatore,Ammapettai Toll Plaza,6,127
+355,Dehradun,Najibabad,Jagtapur Patti Toll Plaza,12,127
+356,Dehradun,Roorkee,Sayyad Mazra Toll Plaza,16,127
+357,Dehradun,Roorkee,Bhadarabad TOLL PLAZA,14,127
+358,Dehradun,Rudrapur,DEORIYA,14,127
+359,Dehradun,Roorkee,Sarsawa Toll Plaza,16,127
+360,Dehradun,Rudrapur,Nagla Toll Plaza,8,127
+361,Dehradun,Roorkee,Chhapar TOLL PLAZA,14,127
+362,Dehradun,Roorkee,Ganeshpur Toll plaza,16,127
+363,Dehradun,Vasant Vihar,Lachiwala Toll Plaza,12,127
+364,Dehradun,Rudrapur,Banushi Toll Plaza,8,127
+365,Dehradun,Najibabad,Puraini Toll Plaza,12,127
+366,Dehradun,Vasant Vihar,Shahpur Kalyanpur Fee Plaza,10,127
+367,Dehradun,Roorkee,Bhagwanpur Toll Plaza,16,127
+368,Dehradun,Rudrapur,Koyla TOLL PLAZA,12,127
+369,Delhi,Dwarka,IGI Toll Plaza,1,127
+370,Delhi,Meerut,Chota Mawana,16,127
+371,Delhi,Dwarka,Mundka Toll Plaza Page of,24,127
+372,Delhi,Baghpat,at Fee Plaza Khyawadi Fee Plaza,12,128
+373,Delhi,EPE,Beel Akbarpur,20,128
+374,Delhi,EPE,Main Plaza Village Jakhauli,18,128
+375,Delhi,EPE,Fatehpur Rampur,12,128
+376,Delhi,Baghpat,Bhuni Toll Plaza,8,128
+377,Delhi,EPE,Mavikala,12,128
+378,Delhi,EPE,Maujpur,12,128
+379,Delhi,EPE,Duhai,17,128
+380,Delhi,EPE,Dasana,16,128
+381,Delhi,Meerut,Bhanera,16,128
+382,Delhi,Baghpat,Badgaon Interchange,8,128
+383,Delhi,Sohna,Khalilpur NH fee plaza,16,128
+384,Delhi,Sohna,Kalinger Fee Plaza,6,128
+385,Delhi,Meerut,Mujhera Toll Plaza,16,128
+386,Delhi,Ghaziabad,Sarai Kale Khan DME KM 0000,8,128
+387,Delhi,Ghaziabad,Indirapuram Plaza DME KM 9500,1,128
+388,Delhi,Ghaziabad,Bhojpur Plaza DME KM 4570,8,128
+389,Delhi,Ghaziabad,Kashi Plaza DME KM 5823,23,128
+390,Delhi,Ghaziabad,Dundahera Plaza DME KM 1990,1,128
+391,Delhi,Ghaziabad,Rasoolpur Sikrod DME KM 3134,4,128
+392,Delhi,Ghaziabad,Dasna Plaza DME KM 2760,1,128
+393,Delhi,Baghpat,Jagaheri fee plaza,8,128
+394,Delhi,Meerut,Sivaya Toll Plaza,12,128
+395,Delhi,Dwarka,Kherki Daula Toll Plaza,27,128
+396,Delhi,Rewari,Ghamroj Sohna Road Toll Plaza,24,128
+397,Delhi,Ghaziabad,Badagaom Toll Plaza,9,128
+398,Delhi,Mathura,Mahuvan Toll Plaza,14,128
+399,Delhi,EPE,Chhajju Nagar,18,128
+400,Delhi,Mathura,Karman Toll Plaza,18,128
+401,Delhi,Sohna,Ghata Samsabad Fee Plaza,16,128
+402,Delhi,Baghpat,Jiwana Toll plaza,10,128
+403,Delhi,Mathura,Badarpur faridabad Toll Plaza,35,128
+404,Delhi,Meerut,Kurana Toll Plaza Page of,14,128
+405,Delhi,Mathura,at Fee Plaza Gadpuri Toll Plaza,26,129
+406,Delhi,Sohna,Hilalpur Fee Plaza,32,129
+407,Delhi,Mathura,Kiranj Toll Plaza,16,129
+408,Delhi,Baghpat,Patnipratapur,8,129
+409,Delhi,Baghpat,Jalalpur Interchange,12,129
+410,Delhi,Baghpat,Karaunda Interchange,12,129
+411,Delhi,Baghpat,Bantikheda Interchange,8,129
+412,Delhi,Ghaziabad,Chhajarsi Toll Plaza,18,129
+413,Delhi,Rewari,Kathuwas Toll Plaza,20,129
+414,Delhi,Baghpat,Baleni Fee Plaza,12,129
+415,Delhi,Baghpat,Tamsabad Toll Plaza,8,129
+416,Delhi,Dwarka,Bijwasan,36,129
+417,Delhi,Baghpat,Katha Toll Plaza,20,129
+418,Delhi,Baghpat,Tatiri Interchange,18,129
+419,Delhi,Baghpat,Loni Toll Plaza,14,129
+420,Delhi,Rewari,Sirohi Bahali TOLL PLAZA,18,129
+421,Delhi,Sohna,Sheetal Fee Plaza,16,129
+422,Delhi,Sohna,Pinan Fee Plaza,16,129
+423,Delhi,Baghpat,Dabhedi Toll Plaza,10,129
+424,Delhi,Ghaziabad,Peelak Toll Plaza,12,129
+425,Delhi,Baghpat,Rasoolpur Fee Plaza,20,129
+426,Delhi,Dwarka,Mundka Toll Plaza MLFF,24,129
+427,Gandhinagar,Surat,Ena Toll Plaza,13,129
+428,Gandhinagar,Palanpur,TP29 Bakutra,16,129
+429,Gandhinagar,Surat,Choryasi Toll Plaza,16,129
+430,Gandhinagar,Rajkot,Pithadiya Toll Plaza,10,129
+431,Gandhinagar,Bhavnagar,Velva Toll Plaza,14,129
+432,Gandhinagar,Ahmedabad,Ahmedabad Toll Plaza,8,129
+433,Gandhinagar,Ahmedabad,Ahmedabad Ring Road 2,13,129
+434,Gandhinagar,Gandhidham,Samakhiali,18,129
+435,Gandhinagar,Ahmedabad,Nadiad Toll Plaza,26,129
+436,Gandhinagar,Ahmedabad,Vantada Toll Plaza,10,129
+437,Gandhinagar,Gandhidham,Vaghasiya Toll Plaza,12,129
+438,Gandhinagar,Rajkot,Dari Toll Plaza,10,129
+439,Gandhinagar,Palanpur,TP28 Varonosari,16,129
+440,Gandhinagar,Rajkot,Gorsar Toll Plaza,8,129
+441,Gandhinagar,Palanpur,TP27 Jorawargadh,16,129
+442,Gandhinagar,Godhra,Bhatwada Toll Plaza,8,129
+443,Gandhinagar,Rajkot,Vanana Toll Plaza,8,129
+444,Gandhinagar,Godhra,DodakaToll Plaza,21,129
+445,Gandhinagar,Palanpur,TP24 Nana Masera Page of,6,129
+446,Gandhinagar,Surat,at Fee Plaza Bhagwada Toll Plaza,14,130
+447,Gandhinagar,Ahmedabad,Anand Toll Plaza,8,130
+448,Gandhinagar,Ahmedabad,Pithai Toll Plaza,8,130
+449,Gandhinagar,Rajkot,Bharudi Toll Plaza,10,130
+450,Gandhinagar,Gandhidham,Makhel Toll Plaza,10,130
+451,Gandhinagar,Godhra,Limdi Toll Plaza,6,130
+452,Gandhinagar,Rajkot,Kuchadi Toll Plaza,12,130
+453,Gandhinagar,Palanpur,Bhordu Toll Plaza,8,130
+454,Gandhinagar,Rajkot,Tarana Toll Plaza,10,130
+455,Gandhinagar,Ahmedabad,Vadodara Toll Plaza,18,130
+456,Gandhinagar,Ahmedabad,Vasad,14,130
+457,Gandhinagar,Palanpur,Bhiladi Toll Plaza,10,130
+458,Gandhinagar,Palanpur,Bhalgam,12,130
+459,Gandhinagar,Gandhidham,Mokha Toll Plaza,16,130
+460,Gandhinagar,Godhra,Mandva Toll Plaza,20,130
+461,Gandhinagar,Rajkot,Gadoi Toll Plaza,10,130
+462,Gandhinagar,Palanpur,Panthawada toll plaza,8,130
+463,Gandhinagar,Bhavnagar,Rohisa Toll Plaza,12,130
+464,Gandhinagar,Godhra,SanpaToll Plaza,24,130
+465,Gandhinagar,Godhra,DahegamToll Plaza,49,130
+466,Gandhinagar,Palanpur,TP26 Tharad,16,130
+467,Gandhinagar,Bhavnagar,Nageshri Toll Plaza,12,130
+468,Gandhinagar,Gandhidham,Bhirandiyara,6,130
+469,Gandhinagar,Ahmedabad,Bhat Village Plaza,14,130
+470,Gandhinagar,Godhra,L&T Vadodra (Bharthana),22,130
+471,Gandhinagar,Surat,Boriach Toll Plaza,18,130
+472,Gandhinagar,Ahmedabad,Vavadi Toll Plaza,8,130
+473,Gandhinagar,Palanpur,Varahi Toll Plaza,10,130
+474,Gandhinagar,Rajkot,Dhumiyani Toll Plaza,10,130
+475,Gandhinagar,Palanpur,TP25 Budhanpur,6,130
+476,Gandhinagar,Surat,Moti Naroli,26,130
+477,Gandhinagar,Surat,Ena VME,13,130
+478,Gandhinagar,Gandhidham,Varshamedi Fee Plaza,10,130
+479,Gandhinagar,Ahmedabad,JalalpurGodhaneshvar tollplaza,12,130
+480,Gandhinagar,Ahmedabad,Vejalka toll plaza,12,130
+481,Gandhinagar,Ahmedabad,Kheda,14,130
+482,Gandhinagar,Ahmedabad,Kathpur Toll Plaza,10,130
+483,Gandhinagar,Gandhidham,Surajbari Toll Plaza,16,130
+484,Gandhinagar,Palanpur,UNDVARIYA TOLL PLAZA,8,130
+485,Gandhinagar,Surat,Bhatia Toll Plaza Page of,17,130
+486,Gandhinagar,Bhavnagar,at Fee Plaza Bhadbhid Fee Plaza,14,131
+487,Gandhinagar,Rajkot,Dharampur Danta Toll Plaza,10,131
+488,Gandhinagar,Gandhidham,Kukma Toll Plaza,10,131
+489,Gandhinagar,Ahmedabad,Ahmedabad (Ring Road) Toll Plaza,13,131
+490,Gandhinagar,Palanpur,KHEMANA TOLL PLAZA,8,131
+491,Gandhinagar,Surat,Mandal Toll Plaza,18,131
+492,Gandhinagar,Rajkot,Okhamadi Toll Plaza,12,131
+493,Gandhinagar,Bhavnagar,Kobadi Toll Plaza,14,131
+494,Gandhinagar,Bhavnagar,Sundarpara,14,131
+495,Gandhinagar,Godhra,FajalpurToll Plaza,28,131
+496,Gandhinagar,Godhra,SamiyalaToll Plaza,40,131
+497,Gandhinagar,Ahmedabad,Valinda Toll Plaza,12,131
+498,Goa,Goa,Sukekulan Mopa Toll Plaza,12,131
+499,Guwahati,Shillong,Lomshinong,6,131
+500,Guwahati,Shillong,Deingpasoh Toll Plaza,6,131
+501,Guwahati,Shillong,Pasyih Toll Plaza,6,131
+502,Guwahati,Haflong,Manderdisa,6,131
+503,Guwahati,Haflong,Balachera,6,131
+504,Guwahati,Bongoigaon,Dahalapara Toll Plaza,10,131
+505,Guwahati,Guwahati,Raha,10,131
+506,Guwahati,Guwahati,Mikirati Hawgaon Toll Plaza,6,131
+507,Guwahati,Bongoigaon,TeliparaToll Plaza,8,131
+508,Guwahati,Guwahati,Rangamati Fee Plaza,10,131
+509,Guwahati,Bongoigaon,Patgaon Toll Plaza,6,131
+510,Guwahati,Shillong,Pahammawlein Toll Plaza,7,131
+511,Guwahati,Guwahati,Nazirakhat Toll Plaza,6,131
+512,Guwahati,Guwahati,Madanpur Toll Plaza,8,131
+513,Guwahati,Bongoigaon,Galia Toll Plaza,8,131
+514,Guwahati,Guwahati,Sulung Fee Plaza,8,131
+515,Hyderabad,Khammam,Painampalli Toll Plaza,10,131
+516,Hyderabad,Hyderabad,Pantangi,16,131
+517,Hyderabad,Khammam,Alagapada Toll Plaza,8,131
+518,Hyderabad,Mancherial,Mandamarri Toll Plaza,8,131
+519,Hyderabad,Warangal,Guduru Toll Plaza,16,131
+520,Hyderabad,Nirmal,Indalwai,12,131
+521,Hyderabad,Warangal,Komalla Fee Plaza,14,131
+522,Hyderabad,Nirmal,Rolmamda Toll Plaza,12,131
+523,Hyderabad,Nirmal,Manoharabad Page of,12,131
+524,Hyderabad,Hyderabad,at Fee Plaza Konetipuram,6,132
+525,Hyderabad,Warangal,Komatipalli Fee Plaza,10,132
+526,Hyderabad,Khammam-2,Singarajupally Toll Plaza,6,132
+527,Hyderabad,Nirmal,Gamjal Toll Plaza,12,132
+528,Hyderabad,Warangal,Muthojipet,5,132
+529,Hyderabad,Khammam,Gowraram Toll Plaza,6,132
+530,Hyderabad,Gajwel,Gummadidala Toll Plaza,12,132
+531,Hyderabad,Mancherial,Sarandi,10,132
+532,Hyderabad,Hyderabad,Raikal Toll Plaza,14,132
+533,Hyderabad,Gajwel,Dharmaram Toll Plaza,18,132
+534,Hyderabad,Gajwel,Taddanpally Toll Plaza,8,132
+535,Hyderabad,Hyderabad,Chillakallu,12,132
+536,Hyderabad,Nirmal,Bhiknoor Toll Plaza,8,132
+537,Hyderabad,Mahabubnagar,Kachwar Fee Plaza,6,132
+538,Hyderabad,Mahabubnagar,Sakapur Toll plaza,12,132
+539,Hyderabad,Hyderabad,Kadthal Toll Plaza,6,132
+540,Hyderabad,Hyderabad,Chitlapalli Toll Plaza,12,132
+541,Hyderabad,Khammam-2,Yerkaram Toll Plaza,8,132
+542,Hyderabad,Khammam,Kothagudem Toll Plaza,6,132
+543,Hyderabad,Khammam-2,Singarenipalli Toll Plaza,16,132
+544,Hyderabad,Warangal,Medipally,6,132
+545,Hyderabad,Hyderabad,Koralaphad,12,132
+546,Hyderabad,Nirmal,Pippalwada,12,132
+547,Hyderabad,Warangal,Jawahar Nagar Toll Plaza,8,132
+548,Hyderabad,Khammam,Yerraboinapalli,8,132
+549,Hyderabad,Mahabubnagar,Pullur Toll Plaza,12,132
+550,Hyderabad,Warangal,Chinthapally Toll Plaza,6,132
+551,Hyderabad,Nirmal,Dilawarpur fee plaza,4,132
+552,Hyderabad,Hyderabad,Munnanur Toll Plaza,8,132
+553,Hyderabad,Khammam,Chintagudem,8,132
+554,Jaipur,Jaisalmer,Parewar Toll Plaza,2,132
+555,Jaipur,Udaipur,Mujras Toll Plaza,10,132
+556,Jaipur,Jodhpur,UTHMAN,14,132
+557,Jaipur,Jaipur,Daulatpura Toll Plaza,17,132
+558,Jaipur,Jaipur,Thikariya Toll Plaza,16,132
+559,Jaipur,Jaipur,Manoharpura Toll plaza,12,132
+560,Jaipur,Ajmer,Gegal,18,132
+561,Jaipur,Jodhpur,Binaswas Toll Plaza,10,132
+562,Jaipur,Udaipur,Narayanpura Toll Plaza,20,132
+563,Jaipur,Dausa,Bonli Toll Plaza,8,132
+564,Jaipur,Udaipur,Bhagat Talai Toll Plaza Page of,8,132
+565,Jaipur,Jaisalmer,at Fee Plaza Kair Fakir Ki Dhani toll plaza,8,133
+566,Jaipur,Jodhpur,Deogarh Toll Plaza,12,133
+567,Jaipur,Ajmer,Pipalaz,18,133
+568,Jaipur,Udaipur,Jojro Ka Kheda Toll Plaza,22,133
+569,Jaipur,Kota,Similiya Toll Plaza,8,133
+570,Jaipur,Udaipur,Mandawara Toll Plaza,12,133
+571,Jaipur,Ajmer,Tamdoli,8,133
+572,Jaipur,Bikaner,Patroda Toll Plaza,12,133
+573,Jaipur,Bikaner,Gangajali Toll Plaza,2,133
+574,Jaipur,Ajmer,Jaswantpura Toll Plaza,10,133
+575,Jaipur,Jodhpur,Manaklaw TP-02,12,133
+576,Jaipur,Hanumangarh,3M Toll Plaza,8,133
+577,Jaipur,Kota,Balapura Toll Plaza,20,133
+578,Jaipur,Dausa,BEDOLI TOLL PLAZA,12,133
+579,Jaipur,Jaipur,Hingonia Toll Plaza,28,133
+580,Jaipur,Jaipur,Shahjahanpur Toll Plaza,25,133
+581,Jaipur,Dausa,Rajadhok Toll Plaza,8,133
+582,Jaipur,Jaisalmer,Nimbasar,8,133
+583,Jaipur,Kota,Methoon Toll Plaza,6,133
+584,Jaipur,Bikaner,Barsalpur Toll Plaza,2,133
+585,Jaipur,Hanumangarh,Deshnok Toll Plaza,12,133
+586,Jaipur,Bikaner,Parwa Toll Plaza,6,133
+587,Jaipur,Kota,Chechat Toll Plaza,10,133
+588,Jaipur,Kota,Fatehpur Toll Plaza,8,133
+589,Jaipur,Dausa,Ludhwai Toll Plaza,10,133
+590,Jaipur,Dausa,Amoli Toll Plaza,10,133
+591,Jaipur,Jaipur,Dhadhar,8,133
+592,Jaipur,Udaipur,Aroli,6,133
+593,Jaipur,Udaipur,Khandi Obri Toll Plaza,17,133
+594,Jaipur,Hanumangarh,Malkisar Toll Plaza,16,133
+595,Jaipur,Hanumangarh,Norangdesar Toll Plaza,16,133
+596,Jaipur,Hanumangarh,Chohilanwali Toll Plaza,16,133
+597,Jaipur,Dausa,BAGRANA TOLL PLAZA,18,133
+598,Jaipur,Dausa,SUNDAR PURA TOLL PLAZA,12,133
+599,Jaipur,Dausa,GELLA KI NANGAL TOLL PLAZA,12,133
+600,Jaipur,Dausa,KURI KHURD TOLL PLAZA,24,133
+601,Jaipur,Udaipur,Negadiya Toll Plaza Page of,12,133
+602,Jaipur,Jaipur,at Fee Plaza Harimma,8,134
+603,Jaipur,Jodhpur,Netra,6,134
+604,Jaipur,Jaipur,Lasedi,8,134
+605,Jaipur,Dausa,Kusthala Toll Plaza,11,134
+606,Jaipur,Kota,Gopalpura Toll Plaza,40,134
+607,Jaipur,Jaipur,Sonwa Toll Plaza,8,134
+608,Jaipur,Jaipur,Tatiawas Toll Plaza,12,134
+609,Jaipur,Jodhpur,Raipur,10,134
+610,Jaipur,Udaipur,Rupakheda Toll Plaza,10,134
+611,Jaipur,Ajmer,Banthri,8,134
+612,Jaipur,Jodhpur,Khanori Toll Plaza,8,134
+613,Jaipur,Kota,Mandana Toll Plaza,10,134
+614,Jaipur,Dausa,Titoli,12,134
+615,Jaipur,Jodhpur,Biratiya Toll Plaza,10,134
+616,Jaipur,Kota,Beer Mandi Toll Plaza,16,134
+617,Jaipur,Dausa,Badkapara Fee Plaza,10,134
+618,Jaipur,Jodhpur,Laxman Nagar Toll Plaza,16,134
+619,Jaipur,Jodhpur,Dangiyawas,12,134
+620,Jaipur,Udaipur,Padla Hadliya Plaza,6,134
+621,Jaipur,Jaisalmer,Ramgarh Toll Plaza,2,134
+622,Jaipur,Jodhpur,Indranagar,10,134
+623,Jaipur,Kota,Kota Bypass Toll Plaza,10,134
+624,Jaipur,Jaisalmer,Hathitala Toll Plaza,8,134
+625,Jaipur,Dausa,Rajora Khurd,10,134
+626,Jaipur,Jaisalmer,Ramdevara,8,134
+627,Jaipur,Udaipur,Dhulepura Toll Plaza,10,134
+628,Jaipur,Kota,Karadiya Toll Plaza,40,134
+629,Jaipur,Kota,Laban Toll Plaza,16,134
+630,Jaipur,Dausa,Sikandra Toll Plaza,8,134
+631,Jaipur,Udaipur,Lambiya Kalan,22,134
+632,Jaipur,Ajmer,Khedi,22,134
+633,Jaipur,Udaipur,Bassi,10,134
+634,Jaipur,Jaipur,Sitarampura Toll Plaza,28,134
+635,Jaipur,Dausa,Dungarpur Fee Plaza,28,134
+636,Jaipur,Hanumangarh,Jaitpur Toll Plaza (RO- Jaipur),16,134
+637,Jaipur,Udaipur,Dakan Kotra,14,134
+638,Jaipur,Kota,Zalimpura Toll Plaza,16,134
+639,Jaipur,Jodhpur,TP23 Mokhupura,16,134
+640,Jaipur,Hanumangarh,14SSW,12,134
+641,Jaipur,Jaipur,Kishangarh Plaza,17,134
+642,Jaipur,Jaipur,Barkheda Toll Plaza Page of,14,134
+643,Jaipur,Kota,at Fee Plaza Kishorepura Toll Plaza,10,135
+644,Jaipur,Jodhpur,Doli Toll Plaza,8,135
+645,Jaipur,Dausa,Kondar Toll Plaza,8,135
+646,Jaipur,Jaipur,Nekawala,6,135
+647,Jaipur,Ajmer,Para Toll Plaza,6,135
+648,Jaipur,Kota,Gumanpura,8,135
+649,Jaipur,Jodhpur,Jasnathnagar Toll Plaza,8,135
+650,Jaipur,Udaipur,Khachrol,6,135
+651,Jaipur,Jaisalmer,Lathi,8,135
+652,Jaipur,Ajmer,Kuchera Toll Plaza,6,135
+653,Jaipur,Ajmer,Baggar Toll Plaza,6,135
+654,Jaipur,Udaipur,Gogunda,10,135
+655,Jaipur,Jodhpur,Morani Toll Plaza,8,135
+656,Jaipur,Bikaner,Nokhra Toll Plaza,10,135
+657,Jaipur,Hanumangarh,6 ML Toll Plaza,6,135
+658,Jaipur,Jaisalmer,Balana Toll Plaza,6,135
+659,Jaipur,Dausa,Bhandaraj Fee Plaza,32,135
+660,Jaipur,Kota,Mandawara Toll Plaza2,16,135
+661,Jaipur,Jodhpur,Dadal,16,135
+662,Jaipur,Jodhpur,Dadal G Toll,12,135
+663,Jaipur,Jaipur,Akhepura,12,135
+664,Jaipur,Udaipur,Malera,10,135
+665,Jaipur,Jodhpur,BIRAMI,14,135
+666,Jaipur,Bikaner,Salasar Toll Plaza,12,135
+667,Jaipur,Jaisalmer,Bor Charnan Toll Plaza,6,135
+668,Jaipur,Ajmer,Badi Ghati Toll Plaza,6,135
+669,Jaipur,Ajmer,Bagaliya Toll Plaza,6,135
+670,Jaipur,Dausa,Rabawata,10,135
+671,Jaipur,Kota,Pallai,8,135
+672,Jaipur,Bikaner,Kheerwa Toll Plaza,10,135
+673,Jaipur,Jodhpur,Tankala,6,135
+674,Jaipur,Jaipur,Sobhasar,8,135
+675,Jaipur,Jaipur,THIRPALI BADI Toll Plaza,6,135
+676,Jaipur,Bikaner,Seora,2,135
+677,Jaipur,Dausa,Bahala Toll Plaza,10,135
+678,Jaipur,Jodhpur,Panchu Toll Plaza,16,135
+679,Jaipur,Jodhpur,Jathon Toll Plaza,16,135
+680,Jaipur,Jodhpur,Khudiyala Toll Plaza,16,135
+681,Jaipur,Jodhpur,Patau Toll Plaza,14,135
+682,Jaipur,Jodhpur,Moothli Toll Plaza,16,135
+683,Jaipur,Jodhpur,Sangana Toll Plaza,16,135
+684,Jaipur,Bikaner,Gogelao Page of,6,135
+685,Jaipur,Udaipur,at Fee Plaza Pipalwas Plaza,6,136
+686,Jaipur,Jaisalmer,Lanela Plaza,2,136
+687,Jaipur,Jodhpur,TP21 Deora,16,136
+688,Jaipur,Dausa,Korai Toll Plaza,8,136
+689,Jaipur,Dausa,Chilla Chond Toll Plaza,8,136
+690,Jaipur,Jaisalmer,Nimbayani,6,136
+691,Jaipur,Ajmer,Leelamba Toll Plaza,6,136
+692,Jaipur,Udaipur,Dhaneshwar,10,136
+693,Jaipur,Kota,Kadisahena Toll Plaza,8,136
+694,Jaipur,Kota,Lal ka Khera,8,136
+695,Jaipur,Jaipur,Nimbi Jodha,8,136
+696,Jaipur,Bikaner,RaisinghNagar,12,136
+697,Jaipur,Jaisalmer,Narsana,6,136
+698,Jaipur,Jaisalmer,Chhoti Villor Fee Plaza,10,136
+699,Jaipur,Udaipur,Karel Toll Plaza,6,136
+700,Jaipur,Kota,Daulatpura Fee Plaza,8,136
+701,Jaipur,Hanumangarh,Uchharangdesar Toll Plaza,16,136
+702,Jaipur,Jodhpur,Bungri Toll Plaza,16,136
+703,Jaipur,Jodhpur,Sirmandi Toll Plaza,12,136
+704,Jaipur,Jodhpur,Meghawas Toll Plaza,16,136
+705,Jaipur,Hanumangarh,Sangariya Toll Plaza,16,136
+706,Jaipur,Jaisalmer,Asada Ki Beri,6,136
+707,Jaipur,Jodhpur,Jajoosan,16,136
+708,Jaipur,Jaisalmer,Gadra Toll Plaza,6,136
+709,Jammu,Jammu,Lakhanpur Toll Plaza,12,136
+710,Jammu,Udhampur,Bann Toll Plaza,8,136
+711,Jammu,Udhampur,Mada toll plaza,4,136
+712,Jammu,Ramban,Lamber toll plaza,7,136
+713,Jammu,Jammu,Dondpur plaza,12,136
+714,Jammu,Srinagar,Kaichachkoot Toll Plaza,12,136
+715,Jammu,Udhampur,Nashri toll plaza,4,136
+716,Jammu,Ramban,Ujroo toll plaza,7,136
+717,Kerala,Palakkad,Paliyekkara Toll plaza,12,136
+718,Kerala,Cochin/Kochi,Poonarimangalam,10,136
+719,Kerala,Cochin/Kochi,Devikulam Plaza,8,136
+720,Kerala,Thiruvanathapuram,Thiruvallam Toll Plaza,12,136
+721,Kerala,Cochin/Kochi,Vettichira Toll Plaza,12,136
+722,Kerala,Cochin/Kochi,Kumbalam Toll Plaza,8,136
+723,Kerala,Kozhikode,Thiruvangad Toll Plaza,4,136
+724,Kerala,Palakkad,PamPamPallam Toll Plaza,10,136
+725,Kerala,Kozhikode,Olavanna Fee Plaza Page of,12,136
+726,Kerala,Palakkad,at Fee Plaza Paniyankara Toll Plaza,18,137
+727,Kolkata,Durgapur,Banskopa Plaza,16,137
+728,Kolkata,Jalpaiguri,Ghogarkuthi Fee Toll Plaza,6,137
+729,Kolkata,Purulia,Tetla Toll Plaza,8,137
+730,Kolkata,Kolkata,Dankuni,20,137
+731,Kolkata,Durgapur,Kalapathar Toll Plaza,6,137
+732,Kolkata,Kharagpur,Rampura Plaza,10,137
+733,Kolkata,Kolkata,Debra toll plaza,10,137
+734,Kolkata,Krishnagar,Sali Bamandanga,10,137
+735,Kolkata,Kolkata,Namkhana Fee Toll Plaza,4,137
+736,Kolkata,Kolkata,Sonapetya,12,137
+737,Kolkata,Durgapur,Beliyad toll plaza,32,137
+738,Kolkata,Malda,Gazole Toll Plaza,12,137
+739,Kolkata,Kolkata,Rajchandrapur Toll Plaza,20,137
+740,Kolkata,Jalpaiguri,Paschim Madati,14,137
+741,Kolkata,Jalpaiguri,Satbhaiya Fee Toll Plaza,6,137
+742,Kolkata,Malda,Barai Toll Plaza,18,137
+743,Kolkata,Purulia,Belkuri Toll Plaza,8,137
+744,Kolkata,Krishnagar,Ayespur Toll Plaza,10,137
+745,Kolkata,Kharagpur,Laxamannath Plaza,10,137
+746,Kolkata,Malda,Chandermore Plaza,14,137
+747,Kolkata,Malda,18th Mile Toll Plaza,14,137
+748,Kolkata,Jalpaiguri,Sulkhapara Fee Plaza,8,137
+749,Kolkata,Durgapur,Palsit,24,137
+750,Kolkata,Jalpaiguri,Panikauri Toll Plaza,18,137
+751,Kolkata,Malda,Shibpur Plaza,14,137
+752,Kolkata,Jalpaiguri,Rangalibazna Fee Plaza,6,137
+753,Kolkata,Kharagpur,Balibhasa Toll Plaza,10,137
+754,Kolkata,Jalpaiguri,Husludanga Toll Plaza,18,137
+755,Kolkata,Kolkata,Jaladhulagori toll plaza,16,137
+756,Kolkata,Jalpaiguri,Surjapur Toll Plaza,10,137
+757,Kolkata,Jalpaiguri,Guabari Toll Plaza,8,137
+758,Kolkata,Durgapur,Mejia Toll Plaza,8,137
+759,West,Lucknow,Ahmadpur Toll Plaza,10,137
+760,West,Bareilly,Plaza,8,137
+761,West,Agra,Baros Toll Plaza Page of,6,137
+762,West,Bareilly,at Fee Plaza Plaza,6,138
+763,West,Bareilly,Faridpur Toll Plaza,16,138
+764,West,Kanpur,Newada Toll Plaza,18,138
+765,West,Agra,Madrak Toll Plaza,6,138
+766,West,Lucknow,Asroga Toll Plaza,16,138
+767,West,Lucknow,Balleerpur Toll plaza,10,138
+768,West,Agra,Raibha,10,138
+769,West,Kanpur,Anantram Toll Plaza,20,138
+770,West,Agra,Tundla Toll Plaza,14,138
+771,West,Kanpur,Badauri Toll Plaza,18,138
+772,West,Kanpur,Khanna Toll Plaza,7,138
+773,West,Kanpur,Barajore toll plaza,22,138
+774,West,Lucknow,Aaini Toll Plaza,6,138
+775,West,Moradabad,Belon TOLL PLAZA,8,138
+776,West,Aligarh,Aaspur Toll Plaza,18,138
+777,West,Bareilly,Bautha Toll Plaza,8,138
+778,West,Lucknow,Nawabganj Toll Plaza,17,138
+779,West,Moradabad,Brijghat Toll Plaza,16,138
+780,West,Aligarh,Tollplaza,12,138
+781,West,Lucknow,Bara Toll Plaza,16,138
+782,West,Moradabad,Mohammad Ibrahimpur,8,138
+783,West,Jhansi,Babina Toll Plaza,8,138
+784,West,Lucknow,Itaunja Toll Plaza,10,138
+785,West,Jhansi,Vighakhet Toll Plaza,8,138
+786,West,Lucknow,Shahabpur Toll Plaza Page of,6,138
+787,West,Bareilly,at Fee Plaza Hitouta Toll Plaza,8,139
+788,West,Aligarh,Kiratpur fee plaza,16,139
+789,West,Moradabad,Toll Plaz,24,139
+790,West,Lucknow,Khairabad Toll Plaza,12,139
+791,West,Jhansi,Chamari Toll Plaza,10,139
+792,West,Bareilly,Sabli Toll Plaza,6,139
+793,West,Bareilly,Maigalganj Toll Plaza,16,139
+794,West,Moradabad,Joya Toll Plaza,16,139
+795,West,Jhansi,Plaza,6,139
+796,West,Bareilly,Lebhera Toll Plaza,6,139
+797,West,Agra,Atikabad) Toll Plaza,14,139
+798,West,Jhansi,AIT Toll Plaza,12,139
+799,West,Lucknow,Plaza,10,139
+800,West,Kanpur,Akwabad Toll Plaza,16,139
+801,West,Bareilly,Kudaiya,8,139
+802,West,Bareilly,Mahanadpur toll plaza,8,139
+803,West,Jhansi,Semri Toll Plaza,10,139
+804,West,Aligarh,Tarwa Deva,18,139
+805,West,Kanpur,Basheerapur Toll Plaza,16,139
+806,West,Agra,JawrToll Plaza,10,139
+807,West,Agra,Bakhtyarpur Toll Plaza,8,139
+808,West,Moradabad,Plaza,24,139
+809,West,Kanpur,Katoghan Toll Plaza,18,139
+810,West,Kanpur,Aliyapur Toll Plaza Page of,10,139
+811,West,Aligarh,at Fee Plaza LUHARLI Toll plaza,15,140
+812,Madurai,Ramanathapuram,Tirupachethi,12,140
+813,Madurai,Karaikudi,Vennathur Toll Plaza,8,140
+814,Madurai,Madurai,Kappalur,10,140
+815,Madurai,Trichy,Sengurichi Toll Plaza,14,140
+816,Madurai,Madurai,Kozhinjiipatti Plaza,12,140
+817,Madurai,Trichy,Ponnambalapatti Plaza,8,140
+818,Madurai,Tuticorin,Pudurpandiyapuram,12,140
+819,Madurai,Nagercoil,Thirupathisaram Toll Plaza,12,140
+820,Madurai,Trichy,Thiruparaithurai Plaza,6,140
+821,Madurai,Trichy,Samayapuram Toll Plaza,12,140
+822,Madurai,Madurai,Etturvattam Toll Plaza,10,140
+823,Madurai,Karaikudi,Kodikottai Toll Plaza,8,140
+824,Madurai,Thanjavur,Vembukudi,12,140
+825,Madurai,Nagercoil,Salaipudur,10,140
+826,Madurai,Dindigul,Chatrapatti Toll Plaza,8,140
+827,Madurai,Nagercoil,Nanguneri Toll Plaza,12,140
+828,Madurai,Tuticorin,Elliyarpathy,12,140
+829,Madurai,Trichy,Boothakudi,10,140
+830,Madurai,Nagercoil,Nathampatti Toll Plaza,8,140
+831,Madurai,Trichy,Thirumandurai Toll Plaza,14,140
+832,Madurai,Trichy,Manavasi Plaza,10,140
+833,Madurai,Thanjavur,Valvanthankottai,12,140
+834,Madurai,Tuticorin,VAGAIKULAM Toll Plaza,6,140
+835,Madurai,Karaikudi,Lembalakudi,6,140
+836,Madurai,Trichy,Chittampatti Toll Plaza,10,140
+837,Madurai,Ramanathapuram,Bogalur,6,140
+838,Madurai,Dindigul,Upparpatti,8,140
+839,Madurai,Thanjavur,Kovilvenni Toll Plaza,6,140
+840,Madurai,Dindigul,Velanchettiyur,12,140
+841,Madurai,Karaikudi,Palaya Gandharvakottai,6,140
+842,Madurai,Madurai,Pudur Toll Plaza,10,140
+843,Madurai,Thanjavur,Manambadi,8,140
+844,Madurai,Karaikudi,Lechchumanapatti,8,140
+845,Madurai,Karaikudi,Shenbagampettai toll plaza,6,140
+846,Mumbai,Ahmednagar,Banpimpri Toll Plaza,16,140
+847,Mumbai,Ahmednagar,Ahmednagar Bypass Toll Plaza Page of,18,140
+848,Mumbai,Pandharpur,at Fee Plaza Undewadi Toll Plaza,8,141
+849,Mumbai,Solapur,Ankadhal,18,141
+850,Mumbai,Pune,Anewadi Toll Plaza,16,141
+851,Mumbai,Nashik,Arjunalli toll plaza,14,141
+852,Mumbai,Nashik,Ghoti toll plaza,14,141
+853,Mumbai,Pune,Khed-Shivapur Toll Plaza,20,141
+854,Mumbai,Kolhapur,Kini Toll Plaza,8,141
+855,Mumbai,Solapur,Tamalwadi Toll Plaza,12,141
+856,Mumbai,Solapur,Talmod Toll Plaza,12,141
+857,Mumbai,Pandharpur,Penur Toll Plaza,10,141
+858,Mumbai,Solapur,Sawaleshwar Toll Plaza,14,141
+859,Mumbai,Pune,Chalakwadi toll plaza,12,141
+860,Mumbai,Solapur,Nandini,12,141
+861,Mumbai,Nashik,Pimparwadi Toll Plaza,16,141
+862,Mumbai,Solapur,Tidagundi,12,141
+863,Mumbai,Kolhapur,Borgaon Toll Plaza,18,141
+864,Mumbai,Ahmednagar,Nimgaon Khalu Toll Plaza,8,141
+865,Mumbai,Nashik,Pandane,8,141
+866,Mumbai,Nashik,Chandwad toll plaza,10,141
+867,Mumbai,Ahmednagar,Dumbarwadi,6,141
+868,Mumbai,Pune,Hiwargaon pavasa toll plaza,12,141
+869,Mumbai,Pune,Patas Plaza,14,141
+870,Mumbai,Ahmednagar,Dhoki TOLL PLAZA,6,141
+871,Mumbai,Solapur,Valsang Toll Plaza,12,141
+872,Mumbai,Nashik,Pimparkhed User Fee Plaza,6,141
+873,Mumbai,Nashik,Baswant Toll Plaza,16,141
+874,Mumbai,Solapur,Yedashi Toll Plaza,12,141
+875,Mumbai,Solapur,Phulwadi Toll Plaza,12,141
+876,Mumbai,Nashik,Dongrale Toll Plaza,4,141
+877,Mumbai,Pandharpur,Bawada Toll Plaza,8,141
+878,Mumbai,Solapur,Varwade Toll Plaza,14,141
+879,Mumbai,Pune,Sardewadi Plaza,13,141
+880,Mumbai,Ahmednagar,Badewadi TOLL PLAZA,6,141
+881,Mumbai,Nashik,Chachadgaon Toll Plaza,6,141
+882,Mumbai,Nashik,Laling toll plaza,10,141
+883,Mumbai,Solapur,Ichgaon,18,141
+884,Mumbai,Pune,Bhavaninagar,8,141
+885,Mumbai,Thane,Charoti Toll Plaza,14,141
+886,Mumbai,Thane,Khaniwade Toll Plaza Page of,10,141
+887,Mumbai,Kolhapur,at Fee Plaza TASAWADE TOLL PLAZA,29,142
+888,Mumbai,Kolhapur,Yevlewadi Toll Plaza,6,142
+889,Mumbai,Panvel,Kharpada Toll Plaza,8,142
+890,Mumbai,Pune,Belasar Toll Plaza,8,142
+891,Nagpur,Nagpur,Bhagemari Fee Plaza,12,142
+892,Nagpur,Nagpur,Kamptee Kanhan Bypass Check Toll Plaza,8,142
+893,Nagpur,Amravati -,NGP Nimbhi,6,142
+894,Nagpur,Chandrapur,Umred,4,142
+895,Nagpur,Nagpur,Khambara Toll Plaza,10,142
+896,Nagpur,Nanded,Bhamb Raja Toll Plaza,10,142
+897,Nagpur,Nagpur,Daroada,10,142
+898,Nagpur,Nanded,Ashta Toll Plaza,12,142
+899,Nagpur,Amravati -,NGP Gondkhairi Plaza,8,142
+900,Nagpur,Aurangabad,Padalshingi TP,12,142
+901,Nagpur,Nagpur,Milanpur Toll Plaza,10,142
+902,Nagpur,Amravati -,Dhumka Tondgaon Toll NGP Plaza,18,142
+903,Nagpur,Nanded,Malegaon Toll Plaza,10,142
+904,Nagpur,Amravati -,NGP Karanja Toll Plaza,8,142
+905,Nagpur,Aurangabad,Loni Toll Plaza,6,142
+906,Nagpur,Jalgaon,Nashirabad Toll Plaza,20,142
+907,Nagpur,Nagpur,Champa Toll Plaza,16,142
+908,Nagpur,Nanded,Salava Jharoda Toll Plaza,16,142
+909,Nagpur,Amravati -,NGP Kurankhed Toll Plaza,10,142
+910,Nagpur,Dhule,Shirpur,12,142
+911,Nagpur,Amravati -,Taroda-Kasba Toll NGP Plaza,10,142
+912,Nagpur,Nagpur,BORKHEDI TOLL PLAZA,10,142
+913,Nagpur,Aurangabad,Maliwadi-bhokarwadi TP,12,142
+914,Nagpur,Chandrapur,Kelapur,4,142
+915,Nagpur,Nagpur,Selu Toll Plaza,18,142
+916,Nagpur,Chandrapur,Shembal Toll Plaza,16,142
+917,Nagpur,Chandrapur,Hirapur Toll Plaza,6,142
+918,Nagpur,Nanded,Pardi Makta TP,10,142
+919,Nagpur,Nagpur,PawangaonFee Plaza,10,142
+920,Nagpur,Nagpur,Sendurwafa,8,142
+921,Nagpur,Dhule,Songir,12,142
+922,Nagpur,Nanded,Selu Amba Toll Plaza Page of,10,142
+923,Nagpur,Aurangabad,at Fee Plaza Vaidyakinhi Toll Plaza,8,143
+924,Nagpur,Nagpur,Khadaka Toll Plaza,10,143
+925,Nagpur,Nagpur,Mansar Toll Plaza,10,143
+926,Nagpur,Nagpur,NAGPUR BYPASS CHECK TOLL PLAZA,10,143
+927,Nagpur,Chandrapur,Husnapur,10,143
+928,Nagpur,Jalgaon,Dasarkhed Toll Plaza,10,143
+929,Nagpur,Amravati -,NGP Tuptakli Toll Plaza,6,143
+930,Nagpur,Amravati -,NGP Medshi Sawarkheda,16,143
+931,Nagpur,Nanded,Bijora Toll plaza,10,143
+932,Nagpur,Chandrapur,Devghat Toll plaza,10,143
+933,Nagpur,Amravati -,NGP Nandgaon Toll Plaza,10,143
+934,Nagpur,Nagpur,Mathni,10,143
+935,Nagpur,Aurangabad,Hatnoor Toll Plaza,15,143
+936,Nagpur,Jalgaon,Sub Gavhan Kh Toll Plaza,12,143
+937,Nagpur,Aurangabad,Nayagaon Toll Plaza,6,143
+938,Nagpur,Aurangabad,UMRI TOLL PLAZA,8,143
+939,Nagpur,Amravati -,NGP Pusla Toll Plaza,6,143
+940,Nagpur,Nanded,Fulval Toll Plaza,6,143
+941,Nagpur,Chandrapur,Haladgaon Toll Plaza,10,143
+942,Nagpur,Chandrapur,Kharbi Toll Plaza,6,143
+943,Nagpur,Aurangabad,Karodi,16,143
+944,Nagpur,Amravati -,NGP Undri Toll Plaza,6,143
+945,Nagpur,Chandrapur,Wadgaon,4,143
+946,Nagpur,Chandrapur,Darwha Toll plaza,6,143
+947,Nagpur,Nanded,Kingaon Toll Plaza,8,143
+948,Nagpur,Aurangabad,Pargaon TP,12,143
+949,Nagpur,Nanded,Ashiv TOLL PLAZA,10,143
+950,Nagpur,Dhule,Borvihir Toll Plaza,10,143
+951,Nagpur,Nanded,Sonari Toll Plaza,8,143
+952,Patna,Patna,Paithna,18,143
+953,Patna,Gaya,Toda Toll Plaza,6,143
+954,Patna,Sasaram,Katiryara Toll Plaza,8,143
+955,Patna,Purnia,Bhadesar Toll Plaza,4,143
+956,Patna,Muzaffarpur,Saidpur Patedha Toll Plaza,12,143
+957,Patna,Purnia,Barsoni Toll Plaza,10,143
+958,Patna,Sasaram,Mohania Toll Plaza,12,143
+959,Patna,Muzaffarpur,Parsoni Khem,10,143
+960,Patna,Bhagalpur,Bhagalpur Toll plaza,6,143
+961,Patna,Muzaffarpur,Mahant Maniyari,8,143
+962,Patna,Begusarai,Shahpur Toll Plaza Page of,10,143
+963,Patna,Patna,at Fee Plaza Dalsagar Toll Plaza,10,144
+964,Patna,Gaya,Devkuli Toll Plaza,12,144
+965,Patna,Patna,Biharibigha toll,10,144
+966,Patna,(Bihar),Saukala Toll Plaza,12,144
+967,Patna,Muzaffarpur,Govindpur (Murlitol),7,144
+968,Patna,Chhapra,Chapraitha Fee Plaza,6,144
+969,Patna,Patna,DidarGanj,12,144
+970,Patna,Chhapra,Brindawan Fee Plaza,6,144
+971,Patna,Bhagalpur,Malhipur,6,144
+972,Patna,Purnia,Kakan Toll Plaza,10,144
+973,Patna,Sasaram,Sasaram Toll Plaza,24,144
+974,Patna,Chhapra,Pokhraira Fee Plaza,6,144
+975,Patna,Patna,Kulhariya fee plaza,12,144
+976,Patna,Muzaffarpur,Maithi,10,144
+977,Patna,Purnia,Jeerangachh toll Plaza,10,144
+978,Patna,Purnia,Hariabara,10,144
+979,Patna,Muzaffarpur,Runni Shaidpur Toll Plaza,8,144
+980,Patna,Bhagalpur,Balgudar Toll Plaza,4,144
+981,Patna,Gaya,Karigawan fee,16,144
+982,Patna,Motihari,Barhima Toll Plaza,8,144
+983,Patna,Motihari,Parei Toll Plaza,4,144
+984,Patna,Muzaffarpur,Raje Toll Plaza (T-2),10,144
+985,Patna,Chhapra,Sonho Fee Plaza,6,144
+986,Patna,Sasaram,Babhaniyawan Toll Plaza,8,144
+987,Patna,Purnia,Routara Toll Plaza,18,144
+988,Patna,Patna,Mamrejpur Fee Plaza,14,144
+989,Patna,Motihari,Phulwaria Toll Plaza,6,144
+990,Patna,Sasaram,Daffi Toll Plaza,18,144
+991,Patna,Muzaffarpur,Asanpur Toll Plaza,10,144
+992,Patna,Begusarai,Maranga Toll Plaza,6,144
+993,Patna,Begusarai,Kharik,6,144
+994,Patna,Motihari,Bishunpurwa Toll Plaza,6,144
+995,Patna,Gaya,Jindapur Toll Plaza,12,144
+996,Patna,Madhubani,Rahua Toll Plaza,4,144
+997,Raipur,Korba,Pachira,6,144
+998,Raipur,Bilaspur,Mudhipar TOLL PLAZA,18,144
+999,Raipur,Raipur 1,Kumhari,10,144
+1000,Raipur,Raipur 1,Mandir Hasaud Toll Plaza,10,144
+1001,Raipur,Korba,Chotiya TOLL PLAZA,6,144
+1002,Raipur,Raipur 1,Tarapoungi plaza Page of,20,144
+1003,Raipur,Bilaspur,at Fee Plaza Madanpur,10,145
+1004,Raipur,Bilaspur,Kesla Plaza,8,145
+1005,Raipur,Raipur 2,Thakurtola,8,145
+1006,Raipur,Raipur 1,Dhank Toll Plaza,8,145
+1007,Raipur,Dhamtari,Mashora Toll Plaza,6,145
+1008,Raipur,Bilaspur,Bhojpuri Toll Plaza,18,145
+1009,Raipur,Raipur 1,Mudiyapara Fee Plaza,4,145
+1010,Raipur,Dhamtari,Maroud Toll Plaza,8,145
+1011,Raipur,Korba,Jamnipali Toll Plaza,10,145
+1012,Raipur,Raipur 2,Durg Bypass,8,145
+1013,Raipur,Korba,Jhalmala Toll Plaza,8,145
+1014,Raipur,Korba,Lodam Toll Plaza,8,145
+1015,Raipur,Dhamtari,Jagtara TOLL PLAZA,6,145
+1016,Raipur,Bilaspur,Limha Toll Plaza,10,145
+1017,Raipur,Raipur 1,Chhuhipali Toll Plaza,8,145
+1018,Raipur,Dhamtari,Badaiyiguda,6,145
+1019,Raipur,Bilaspur,Paraghat Toll Plaza,10,145
+1020,Raipur,Korba,Maharajpur Toll Plaza,8,145
+1021,Raipur,Bilaspur,Baiji Toll Plaza,6,145
+1022,Ranchi,Gumla,Anjan Dham Toll Plaza,10,145
+1023,Ranchi,Ranchi,Pata Toll Plaza,8,145
+1024,Ranchi,Hazaribagh,Nagwan Toll plaza,16,145
+1025,Ranchi,Ranchi,Edalhatu Toll Plaza,12,145
+1026,Ranchi,Dhanbad,Pupunki Toll Plaza,10,145
+1027,Ranchi,Ranchi,Putru Toll Plaza,8,145
+1028,Ranchi,Hazaribagh,Madangundi,14,145
+1029,Ranchi,Daltonganj,Garhdevi Toll Plaza,16,145
+1030,Ranchi,Daltonganj,Hariharnath Toll Plaza,10,145
+1031,Ranchi,Dhanbad,Ghanghri Toll Plaza,24,145
+1032,Ranchi,Dhanbad,Navasari,6,145
+1033,Ranchi,Ranchi,HAZARIBAGH-RANCHI EXPRESSWAY (Pundag),14,145
+1034,Ranchi,Hazaribagh,Rasoiya Dhamna Toll Plaza,12,145
+1035,Ranchi,Dhanbad,Sosokhurd Toll Plaza,6,145
+1036,Ranchi,Dhanbad,Tand Balidih Toll Plaza,10,145
+1037,Ranchi,Ranchi,KOKPARA TOLL PLAZA,14,145
+1038,Ranchi,Ranchi,Murma Toll Plaza,6,145
+1039,Ranchi,Ranchi,Patrachauli,8,145
+1040,Ranchi,Ranchi,Turup Toll Plaza,16,145
+1041,Ranchi,Daltonganj,Bansidhar Toll Plaza,8,145
+1042,Ranchi,Daltonganj,Medininagar Toll Plaza Page of,8,145
+1043,Ranchi,Deoghar,at Fee Plaza Kothiya,6,146
+1044,Shimla,Mandi,Dolhu Nallah Fee Toll Plaza,8,146
+1045,Shimla,Mandi,Takoli Plaza,10,146
+1046,Shimla,Mandi,Baloh Toll Paza,10,146
+1047,Shimla,Shimla,Sanwara Toll Plaza,10,146
+1048,Shimla,Mandi,Moura Fee Plaza,8,146
+1049,Shimla,Hamirpur,Ghatta Toll Plaza,8,146
+1050,varanasi,Raebareli,Itora Buzurg,6,146
+1051,varanasi,Raebareli,Andiyari,8,146
+1052,varanasi,Ayodhya,Mandawnagar Toll Plaza,10,146
+1053,varanasi,Gorakhpur,Nainsar,6,146
+1054,varanasi,Gorakhpur,Chandithan Toll Plaza,6,146
+1055,varanasi,Ayodhya,Chaukadi Toll Plaza,8,146
+1056,varanasi,Raebareli,Kunwarpur,6,146
+1057,varanasi,Azamgarh,Amora Moiddinpur Kala Plaza,10,146
+1058,varanasi,Gorakhpur,Sherpur Chamraha Toll Plaza,12,146
+1059,varanasi,Gorakhpur,Salemgarh Toll Plaza,10,146
+1060,varanasi,Gorakhpur,Tendua Toll Plaza,10,146
+1061,varanasi,Prayagraj,SAHSON Toll Plaza,4,146
+1062,varanasi,Prayagraj,Harro Toll Plaza near Ganne,8,146
+1063,varanasi,Ayodhya,Mithegaon Toll Plaza,16,146
+1064,varanasi,Prayagraj,KOKHRAJ (Sirohi) Toll Plaza,12,146
+1065,varanasi,Raebareli,Bharatkund TOLL PLAZA,6,146
+1066,varanasi,Bahraich,Badagaon Toll Plaza,6,146
+1067,varanasi,Raebareli,Shrishikalan Toll Plaza,6,146
+1068,varanasi,Gorakhpur,Belgada Toll Plaza,8,146
+1069,varanasi,Raebareli,Akhtiyari Kotila,8,146
+1070,varanasi,Prayagraj,SORAON Toll Plaza,4,146
+1071,varanasi,Ghazipur,Kaithi plaza,12,146
+1072,varanasi,Prayagraj,HANDIYA (Sujala ) Toll Plaza,12,146
+1073,varanasi,Varanasi,Hauj Fee Plaza,8,146
+1074,varanasi,Prayagraj,Shringveerpur,4,146
+1075,varanasi,Gorakhpur,Gulhaura Toll Plaza,6,146
+1076,varanasi,Varanasi,Gopalpur Toll Plaza,6,146
+1077,varanasi,Gorakhpur,Mirzapur / Kyampur Toll Plaza Page of,12,146
+1078,varanasi,Gorakhpur,at Fee Plaza BhitahaToll Plaza,12,147
+1079,varanasi,Prayagraj,Lalanagar Toll Plaza,14,147
+1080,varanasi,Bahraich,Gulalpurva Toll Plaza,6,147
+1081,varanasi,Azamgarh,Amdi TOLL PLAZA,8,147
+1082,varanasi,Prayagraj,Mungari,4,147
+1083,varanasi,Prayagraj,Ramnagar Gansiyari,12,147
+1084,varanasi,Azamgarh,Derhi Toll Plaza,6,147
+1085,varanasi,Raebareli,Etaura Bujurg Toll Plaza,8,147
+1086,varanasi,Prayagraj,Nawabganj Toll Plaza (Prayagraj),4,147
+1087,varanasi,Raebareli,Nuruddinpur toll plaza,6,147
+1088,varanasi,Raebareli,Pidhi Toll Plaza,6,147
+1089,varanasi,Gorakhpur,Akshda TOLL PLAZA,6,147
+1090,varanasi,Prayagraj,Umapur TOLL PLAZA,6,147
+1091,varanasi,Bahraich,Dularpur,6,147
+1092,varanasi,Varanasi,Baiti Kala Plaza,8,147
+1093,varanasi,Raebareli,Nasaratpur toll Plaza,10,147
+1094,varanasi,Prayagraj,Ganga EP Ramp Plaza,8,147
+1095,varanasi,Gorakhpur,Muzaina Hetim Toll Plaza,10,147
+1096,varanasi,Ayodhya,Ronahi Toll Plaza,10,147
+1097,varanasi,Raebareli,Jindpur Toll Plaza,6,147
+1098,varanasi,Gorakhpur,Hadwa TOLL PLAZA,6,147
+1099,varanasi,Raebareli,Aindhi Toll Plaza,6,147
+1100,varanasi,Raebareli,Aihar Toll Plaza,6,147
+1101,varanasi,Gorakhpur,Semra Toll Plaza,6,147
+1102,varanasi,Varanasi,ATRAILA SHIV GULAM Toll,18,147
+1103,varanasi,Raebareli,Jorwara Toll Plaza,6,147
+1104,varanasi,Varanasi,Pratappur Toll Plaza,18,147
+1105,varanasi,Bahraich,Sisiya toll plaza,8,147
+1106,Vijayawada,Vishakhapatnam,Agnampadi,8,147
+1107,Vijayawada,Vishakhapatnam,Goshtani Gate of Navy,3,147
+1108,Vijayawada,Kadapa,Chittimitti Chinthala,6,147
+1109,Vijayawada,Vijayawada,Pottipadu,8,147
+1110,Vijayawada,Nellore,"Sullurpet Plaza (NH- 16), (old NH-5)",8,147
+1111,Vijayawada,Nellore,Budhanam Plaza (NH- 16),10,147
+1112,Vijayawada,Ongole,Bollapalli Toll Plaza,14,147
+1113,Vijayawada,Tirupati,Mahasamudram,10,147
+1114,Vijayawada,Ongole,Musunur Toll Plaza,14,147
+1115,Vijayawada,Anantpur,Marur Toll Plaza Page of,12,147
+1116,Vijayawada,Kadapa,at Fee Plaza Chagalmarri Toll Plaza,12,148
+1117,Vijayawada,Vishakhapatnam,Panchvati Colony(Vishakapatnam Port Connectivity),8,148
+1118,Vijayawada,Vizianagaram,Gantyada Toll Plaza,6,148
+1119,Vijayawada,Rajahmundry,Unguturu Toll Plaza,6,148
+1120,Vijayawada,Ongole,Millampali,6,148
+1121,Vijayawada,Tirupati,Thenepalli Plaza,4,148
+1122,Vijayawada,Rajahmundry,Eethakota at Km.946.300,6,148
+1123,Vijayawada,Tirupati,Chinthalapalem toll plaza,6,148
+1124,Vijayawada,Kadapa,Chapirevula,12,148
+1125,Vijayawada,Anantpur,Bathalapalli Toll Plaza,8,148
+1126,Vijayawada,Rajahmundry,Seetharampuram Toll Plaza,6,148
+1127,Vijayawada,Vijayawada,Reddypalem Toll Plaza,6,148
+1128,Vijayawada,Ongole,Veeranjaneyapuram Fee Plaza,6,148
+1129,Vijayawada,Chittoor,Ramanathapuram Toll Plaza,8,148
+1130,Vijayawada,Vijayawada,"Keesara Plaza (NH-65), (old NH-9)",10,148
+1131,Vijayawada,Vishakhapatnam,Madapam Toll Plaza,18,148
+1132,Vijayawada,Rajahmundry,Krishnavaram,10,148
+1133,Vijayawada,Ongole,Tangatur Toll Plaza,14,148
+1134,Vijayawada,Kadapa,Bandapalli,6,148
+1135,Vijayawada,Anantpur,Jellipalli Toll Plaza,6,148
+1136,Vijayawada,Anantpur,Mangapatnam Toll Plaza,16,148
+1137,Vijayawada,Kurnool,Rudravaram Toll plaza,8,148
+1138,Vijayawada,Rajahmundry,Vempadu,10,148
+1139,Vijayawada,Nellore,D C Palli Toll Plaza,6,148
+1140,Vijayawada,Tirupati,Rapur Toll Plaza,6,148
+1141,Vijayawada,Vishakhapatnam,Marripalem Toll Plaza,13,148
+1142,Vijayawada,Chittoor,Danamaiahgaaripalli Toll Plaza,6,148
+1143,Vijayawada,Rajahmundry,Annampalli Toll Plaza,6,148
+1144,Vijayawada,Vishakhapatnam,Gorribanda Toll Plaza,8,148
+1145,Vijayawada,Vishakhapatnam,Jonnada Toll Plaza,8,148
+1146,Vijayawada,Tirupati,MERLAPAKA TOLL PLAZA,14,148
+1147,Vijayawada,Ongole,Basinenipalli Toll Plaza,8,148
+1148,Vijayawada,Anantpur,Kasepalli Toll Plaza Page of,12,148
+1149,Vijayawada,Vishakhapatnam,at Fee Plaza Laxmipuram,10,149
+1150,Vijayawada,Nellore,Bhramanapalli Toll Plaza,6,149
+1151,Vijayawada,Ongole,Chinaganjam Fee Plaza,6,149
+1152,Vijayawada,Vijayawada,Kalaparru Toll Plaza,18,149
+1153,Vijayawada,Kadapa,Nannur,12,149
+1154,Vijayawada,Vijayawada,Badava Toll Plaza,6,149
+1155,Vijayawada,Ongole,Sameerapalem Toll Plaza,8,149
+1156,Vijayawada,Vizianagaram,Manapuram Toll Plaza,6,149
+1157,Vijayawada,Chittoor,Kumarajapet,8,149
+1158,Vijayawada,Ongole,Raviguntapalli Toll Plaza,6,149
+1159,Vijayawada,Anantpur,Halaharvi TOLL PLAZA,6,149
+1160,Vijayawada,Rajahmundry,Gollaprolu,10,149
+1161,Vijayawada,Anantpur,yerradoddi,6,149
+1162,Vijayawada,Kadapa,Dumpalagattu Paatimeeda Palli,10,149
+1163,Vijayawada,Tirupati,Gandaboyanapalle Toll Plaza,10,149
+1164,Vijayawada,Ongole,Kothapalli Toll Plaza,8,149
+1165,Vijayawada,Anantpur,Kadarampalli Fee Plaza,8,149
+1166,Vijayawada,Amravati -,Kaza Toll Plaza BZA Mangalgiri,16,149
+1167,Vijayawada,Kadapa,Basapuram Toll Plaza,8,149
+1168,Vijayawada,Nellore,Buchireddypalem Toll Plaza,6,149
+1169,Vijayawada,Tirupati,Durgamvaripalli Toll Plaza,6,149
+1170,Vijayawada,Vishakhapatnam,Dukkavanipalem Toll Plaza,13,149
+1171,Vijayawada,Vijayawada,Munjuluru Toll Plaza,6,149
+1172,Vijayawada,Vijayawada,Mopidevi Toll Plaza,6,149
+1173,Vijayawada,Vizianagaram,Pedagaruvu Toll Plaza,6,149
+1174,Vijayawada,Ongole,Paluvai Toll Plaza,8,149
+1175,Vijayawada,Amravati -,Venkatapalem Toll BZA Plaza,12,149
+1176,Vijayawada,Ongole,Peddakonduru TollPlaza,8,149
+1177,Vijayawada,Anantpur,Amakthadu Toll Plaza,12,149
+1178,Vijayawada,Vijayawada,Davaluru,8,149
+1179,Vijayawada,Amravati -,BZA Medapi Toll plaza,10,149
+1180,Vijayawada,Rajahmundry,VeeraValli TOLL PLAZA,18,149
+1181,Vijayawada,Chittoor,Bandlapalli Toll Plaza Page of,8,149
+1182,Vijayawada,Anantpur,at Fee Plaza Cholasamundram Toll Plaza,8,150
+1183,Vijayawada,Kadapa,Mudiveedu Toll Plaza,8,150
+1184,Vijayawada,Anantpur,Roll Toll Plaza,8,150
+1185,Vijayawada,Kurnool,R Kothapalli Toll palza,10,150
+1186,Vijayawada,Anantpur,Inagaluru Toll plaza,12,150
+1187,Vijayawada,Nellore,Nellore Plaza (NH- 16),10,150
+1188,Vijayawada,Vishakhapatnam,Nathavalasa,14,150
+1189,Vijayawada,Ongole,Mekalavaripalli Toll Plaza,6,150
+1190,Vijayawada,Amravati -,BZA Pandillapalli Toll plaza,10,150
+1191,Vijayawada,Anantpur,Jodi Dharmapuram Toll Plaza,10,150
+1192,Vijayawada,Tirupati,Gadanki toll plaza,12,150
+1193,Vijayawada,Anantpur,Vaddupalli Toll Plaza,8,150
+1194,Vijayawada,Tirupati,Burakayala kota Toll Plaza,6,150
+1195,Vijayawada,Ongole,Upputuru Toll Plaza,8,150
+1196,Vijayawada,Vijayawada,Vedurupavuluru,14,150
+1197,Vijayawada,Chittoor,Pondavakkam,8,150
+1198,Vijayawada,Chittoor,Veerakaverirajapuram Page of,6,150

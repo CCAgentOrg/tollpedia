@@ -119,6 +119,32 @@ def main() -> int:
     acq_current = con.execute("SELECT count(*) FROM plaza_acquirer_current").fetchone()[0]
     acq_changes = con.execute("SELECT count(*) FROM plaza_acquirer_changes").fetchone()[0]
     acq_banks = con.execute("SELECT count(*) FROM acquirer").fetchone()[0]
+    lane_any = con.execute(
+        """SELECT count(*) FROM plaza p WHERE TRY_CAST(p.lanes AS INT) > 0
+           OR EXISTS (SELECT 1 FROM plaza_lane_count l WHERE l.plaza_id = p.plaza_id)"""
+    ).fetchone()[0]
+    lane_tmcc = con.execute(
+        "SELECT count(DISTINCT plaza_id), sum(lanes) FROM plaza_lane_count WHERE plaza_id IS NOT NULL"
+    ).fetchone()
+    lane_tmcc_rows = con.execute("SELECT count(*) FROM plaza_lane_count").fetchone()[0]
+    lane_tmcc_unmatched = con.execute(
+        "SELECT count(*) FROM plaza_lane_count WHERE plaza_id IS NULL"
+    ).fetchone()[0]
+    lane_types = con.execute(
+        "SELECT count(*) FROM plaza_lane_count WHERE direction <> 'unknown'"
+    ).fetchone()[0]
+
+    lane_tmcc = con.execute("SELECT count(DISTINCT plaza_id) FROM plaza_lane_count WHERE plaza_id IS NOT NULL").fetchone()[0]
+    lane_nhai = con.execute("SELECT count(*) FROM plaza WHERE TRY_CAST(lanes AS INT) > 0").fetchone()[0]
+    lane_any = con.execute(
+        """SELECT count(*) FROM plaza p WHERE TRY_CAST(p.lanes AS INT) > 0
+              OR EXISTS (SELECT 1 FROM plaza_lane_count l WHERE l.plaza_id = p.plaza_id)"""
+    ).fetchone()[0]
+    lane_sum = con.execute(
+        """SELECT sum(COALESCE(l.lanes, TRY_CAST(p.lanes AS INT))) FROM plaza p
+           LEFT JOIN (SELECT plaza_id, max(lanes) AS lanes FROM plaza_lane_count GROUP BY 1) l
+             USING (plaza_id)"""
+    ).fetchone()[0]
 
     con.close()
 
@@ -146,6 +172,16 @@ def main() -> int:
             "collected_inr": round(float(txn[1] or 0)),
         },
         "rates": {"rows": rates_notified},
+        "lanes": {
+            "plazas_total": total,
+            "plazas_with_a_count": lane_any,
+            "from_tmcc": lane_tmcc,
+            "from_nhai": lane_nhai,
+            "lane_sum": int(lane_sum or 0),
+            "source": ("IHMCL RFP for TMCC (2025), Annexure-B — one lane count per fee plaza, "
+                       "no direction split, no lane type. NHAI plaza master `Toll_Lane` is the fallback."),
+            "note": ("A plaza with no count means the count is not published, never that it has no lane."),
+        },
         "acquirer": {
             "plazas_total": total,
             "plazas_with_current": acq_current,

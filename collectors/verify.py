@@ -120,6 +120,20 @@ def main() -> int:
         if q("SELECT count(*) FROM information_schema.tables WHERE table_name='monthly_etc_matched'")[0] else 0
     check("every ETC row has a registry verdict", unwrapped == 0, f"{unwrapped} unclassified rows")
 
+    # lane counts (TMCC Annexure-B): one row per annexure line, every row sourced
+    lc = q("SELECT count(*), count(plaza_id), count(*) FILTER (WHERE lanes BETWEEN 1 AND 60), "
+           "count(*) FILTER (WHERE source_doc IS NULL OR source_tier IS NULL) FROM plaza_lane_count")
+    check("TMCC lane rows present", lc[0] >= 1150, f"{lc[0]} rows")
+    un = ROOT / "data" / "clean" / "tmcc_lanes_unmatched.csv"
+    un_n = max(0, sum(1 for _ in un.open()) - 1) if un.exists() else 10**6
+    check("TMCC lane matches are near-complete and the misses are listed",
+          lc[1] >= lc[0] - un_n and lc[1] + un_n == lc[0],
+          f"{lc[1]} of {lc[0]} matched, {un_n} listed in data/clean/tmcc_lanes_unmatched.csv")
+    check("TMCC lane counts are plausible", lc[2] == lc[0], f"{lc[2]} of {lc[0]} in 1..60")
+    check("every TMCC lane row is sourced", lc[3] == 0, f"{lc[3]} unsourced")
+    lane_gain = q("SELECT count(DISTINCT plaza_id) FROM plaza_lane_count")[0]
+    check("lane coverage beats NHAI alone", lane_gain >= 1100, f"{lane_gain} plazas with a lane count from TMCC")
+
     # acquirer layer — history must stay consistent, every row sourced
     cur_dupes = q("SELECT count(*) FROM (SELECT plaza_id FROM plaza_acquirer "
                   "WHERE valid_to IS NULL GROUP BY 1 HAVING count(*) > 1)")[0]

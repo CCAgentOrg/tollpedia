@@ -9,7 +9,7 @@ Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifia
 2. `python3 collectors/parse_ihmcl_etc.py` · `parse_ihmcl_pass.py` · `parse_ihmcl_mlff.py` — x/y-position column parsing from `pdftotext -layout` (column x-positions are stable per report family; naive whitespace splitting silently merges `plaza + PIU`). Each report prints rows, months, and a class-sum vs total sanity check.
 3. `python3 collectors/build_all.py` — deterministic build of `data/tollpedia.duckdb` from `data/rajmarg_snapshot.duckdb` (NHAI master, 2026-09-06) + the clean CSVs: `plaza` (master rows + synthetic ids 900001+ for IHMCL-only names), `plaza_alias`, `monthly_etc/pass/mlff`, `rate`. Never parameter-bind `read_csv(?)`/`ATTACH ?` here — that DuckDB build rejects it; use literal paths.
 4. **Provenance chain — run before exporting:** `build_registry.py` → `link_registry.py` →
-   `import_acquirer_portals.py` → `build_acquirer.py` → `build_quality.py` → `build_economy.py` → `build_verification.py`.
+   `import_tmcc_lanes.py` → `import_acquirer_portals.py` → `build_acquirer.py` → `build_quality.py` → `build_economy.py` → `build_verification.py`.
    `build_all` alone drops `plaza.netc_code`/`identity_method` (added by `build_registry`), so
    exporting straight after step 3 fails on `netc_code`. `build_acquirer` needs `link_registry`
    first because bindings resolve on NETC plaza codes.
@@ -68,9 +68,14 @@ Not built: `debt`, `monetisation`, `contract`, `complaint_period`, `fuel_price`,
 inventory in `docs/PLAN.md` §5a. Do not populate them from memory or press releases without a
 citation row.
 
-**Lanes and plaza software are totals, not detail.** `plaza.lanes` is NHAI's `Toll_Lane` text
-field ("14", "6 L") — a single total per plaza, present on 931 of 1,579 records, with no
-direction split, no lane type (ETC / hybrid / manual / OD / spare), no gantry, no equipment.
+**Lanes: now sourced from a government annexure (2026-12-05).** `plaza_lane_count` holds the
+lane count per plaza from IHMCL's TMCC RFP 2025 Annexure-B (`parse_tmcc_annexure.py` →
+`import_tmcc_lanes.py`): 1,198 rows, 1,172 matched to a plaza, 13,208 lanes. Coverage of a lane
+count is 1,380 of 1,579 plazas (87.4%) once NHAI's `Toll_Lane` is the fallback — up from 931.
+On the 716 plazas where both exist: equal 493, NHAI higher 58, TMCC higher 165 (TMCC avg 10.7 vs
+NHAI 10.1). Export shows `lanes` (best count) + `ls` (`tmcc`|`nhai`) + both raw fields.
+It is still a COUNT: no direction split, no lane type (ETC / hybrid / manual / OD / spare), no
+gantry, no equipment — `plaza_lane` stays empty until a document carries lane-level detail.
 The Rajmargyatra detail payload has 89 keys and none of them is lane-level (verified
 2026-12-05). There is no published plaza→system-integrator or plaza→acquirer-bank mapping:
 IHMCL empanels SIs and tenders ETC scope per package, so attribution comes from the RFP
