@@ -25,7 +25,7 @@ Next work, in order with its pass/fail gates: `docs/ROADMAP.md` (R1 rate verifia
 - Every IHMCL→NHAI name match lives in `plaza_alias` with method + score. Improve the matcher, don't hand-patch silently.
 - POI distance is straight-line; say so anywhere it is displayed.
 - Do not scrape Google/Yelp/Booking ratings into the DB. Outbound links only.
-- Public pages: `/tollpedia` (map), `/tollpedia/money`, `/tollpedia/coverage`. Repo: `github.com/CCAgentOrg/tollpedia` (code, schema, docs, `data/clean/` CSVs; binaries and `web/` are gitignored). OG: `· Tollpedia` + `/images/og/cashlessconsumer.png` unless an identity card is added.
+- Public pages: `/tollpedia` (map), `/tollpedia/money`, `/tollpedia/coverage`. SI-attribution ask: `docs/RTI-VENDORS.md` (draft, unfiled). Repo: `github.com/CCAgentOrg/tollpedia` (code, schema, docs, `data/clean/` CSVs; binaries and `web/` are gitignored). OG: `· Tollpedia` + `/images/og/cashlessconsumer.png` unless an identity card is added.
 
 ## Module state (2026-12-04)
 
