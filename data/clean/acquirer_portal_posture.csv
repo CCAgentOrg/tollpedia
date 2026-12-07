@@ -1,0 +1,385 @@
+acquirer,host,port,rung,key,value,path
+HDFC Bank,fastag.hdfcbank.com,8083,A0,dns_a,[],
+HDFC Bank,fastag.hdfcbank.com,8083,A0,dns_aaaa,[],
+HDFC Bank,fastag.hdfcbank.com,8083,A0,dns_error,gaierror,
+HDFC Bank,fastag.hdfcbank.com,8083,A0,dns_cnames,[],
+HDFC Bank,fastag.hdfcbank.com,8083,A0,tls_tls,False,
+HDFC Bank,fastag.hdfcbank.com,8083,A0,tls_error,gaierror,
+HDFC Bank,fastag.hdfcbank.com,8083,A1,root_status,0,
+HDFC Bank,fastag.hdfcbank.com,8083,A1,hdr_strict-transport-security,absent,/
+HDFC Bank,fastag.hdfcbank.com,8083,A1,hdr_content-security-policy,absent,/
+HDFC Bank,fastag.hdfcbank.com,8083,A1,hdr_x-frame-options,absent,/
+HDFC Bank,fastag.hdfcbank.com,8083,A1,hdr_x-content-type-options,absent,/
+HDFC Bank,fastag.hdfcbank.com,8083,A1,hdr_referrer-policy,absent,/
+HDFC Bank,fastag.hdfcbank.com,8083,A1,hdr_set-cookie,absent,/
+HDFC Bank,fastag.hdfcbank.com,8083,A1,path_status,0,/robots.txt
+HDFC Bank,fastag.hdfcbank.com,8083,A1,path_status,0,/.well-known/security.txt
+HDFC Bank,fastag.hdfcbank.com,8083,A1,options_status,0,
+HDFC Bank,fastag.hdfcbank.com,8083,A1,options_allow,-,
+HDFC Bank,fastag.hdfcbank.com,8083,A2,bytes,0,
+HDFC Bank,fastag.hdfcbank.com,8083,A2,js_count,0,
+Axis Bank,acquirerportal.axis.bank.in,443,A0,dns_a,"[""36.255.28.11""]",
+Axis Bank,acquirerportal.axis.bank.in,443,A0,dns_aaaa,"[""2404:fb80:2::50""]",
+Axis Bank,acquirerportal.axis.bank.in,443,A0,dns_cnames,[],
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_tls,True,
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_version,TLSv1.3,
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_issuer,"DigiCert, Inc.",
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_subject_cn,acquirerportal.axis.bank.in,
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_not_after,Jun 13 23:59:59 2027 GMT,
+Axis Bank,acquirerportal.axis.bank.in,443,A0,tls_san,"[""acquirerportal.axis.bank.in""]",
+Axis Bank,acquirerportal.axis.bank.in,443,A1,root_status,200,
+Axis Bank,acquirerportal.axis.bank.in,443,A1,hdr_strict-transport-security,absent,/
+Axis Bank,acquirerportal.axis.bank.in,443,A1,hdr_content-security-policy,absent,/
+Axis Bank,acquirerportal.axis.bank.in,443,A1,hdr_x-frame-options,absent,/
+Axis Bank,acquirerportal.axis.bank.in,443,A1,hdr_x-content-type-options,absent,/
+Axis Bank,acquirerportal.axis.bank.in,443,A1,hdr_referrer-policy,absent,/
+Axis Bank,acquirerportal.axis.bank.in,443,A1,hdr_set-cookie,absent,/
+Axis Bank,acquirerportal.axis.bank.in,443,A1,path_status,200,/robots.txt
+Axis Bank,acquirerportal.axis.bank.in,443,A1,path_status,200,/.well-known/security.txt
+Axis Bank,acquirerportal.axis.bank.in,443,A1,options_status,200,
+Axis Bank,acquirerportal.axis.bank.in,443,A1,options_allow,-,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,bytes,5010,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,title,Home Page - MTMS Application,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,sig,jQuery,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,sig,Bootstrap,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_count,9,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_src,/Content/MTMS/JS/Otp_Model.js,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_src,/Content/MTMS/Verify/Verify.js,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_src,/Content/js/TagMaster.js,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_src,/Content/js/site.js,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_src,/Content/lib/bootstrap-treeview/public/js/bootstrap-treeview.js,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,js_src,/Content/lib/bootstrap/dist/js/bootstrap.js,
+Axis Bank,acquirerportal.axis.bank.in,443,A2,copyright,&copy; 2026 - Powered By Micromentis MTMS ver 2.4,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,dns_a,"[""14.97.185.9""]",
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,dns_aaaa,[],
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,dns_cnames,[],
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_tls,True,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_version,TLSv1.3,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_issuer,ZeroSSL,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_subject_cn,*.comvision.io,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_not_after,Jan 13 23:59:59 2027 GMT,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A0,tls_san,"[""*.comvision.io"", ""comvision.io""]",
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,root_status,200,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,hdr_strict-transport-security,absent,/
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,hdr_content-security-policy,absent,/
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,hdr_x-frame-options,absent,/
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,hdr_x-content-type-options,absent,/
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,hdr_referrer-policy,absent,/
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,hdr_set-cookie,absent,/
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,path_status,404,/robots.txt
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,path_status,404,/.well-known/security.txt
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,options_status,200,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A1,options_allow,-,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,bytes,6514,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,title,NETC FASTag Acquirer Portal | Comvision India Private Limited,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,sig,jQuery,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,sig,Bootstrap,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,processor,comvision,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_count,22,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_src,/assets/js/app.js,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_src,/assets/js/pages/crypto-kyc-app.init.js,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_src,/assets/js/pages/form-advanced.init.js,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_src,/assets/js/pages/form-xeditable.init.js,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_src,/assets/js/tab-animation.js,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,js_src,/assets/libs/bootstrap-editable/js/index.js,
+Kotak Mahindra Bank,kotaknetcacq-onlinepass.comvision.io,443,A2,copyright,&copy;,
+IDBI Bank,idbi.sprintpays.com,443,A0,dns_a,"[""185.131.54.207""]",
+IDBI Bank,idbi.sprintpays.com,443,A0,dns_aaaa,[],
+IDBI Bank,idbi.sprintpays.com,443,A0,dns_cnames,[],
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_tls,True,
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_version,TLSv1.3,
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_issuer,Sectigo Limited,
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_subject_cn,idbi.sprintpays.com,
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_not_after,Jun 18 23:59:59 2027 GMT,
+IDBI Bank,idbi.sprintpays.com,443,A0,tls_san,"[""idbi.sprintpays.com"", ""www.idbi.sprintpays.com""]",
+IDBI Bank,idbi.sprintpays.com,443,A1,root_status,200,
+IDBI Bank,idbi.sprintpays.com,443,A1,hdr_strict-transport-security,absent,/
+IDBI Bank,idbi.sprintpays.com,443,A1,hdr_content-security-policy,absent,/
+IDBI Bank,idbi.sprintpays.com,443,A1,hdr_x-frame-options,absent,/
+IDBI Bank,idbi.sprintpays.com,443,A1,hdr_x-content-type-options,absent,/
+IDBI Bank,idbi.sprintpays.com,443,A1,hdr_referrer-policy,absent,/
+IDBI Bank,idbi.sprintpays.com,443,A1,hdr_set-cookie,absent,/
+IDBI Bank,idbi.sprintpays.com,443,A1,path_status,404,/robots.txt
+IDBI Bank,idbi.sprintpays.com,443,A1,path_status,404,/.well-known/security.txt
+IDBI Bank,idbi.sprintpays.com,443,A1,options_status,200,
+IDBI Bank,idbi.sprintpays.com,443,A1,options_allow,-,
+IDBI Bank,idbi.sprintpays.com,443,A2,bytes,3835,
+IDBI Bank,idbi.sprintpays.com,443,A2,title,Merchant Test Page,
+IDBI Bank,idbi.sprintpays.com,443,A2,form,"<form action=""tollFileUpload"" method=""post"" accept-charset=""ISO-8859-1"" enctype=""multipart/form-data"">",
+IDBI Bank,idbi.sprintpays.com,443,A2,input_names,"backPic,frontPic,tollFile",
+IDBI Bank,idbi.sprintpays.com,443,A2,js_count,0,
+IDBI Bank,idbi.sprintpays.com,443,A2,form_action,tollFileUpload,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A0,dns_a,[],
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A0,dns_aaaa,[],
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A0,dns_error,gaierror,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A0,dns_cnames,[],
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A0,tls_tls,False,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A0,tls_error,gaierror,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,root_status,0,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,hdr_strict-transport-security,absent,/
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,hdr_content-security-policy,absent,/
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,hdr_x-frame-options,absent,/
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,hdr_x-content-type-options,absent,/
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,hdr_referrer-policy,absent,/
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,hdr_set-cookie,absent,/
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,path_status,0,/robots.txt
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,path_status,0,/.well-known/security.txt
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,options_status,0,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A1,options_allow,-,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A2,bytes,0,
+Unidentified acquirer (myfastagnation.co),myfastagnation.co,443,A2,js_count,0,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,dns_a,"[""203.200.152.76""]",
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,dns_aaaa,[],
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,dns_cnames,[],
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_tls,True,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_version,TLSv1.2,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_cipher,ECDHE-RSA-AES128-GCM-SHA256,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_issuer,GlobalSign nv-sa,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_subject_cn,*.maximusinfoware.com,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_not_after,Apr 23 07:46:10 2027 GMT,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A0,tls_san,"[""*.maximusinfoware.com"", ""maximusinfoware.com""]",
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,root_status,403,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,hdr_strict-transport-security,absent,/
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,hdr_content-security-policy,absent,/
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,hdr_x-frame-options,absent,/
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,hdr_x-content-type-options,absent,/
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,hdr_referrer-policy,absent,/
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,hdr_set-cookie,absent,/
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,path_status,404,/robots.txt
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,path_status,404,/.well-known/security.txt
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,options_status,200,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A1,options_allow,-,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A2,bytes,1233,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A2,title,403 - Forbidden: Access is denied.,
+Jio Payments Bank,jioonlinepass.maximusinfoware.com,443,A2,js_count,0,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,dns_a,"[""203.200.152.76""]",
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,dns_aaaa,[],
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,dns_cnames,[],
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_tls,True,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_version,TLSv1.2,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_cipher,ECDHE-RSA-AES128-GCM-SHA256,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_issuer,GlobalSign nv-sa,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_subject_cn,*.maximusinfoware.com,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_not_after,Apr 23 07:46:10 2027 GMT,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A0,tls_san,"[""*.maximusinfoware.com"", ""maximusinfoware.com""]",
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,root_status,403,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,hdr_strict-transport-security,absent,/
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,hdr_content-security-policy,absent,/
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,hdr_x-frame-options,absent,/
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,hdr_x-content-type-options,absent,/
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,hdr_referrer-policy,absent,/
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,hdr_set-cookie,absent,/
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,path_status,404,/robots.txt
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,path_status,404,/.well-known/security.txt
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,options_status,200,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A1,options_allow,-,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A2,bytes,1233,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A2,title,403 - Forbidden: Access is denied.,
+Indian Bank,iblonlinepass.maximusinfoware.com,443,A2,js_count,0,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,dns_a,"[""172.65.90.8"", ""172.65.90.9"", ""172.65.90.11"", ""172.65.90.10""]",
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,dns_aaaa,"[""2606:4700:78::90:0:81"", ""2606:4700:78::90:0:80"", ""2606:4700:78::90:0:83"", ""2606:4700:78::90:0:82""]",
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,dns_cnames,"[""netcacq.airtelpayments.bank.in.cdn.cloudflare.net"", ""netcacq.airtelpayments.bank.in.cdn.cloudflare.net"", ""netcacq.airtelpayments.bank.in.cdn.cloudflare.net"", ""netcacq.airtelpayments.bank.in.cdn.cloudflare.net""]",
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_tls,True,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_version,TLSv1.3,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_issuer,DigiCert Inc,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_subject_cn,netcacq.airtelpayments.bank.in,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_not_after,Apr 16 23:59:59 2027 GMT,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A0,tls_san,"[""netcacq.airtelpayments.bank.in"", ""www.netcacq.airtelpayments.bank.in""]",
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,root_status,200,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,hdr_strict-transport-security,absent,/
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,hdr_content-security-policy,absent,/
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,hdr_x-frame-options,absent,/
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,hdr_x-content-type-options,absent,/
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,hdr_referrer-policy,absent,/
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,hdr_set-cookie,present,/
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,cookie_flags,True,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,path_status,403,/robots.txt
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,path_status,403,/.well-known/security.txt
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,options_status,405,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A1,options_allow,-,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A2,bytes,1611,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A2,title,Page Not Found,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A2,js_count,0,
+Airtel Payments Bank (acquiring),netcacq.airtelpayments.bank.in,443,A2,hint,not found,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,dns_a,"[""202.143.99.148""]",
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,dns_aaaa,[],
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,dns_cnames,[],
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_tls,True,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_version,TLSv1.3,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_issuer,Sectigo Limited,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_subject_cn,apbletc.viaplus.com,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_not_after,May 29 23:59:59 2027 GMT,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A0,tls_san,"[""apbletc.viaplus.com"", ""apblapi.viaplus.com"", ""apblnetc.viaplus.com"", ""apblsftp.viaplus.com"", ""www.apblapi.viaplus.com"", ""www.apbletc.viaplus.com"", ""www.apblnetc.viaplus.com"", ""www.apblsftp.viaplus.com""]",
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,root_status,200,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,hdr_strict-transport-security,absent,/
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,hdr_content-security-policy,absent,/
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,hdr_x-frame-options,absent,/
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,hdr_x-content-type-options,absent,/
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,hdr_referrer-policy,absent,/
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,hdr_set-cookie,absent,/
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,path_status,404,/robots.txt
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,path_status,404,/.well-known/security.txt
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,options_status,200,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A1,options_allow,-,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A2,bytes,4289,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A2,title,Airtel Payments Bank - ACQUIRER..,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A2,processor,viaplus,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A2,js_count,0,
+ViaPlus (acquirer processor),apbletc.viaplus.com,443,A2,copyright,© 2026 | ViaPlus,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,dns_a,"[""1.7.140.35""]",
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,dns_aaaa,[],
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,dns_cnames,[],
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_tls,True,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_version,TLSv1.3,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_issuer,DigiCert Inc,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_subject_cn,*.hitachi-payments.com,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_not_after,Feb 19 23:59:59 2027 GMT,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A0,tls_san,"[""*.hitachi-payments.com""]",
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,root_status,200,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,hdr_strict-transport-security,absent,/
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,hdr_content-security-policy,absent,/
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,hdr_x-frame-options,absent,/
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,hdr_x-content-type-options,absent,/
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,hdr_referrer-policy,absent,/
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,hdr_set-cookie,absent,/
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,path_status,404,/robots.txt
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,path_status,404,/.well-known/security.txt
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,options_status,200,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A1,options_allow,-,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,bytes,12017,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,title,Hitachi Payment Services,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,sig,ASP.NET,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,sig,jQuery,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,sig,Bootstrap,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,processor,hitachi,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,form,"<form method=""post"" action=""./"" onsubmit=""javascript:return WebForm_OnSubmit();"" id=""form1"">",
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,input_names,"__EVENTARGUMENT,__EVENTTARGET,__EVENTVALIDATION,__VIEWSTATE,__VIEWSTATEGENERATOR,antiforgery,btnLogin,txtPwd,txtUname",
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,js_count,5,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,js_src,js/Datatable.js,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,js_src,js/index.js,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,js_src,js/jquery.min.js,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,js_src,js/jquery.side-slider.js,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,js_src,js/particles.min.js,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,form_action,./,
+Hitachi Payments (acquirer processor),etcdata.hitachi-payments.com,443,A2,copyright,"copyright"" style=""padding-top: 10px; padding-bottom: 10px"">",
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,dns_a,"[""203.200.152.77""]",
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,dns_aaaa,[],
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,dns_cnames,[],
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_tls,True,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_version,TLSv1.2,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_cipher,ECDHE-RSA-AES128-GCM-SHA256,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_issuer,GlobalSign nv-sa,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_subject_cn,*.maximusinfoware.in,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_not_after,Jan  8 06:17:30 2027 GMT,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A0,tls_san,"[""*.maximusinfoware.in"", ""maximusinfoware.in""]",
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,root_status,403,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,hdr_strict-transport-security,absent,/
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,hdr_content-security-policy,absent,/
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,hdr_x-frame-options,absent,/
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,hdr_x-content-type-options,absent,/
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,hdr_referrer-policy,absent,/
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,hdr_set-cookie,absent,/
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,path_status,404,/robots.txt
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,path_status,404,/.well-known/security.txt
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,options_status,200,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A1,options_allow,-,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A2,bytes,1233,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A2,title,403 - Forbidden: Access is denied.,
+Unidentified acquirer (onlinepass.maximusinfoware.in),onlinepass.maximusinfoware.in,443,A2,js_count,0,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,dns_a,"[""103.248.80.166""]",
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,dns_aaaa,[],
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,dns_cnames,[],
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_tls,True,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_version,TLSv1.2,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_cipher,ECDHE-RSA-CHACHA20-POLY1305,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_issuer,Sectigo Limited,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_subject_cn,acqweb.icici.bank.in,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_not_after,Jun  3 23:59:59 2027 GMT,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A0,tls_san,"[""acqweb.icici.bank.in""]",
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,root_status,403,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,hdr_strict-transport-security,absent,/
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,hdr_content-security-policy,absent,/
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,hdr_x-frame-options,absent,/
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,hdr_x-content-type-options,absent,/
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,hdr_referrer-policy,absent,/
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,hdr_set-cookie,absent,/
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,path_status,404,/robots.txt
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,path_status,404,/.well-known/security.txt
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,options_status,200,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A1,options_allow,-,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A2,bytes,1233,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A2,title,403 - Forbidden: Access is denied.,
+ICICI Bank (acqweb),acqweb.icici.bank.in,443,A2,js_count,0,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,dns_a,"[""202.143.99.157""]",
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,dns_aaaa,[],
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,dns_cnames,[],
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_tls,True,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_version,TLSv1.2,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_cipher,ECDHE-RSA-AES128-GCM-SHA256,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_issuer,Sectigo Limited,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_subject_cn,fastagmhlogin.icici.bank.in,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_not_after,Jun  3 23:59:59 2027 GMT,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A0,tls_san,"[""fastagmhlogin.icici.bank.in"", ""www.fastagmhlogin.icici.bank.in""]",
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,root_status,0,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,hdr_strict-transport-security,absent,/
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,hdr_content-security-policy,absent,/
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,hdr_x-frame-options,absent,/
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,hdr_x-content-type-options,absent,/
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,hdr_referrer-policy,absent,/
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,hdr_set-cookie,absent,/
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,path_status,404,/robots.txt
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,path_status,404,/.well-known/security.txt
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,options_status,404,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A1,options_allow,-,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A2,bytes,0,
+ICICI Bank (fastagmhlogin),fastagmhlogin.icici.bank.in,443,A2,js_count,0,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,dns_a,"[""23.55.244.138"", ""23.55.244.146""]",
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,dns_aaaa,"[""2600:1417:75::17d4:fdc0"", ""2600:1417:75::17d4:fde8""]",
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,dns_cnames,"[""e10040577.dsca.akamaiedge.net"", ""etoll.idfcbank.com.edgekey.net"", ""e10040577.dsca.akamaiedge.net"", ""etoll.idfcbank.com.edgekey.net""]",
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_tls,True,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_version,TLSv1.3,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_cipher,TLS_AES_256_GCM_SHA384,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_issuer,Sectigo Limited,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_subject_cn,etoll.idfcfirst.bank.in,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_not_after,May 13 23:59:59 2027 GMT,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A0,tls_san,"[""etoll.idfcfirst.bank.in"", ""etoll.idfcbank.com"", ""etoll.idfcfirstbank.com""]",
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,root_status,403,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,hdr_strict-transport-security,absent,/
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,hdr_content-security-policy,absent,/
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,hdr_x-frame-options,absent,/
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,hdr_x-content-type-options,absent,/
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,hdr_referrer-policy,absent,/
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,hdr_set-cookie,absent,/
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,path_status,403,/robots.txt
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,path_status,403,/.well-known/security.txt
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,options_status,403,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A1,options_allow,-,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A2,bytes,372,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A2,title,Access Denied,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A2,js_count,0,
+IDFC FIRST Bank,etoll.idfcbank.com,443,A2,hint,access denied,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A0,dns_a,[],
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A0,dns_aaaa,[],
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A0,dns_error,gaierror,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A0,dns_cnames,[],
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A0,tls_tls,False,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A0,tls_error,gaierror,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,root_status,0,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,hdr_strict-transport-security,absent,/
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,hdr_content-security-policy,absent,/
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,hdr_x-frame-options,absent,/
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,hdr_x-content-type-options,absent,/
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,hdr_referrer-policy,absent,/
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,hdr_set-cookie,absent,/
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,path_status,0,/robots.txt
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,path_status,0,/.well-known/security.txt
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,options_status,0,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A1,options_allow,-,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A2,bytes,0,
+Airtel Payments Bank (netc-acq),netc-acq.airtelbank.com,9443,A2,js_count,0,
